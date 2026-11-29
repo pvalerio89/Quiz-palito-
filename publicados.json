@@ -1336,6 +1336,21 @@
       "tiktok": {
         "status": "pendente"
       }
+    },
+    "shorts/times-2": {
+      "titulo": "TIMES DE A a Z parte 2 ⚽ Se acertar 4, você é fera! #shorts",
+      "youtube": {
+        "status": "publicado",
+        "id": "PqKZWuvCO3M",
+        "url": "https://youtu.be/PqKZWuvCO3M",
+        "data": "2026-11-29",
+        "origem": "github-actions",
+        "sha256": "594ffabf89ffd4f3a20fe1442bf858f85c96eb32fb33259728dcf8ab3ae98160",
+        "no_ar_em": "2026-11-29T23:30:00Z"
+      },
+      "tiktok": {
+        "status": "pendente"
+      }
     }
   }
 }
