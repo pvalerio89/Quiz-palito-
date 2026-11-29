@@ -1321,6 +1321,21 @@
         "data": "2026-11-27",
         "origem": "github-actions"
       }
+    },
+    "videos/54-alfabeto-times-2": {
+      "titulo": "ALFABETO DOS TIMES de A a Z – PARTE 2 ⚽ 36 escudos: o último ninguém acerta! | Quiz Palito",
+      "youtube": {
+        "status": "publicado",
+        "id": "bU2H-v4pHTQ",
+        "url": "https://youtu.be/bU2H-v4pHTQ",
+        "data": "2026-11-29",
+        "origem": "github-actions",
+        "sha256": "a070aab5ac6a1b6c7842a706d5c9893f8d39a685c4748ca6d768480d47eb43ab",
+        "no_ar_em": "2026-11-29T21:00:00Z"
+      },
+      "tiktok": {
+        "status": "pendente"
+      }
     }
   }
 }
