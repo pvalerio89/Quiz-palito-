@@ -1349,7 +1349,43 @@
         "no_ar_em": "2026-11-29T23:30:00Z"
       },
       "tiktok": {
+        "status": "rascunho",
+        "id": "v_inbox_file~v2.7713403749197514753",
+        "data": "2026-11-29",
+        "origem": "github-actions"
+      }
+    },
+    "videos/55-animal-foto-2": {
+      "titulo": "Adivinhe o ANIMAL pela FOTO 2 🦉 Conhecidos, parecidos, filhotes e RAROS: até onde você chega? | Quiz Palito",
+      "youtube": {
+        "status": "publicado",
+        "id": "rLo-2K5_FwQ",
+        "url": "https://youtu.be/rLo-2K5_FwQ",
+        "data": "2026-12-01",
+        "origem": "github-actions",
+        "sha256": "cc52d047b3c0dff9ce7d2bea2a5bc5e761a3ad870ef99afd15b53d40f8f75ce6",
+        "no_ar_em": "2026-12-01T21:00:00Z"
+      },
+      "tiktok": {
         "status": "pendente"
+      }
+    },
+    "shorts/animais-2": {
+      "titulo": "ANIMAL PELA FOTO 2 🦉 Será que você gabarita? #shorts",
+      "youtube": {
+        "status": "publicado",
+        "id": "_JLaPETDK34",
+        "url": "https://youtu.be/_JLaPETDK34",
+        "data": "2026-12-01",
+        "origem": "github-actions",
+        "sha256": "f17af1e77e672e545ea8442554175f70d90bbc26125180bb042b41480f598e93",
+        "no_ar_em": "2026-12-01T23:30:00Z"
+      },
+      "tiktok": {
+        "status": "rascunho",
+        "id": "v_inbox_file~v2.7714156064622610450",
+        "data": "2026-12-01",
+        "origem": "github-actions"
       }
     },
     "videos/48-ela-fazenda": {
