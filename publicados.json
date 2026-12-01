@@ -1354,6 +1354,21 @@
         "data": "2026-11-29",
         "origem": "github-actions"
       }
+    },
+    "videos/55-animal-foto-2": {
+      "titulo": "Adivinhe o ANIMAL pela FOTO 2 🦉 Conhecidos, parecidos, filhotes e RAROS: até onde você chega? | Quiz Palito",
+      "youtube": {
+        "status": "publicado",
+        "id": "rLo-2K5_FwQ",
+        "url": "https://youtu.be/rLo-2K5_FwQ",
+        "data": "2026-12-01",
+        "origem": "github-actions",
+        "sha256": "cc52d047b3c0dff9ce7d2bea2a5bc5e761a3ad870ef99afd15b53d40f8f75ce6",
+        "no_ar_em": "2026-12-01T21:00:00Z"
+      },
+      "tiktok": {
+        "status": "pendente"
+      }
     }
   }
 }
