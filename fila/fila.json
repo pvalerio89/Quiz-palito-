@@ -491,6 +491,21 @@
       }
     },
     {
+      "id": "2026-11-18-prova-geografia-3ano",
+      "referencia": "",
+      "tema": "Prova (simulado) de geografia do 3º ano, cap. 8 e 9: PDFs do Patrick",
+      "status": "publicado",
+      "obs": "Longo + Short. Patrick mandou o simulado e a folha de reforço de Geografia do 3º ano (cap. 8 As paisagens e 9 O ambiente) e pediu 'faz um quiz desse e posta', com 15 min pra cima (2026-11-18). 44 questões em 4 níveis (natural/cultural, paisagem, quem transforma, rápida/lenta, poluição, água, ajuda/prejudica, governo/todos nós, maquete e legenda), ~16 min. Short geografia-1 (4 perguntas, 51 s). Publicar JÁ.",
+      "video": "videos/40-prova-geografia",
+      "short": "shorts/geografia-1",
+      "titulo": "PROVA DE GEOGRAFIA DO 3º ANO 🌎 44 Questões: Paisagens e Ambiente! Você Passaria? | Quiz Palito",
+      "publicado_em": "2026-11-18",
+      "links": {
+        "video": "https://youtu.be/S2X5K-jEREg",
+        "short": "https://youtu.be/Ufos9ipgwys"
+      }
+    },
+    {
       "id": "2026-11-17-jogador-qual-pais",
       "referencia": "",
       "tema": "De qual PAÍS é esse JOGADOR? (Canal PLÁ+ com 8,9 mil inscritos fez 2,4 mi, 100x)",
@@ -640,6 +655,56 @@
         "video": "https://youtu.be/lR5bacabl0o",
         "short": "https://youtu.be/huq8ls3eqK0"
       }
+    },
+    {
+      "id": "2026-11-22-short-portugal",
+      "tema": "Short do próprio longo (videos/36-brasil-x-portugal), que saiu com Short do Desafio do Palito",
+      "status": "extra",
+      "so_short": true,
+      "longo": "videos/36-brasil-x-portugal",
+      "short": "shorts/portugal-1",
+      "titulo": "Você FALA PORTUGUÊS DE PORTUGAL? 🇧🇷🇵🇹 Aposto que você erra uma! #shorts",
+      "obs": "2026-11-22: Short do próprio longo, pronto para subir. Em 27/11 o Patrick pediu para postar menos (1 item dia sim, dia não), então está PARADO (status 'extra', o Publicar do dia ignora) até o Patrick decidir; para soltar, mudar para 'pronto' (sai no horário normal do item)."
+    },
+    {
+      "id": "2026-11-22-short-selecoes",
+      "tema": "Short do próprio longo (videos/39-selecoes-a-z), que saiu com Short do Desafio do Palito",
+      "status": "extra",
+      "so_short": true,
+      "longo": "videos/39-selecoes-a-z",
+      "short": "shorts/selecoes-1",
+      "titulo": "Uma SELEÇÃO para cada LETRA ⚽ 3 segundos pra cada! #shorts",
+      "obs": "2026-11-22: Short do próprio longo, pronto para subir. Em 27/11 o Patrick pediu para postar menos (1 item dia sim, dia não), então está PARADO (status 'extra', o Publicar do dia ignora) até o Patrick decidir; para soltar, mudar para 'pronto' (sai no horário normal do item)."
+    },
+    {
+      "id": "2026-11-22-short-jogador-pais",
+      "tema": "Short do próprio longo (videos/37-jogador-qual-pais), que saiu com Short do Desafio do Palito",
+      "status": "extra",
+      "so_short": true,
+      "longo": "videos/37-jogador-qual-pais",
+      "short": "shorts/jogador-pais-1",
+      "titulo": "De qual PAÍS é esse JOGADOR? ⚽ Você chega no 5 de 5? #shorts",
+      "obs": "2026-11-22: Short do próprio longo, pronto para subir. Em 27/11 o Patrick pediu para postar menos (1 item dia sim, dia não), então está PARADO (status 'extra', o Publicar do dia ignora) até o Patrick decidir; para soltar, mudar para 'pronto' (sai no horário normal do item)."
+    },
+    {
+      "id": "2026-11-22-short-pais-filhos",
+      "tema": "Short do próprio longo (videos/38-pais-contra-filhos), que saiu com Short do Desafio do Palito",
+      "status": "extra",
+      "so_short": true,
+      "longo": "videos/38-pais-contra-filhos",
+      "short": "shorts/pais-filhos-1",
+      "titulo": "PAIS contra FILHOS 📚 Quem ganha essa? #shorts",
+      "obs": "2026-11-22: Short do próprio longo, pronto para subir. Em 27/11 o Patrick pediu para postar menos (1 item dia sim, dia não), então está PARADO (status 'extra', o Publicar do dia ignora) até o Patrick decidir; para soltar, mudar para 'pronto' (sai no horário normal do item)."
+    },
+    {
+      "id": "2026-11-22-short-animal-pais",
+      "tema": "Short do próprio longo (videos/40-animal-de-cada-pais), que saiu com Short do Desafio do Palito",
+      "status": "extra",
+      "so_short": true,
+      "longo": "videos/40-animal-de-cada-pais",
+      "short": "shorts/animal-pais-1",
+      "titulo": "Qual é o ANIMAL de cada PAÍS? 🐼 A última é estranha! #shorts",
+      "obs": "2026-11-22: Short do próprio longo, pronto para subir. Em 27/11 o Patrick pediu para postar menos (1 item dia sim, dia não), então está PARADO (status 'extra', o Publicar do dia ignora) até o Patrick decidir; para soltar, mudar para 'pronto' (sai no horário normal do item)."
     },
     {
       "id": "2026-11-20-nao-diga-2",
