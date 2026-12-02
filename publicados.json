@@ -1382,7 +1382,43 @@
         "no_ar_em": "2026-12-01T23:30:00Z"
       },
       "tiktok": {
+        "status": "rascunho",
+        "id": "v_inbox_file~v2.7714156064622610450",
+        "data": "2026-12-01",
+        "origem": "github-actions"
+      }
+    },
+    "videos/57-acaba-quando-errar": {
+      "titulo": "O vídeo ACABA quando você ERRAR a bandeira 🚩 36 bandeiras: até onde você chega? | Quiz Palito",
+      "youtube": {
+        "status": "publicado",
+        "id": "BnpeyfHn17s",
+        "url": "https://youtu.be/BnpeyfHn17s",
+        "data": "2026-12-02",
+        "origem": "github-actions",
+        "sha256": "c8c1ce7cb2ee7f623add877f33e695e03a3409c6b41e0b4f8007b37234090691",
+        "no_ar_em": "2026-12-03T21:00:00Z"
+      },
+      "tiktok": {
         "status": "pendente"
+      }
+    },
+    "shorts/acaba-1": {
+      "titulo": "O vídeo ACABA quando você ERRAR a bandeira 🚩 Até onde você chega? #shorts",
+      "youtube": {
+        "status": "publicado",
+        "id": "LdwusLnWa9U",
+        "url": "https://youtu.be/LdwusLnWa9U",
+        "data": "2026-12-02",
+        "origem": "github-actions",
+        "sha256": "efb9f1b80bc50bb37ad94d100c7c6217f8479159cfa43b37902f8ed05591d9ba",
+        "no_ar_em": "2026-12-03T23:30:00Z"
+      },
+      "tiktok": {
+        "status": "rascunho",
+        "id": "v_inbox_file~v2.7714832854228568116",
+        "data": "2026-12-02",
+        "origem": "github-actions"
       }
     },
     "videos/47-ingles-plantas": {
