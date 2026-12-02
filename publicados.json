@@ -1402,6 +1402,21 @@
       "tiktok": {
         "status": "pendente"
       }
+    },
+    "shorts/acaba-1": {
+      "titulo": "O vídeo ACABA quando você ERRAR a bandeira 🚩 Até onde você chega? #shorts",
+      "youtube": {
+        "status": "publicado",
+        "id": "LdwusLnWa9U",
+        "url": "https://youtu.be/LdwusLnWa9U",
+        "data": "2026-12-02",
+        "origem": "github-actions",
+        "sha256": "efb9f1b80bc50bb37ad94d100c7c6217f8479159cfa43b37902f8ed05591d9ba",
+        "no_ar_em": "2026-12-03T23:30:00Z"
+      },
+      "tiktok": {
+        "status": "pendente"
+      }
     }
   }
 }
