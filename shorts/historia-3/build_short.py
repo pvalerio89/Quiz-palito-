@@ -1,4 +1,4 @@
-"""Short "Prova de história do 3º ano" (historia-1), feito a partir de shorts/geografia-1 (Unidade 5 do vídeo 42: invasões europeias).
+"""Short "Prova de história do 3º ano" (historia-3), feito a partir de shorts/geografia-1 (Unidade 5 do vídeo 42: invasões europeias).
 
 Intro rapidinha, 1ª pergunta já com a chamada na faixa vermelha, placar "PONTOS:" e "+1 SE ACERTOU!".
 Cartão com a palavra em letras grandes (sem fotos). Fala final curta (2026-11-12).
@@ -17,7 +17,7 @@ sys.path.insert(0, os.path.join(QP, "videos", "modelo-opcoes"))
 import engaja as eg
 
 A = lambda n: os.path.join(HERE, "assets", n)
-SAIDA = os.path.join(HERE, "short-historia-1.mp4")
+SAIDA = os.path.join(HERE, "short-historia-3.mp4")
 CHAMADA = "SEU PAI ACERTA ESSAS?"   # s.CHAMADAS; diferente dos últimos 3 Shorts
 MUSICA = os.path.join(QP, "musicas", "Carefree.mp3")
 EMOJI = "C:/Windows/Fonts/seguiemj.ttf"
