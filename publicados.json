@@ -1415,7 +1415,10 @@
         "no_ar_em": "2026-12-03T23:30:00Z"
       },
       "tiktok": {
-        "status": "pendente"
+        "status": "rascunho",
+        "id": "v_inbox_file~v2.7714832854228568116",
+        "data": "2026-12-02",
+        "origem": "github-actions"
       }
     }
   }
