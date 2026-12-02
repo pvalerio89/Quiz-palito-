@@ -731,6 +731,21 @@
       }
     },
     {
+      "id": "2026-11-26-science-agua-camelo",
+      "referencia": "",
+      "tema": "Prova de Science do 3º ano: alimentação, água direta x virtual e o camelo (Science Review Activity do Patrick)",
+      "status": "publicado",
+      "obs": "Longo + Short. Patrick mandou 6 fotos da Science Review Activity do 3º ano, 3º trimestre (2026-11-26) e pediu quiz com tudo que tem lá, sem inventar. 39 questões em 3 níveis (~14,4 min): texto do Tommy (healthy foods, candy and soda), água direta x virtual, litros por alimento (maçã 70, batata 25, carne 15.000/kg, tomate 50, banana 160), desperdício de água, adaptações do camelo, V/F e completar frases. 26 fotos Wikimedia, splash, inscreva+like depois da 3ª. Short science-1 (4 perguntas, SEU PAI ACERTA ESSAS?). Publicar JÁ pela branch.",
+      "video": "videos/58-science-agua-camelo",
+      "short": "shorts/science-1",
+      "titulo": "PROVA DE SCIENCE DO 3º ANO 💧🐪 39 Questões sobre Alimentação, Água e o Camelo! | Quiz Palito",
+      "links": {
+        "video": "https://youtu.be/VMMwVaVdkFE",
+        "short": "https://youtu.be/NhlwIjRWYbs"
+      },
+      "publicado_em": "2026-11-27"
+    },
+    {
       "id": "2026-11-22-short-portugal",
       "tema": "Short do próprio longo (videos/36-brasil-x-portugal), que saiu com Short do Desafio do Palito",
       "status": "extra",
@@ -796,6 +811,36 @@
       "publicado_em": "2026-11-27",
       "no_ar_em": "2026-11-27T21:00:00Z",
       "no_ar_brasilia": "27/11 18h00"
+    },
+    {
+      "id": "2026-11-27-science-review-english",
+      "referencia": "",
+      "tema": "Science Review 3rd grade, EM INGLÊS: fotos da Science Review Activity + 2 PDFs (Review Sheet e Practice Test)",
+      "status": "publicado",
+      "obs": "Longo + Short, tudo em inglês (Patrick 2026-11-26: 'era pra seguir em inglês'; juntar fotos + PDFs num vídeo só). 49 questões em 3 níveis (medium/hard/very hard): Tommy e healthy x unhealthy, Direct x Virtual Use, 3 atividades que mais gastam água, litros por alimento (PDF: tomate 13, batata 25, pão 40, maçã 70, ovo 135, leite 200, hambúrguer 2400; folha: banana 160, carne 15.000/kg), adaptação e adaptações do camelo. Voz en-US-AndrewMultilingualNeural, telas em inglês (eg.TXT). Short science-2 (4 q, CAN YOU PASS THE TEST?). O vídeo 58 em português fica no ar (Patrick muda o título depois). Publicar JÁ pela branch.",
+      "video": "videos/59-science-2",
+      "short": "shorts/science-2",
+      "titulo": "SCIENCE REVIEW 3RD GRADE 🐪🍔 49 Questions in English: Water, Food and the Camel! | Quiz Palito",
+      "publicado_em": "2026-11-27",
+      "links": {
+        "video": "https://youtu.be/6GvZ7QHLkec",
+        "short": "https://youtu.be/xceT1TLYFz8"
+      }
+    },
+    {
+      "id": "2026-11-27-prova-matematica",
+      "referencia": "",
+      "tema": "Prova de Matemática do 3º ano (folha de reforço + simulado do 3º trimestre do Patrick)",
+      "status": "publicado",
+      "obs": "Longo + Short. Patrick mandou 2 PDFs (Folha de Reforço e Simulado de Matemática do 3º ano, 3º trimestre) em 2026-11-27 e pediu quiz só com o que tem lá. 45 questões em 3 níveis (~16 min): contas com vai um, conferir a conta do colega, problemas de duas operações, sacolinhas, dinheiro de cabeça, unidades de medida, instrumentos, tempo, figuras espaciais (desenhadas), pilhas de caixas, tabela de livros, sequências, quadrado mágico. Cartões de caderno, sem fotos, splash, inscreva+like depois da 3ª. Short matematica-2 (4 perguntas, SÓ GÊNIO ACERTA TODAS!). Publicar JÁ pela branch.",
+      "video": "videos/60-prova-matematica",
+      "short": "shorts/matematica-2",
+      "titulo": "PROVA DE MATEMÁTICA DO 3º ANO ✏️ 45 Questões com Vai Um, Medidas, Dinheiro e Figuras! | Quiz Palito",
+      "publicado_em": "2026-11-27",
+      "links": {
+        "video": "https://youtu.be/pg1LwKjZvpw",
+        "short": "https://youtu.be/irVOY8vAOuI"
+      }
     },
     {
       "id": "2026-11-15-alfabeto-times-parte-2",

@@ -2,9 +2,14 @@
 
 Regra do Patrick (2026-11-13): **assim que o PC ligar, trocar a miniatura** dos vídeos novos pela do Google Flow.
 A miniatura por código continua sendo feita pela rotina diária e sobe junto com o vídeo (reserva).
+**2026-12-02 (Patrick): TODO vídeo longo do canal tem que ter miniatura do Google Flow**, inclusive os antigos e os
+publicados "direto pela branch". A marca de "feito" agora é `<pasta>/youtube/miniatura-flow.ok` (antes era
+`thumbnail-codigo.jpg`, mas várias pastas tinham uma cópia da própria miniatura de código e nunca foram trocadas).
 
 ## Passo a passo
 1. `python3 automacao/miniaturas_pendentes.py`. Se não imprimir nada: **pare aqui, sem mandar mensagem.**
+   A lista vem do mais novo para o mais velho. Faça **no máximo 6 por rodada** (o Flow acusa "atividade incomum"
+   com muitos seguidos); o resto fica para a próxima rodada.
 2. Chrome: `list_connected_browsers`. Se nenhum navegador do PC (DESKTOP-S3UCD3C, Windows) estiver conectado:
    **pare aqui, sem mandar mensagem** (o PC está desligado; a próxima hora tenta de novo).
    Use o perfil pessoal do Patrick (`878f2588…`) **só para o Flow** (ele autorizou em 2026-11-13; o Flow está
@@ -13,7 +18,7 @@ A miniatura por código continua sendo feita pela rotina diária e sobe junto co
    16:9, x2, Nano Banana 2.1, "Nunca" pedir confirmação → Salvar.
 4. Para cada pasta pendente, mande no chat do Flow o texto de `<pasta>/youtube/prompt-flow.txt`, começando com
    "Gere uma miniatura de YouTube 16:9 bem chamativa, que dá vontade de clicar:" e reforçando no fim:
-   "À direita, ENORME (metade da altura da imagem), o Palito: boneco de palito (stickman) branco com contorno preto
+   "Fundo azul liso, sem raios. À direita, ENORME (metade da altura da imagem), o Palito: boneco de palito (stickman) branco com contorno preto
    grosso, cabeça redonda, CARA DE INTELIGENTE: sorriso confiante e esperto, sobrancelha levantada, uma mão no queixo (nada de susto ou pânico: Patrick, 2026-11-19)."
    Espere ~40 s e confira por screenshot: tem que ter o Palito grande, o título certo escrito sem erro e
    "VOCÊ CONSEGUE?". Se faltar algo, peça a correção no mesmo chat (no máximo 2 tentativas).
@@ -27,9 +32,12 @@ A miniatura por código continua sendo feita pela rotina diária e sobe junto co
    O Chrome salva em `C:\Users\pvale\OneDrive\Desktop\Videos de IA\QuizPalito\zapi-img`.
    (Devolver a imagem em base64 pelo javascript_tool é bloqueado; não tente.)
 6. `device_stage_files` desse arquivo → converta para JPG 1280x720 (PIL, quality 90, < 2 MB).
-   Em `<pasta>/youtube/`: `git mv thumbnail.jpg thumbnail-codigo.jpg` e grave a nova como `thumbnail.jpg`.
+   Em `<pasta>/youtube/`: se ainda não existe `thumbnail-codigo.jpg`, `git mv thumbnail.jpg thumbnail-codigo.jpg`
+   (se já existe, ou se não há thumbnail.jpg, só sobrescreva/crie); grave a nova como `thumbnail.jpg` e crie
+   `miniatura-flow.ok` (uma linha com a data). **Só crie o .ok com imagem que saiu do Flow.**
 7. Commit + push na branch da sessão, PR e merge no main (squash). Depois, para as pastas com status
    `publicado` (já subiram), rode o workflow **Trocar miniatura** com `pastas` = essas pastas e confira o log
    ("OK ... miniatura trocada"). Pastas `pronto` não precisam: o Publicar do dia já sobe com a nova.
+   Se o workflow falhar numa pasta, apague o `miniatura-flow.ok` dela (volta a ficar pendente) e avise.
 8. Feche a aba que abriu. Mande ao Patrick 1 mensagem curta: quais vídeos ganharam miniatura do Flow (com link).
    Se algo falhar (Flow sem crédito, download não apareceu, workflow vermelho), avise na hora o que falhou.
