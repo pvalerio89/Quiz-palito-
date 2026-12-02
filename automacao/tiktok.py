@@ -149,10 +149,16 @@ def publicar(pasta, mp4, legenda_txt=None):
     print(f"Conta: @{info.get('creator_username')} | privacidade: {priv} (opções: {', '.join(opcoes)})")
     dur = info.get("max_video_post_duration_sec")
 
+    capa_ms = 1000
+    try:   # capa = quadro limpo do começo, nunca o meio do SPLASH (2026-12-02)
+        import capa_short
+        capa_ms = int(capa_short.escolher(mp4)[0] * 1000)
+    except BaseException as e:
+        print(f"::warning::não escolhi a capa ({e}); usando 1 s.")
     tam, pedaco, partes = tamanhos(mp4)
     ini = chamar(f"{API}/post/publish/video/init/", {
         "post_info": {"title": legenda[:2200], "privacy_level": priv, "disable_duet": False,
-                      "disable_comment": False, "disable_stitch": False, "video_cover_timestamp_ms": 1000},
+                      "disable_comment": False, "disable_stitch": False, "video_cover_timestamp_ms": capa_ms},
         "source_info": {"source": "FILE_UPLOAD", "video_size": tam, "chunk_size": pedaco,
                         "total_chunk_count": partes}}, token=tk)["data"]
     pid, url = ini["publish_id"], ini["upload_url"]
