@@ -1387,6 +1387,21 @@
         "data": "2026-12-01",
         "origem": "github-actions"
       }
+    },
+    "videos/57-acaba-quando-errar": {
+      "titulo": "O vídeo ACABA quando você ERRAR a bandeira 🚩 36 bandeiras: até onde você chega? | Quiz Palito",
+      "youtube": {
+        "status": "publicado",
+        "id": "BnpeyfHn17s",
+        "url": "https://youtu.be/BnpeyfHn17s",
+        "data": "2026-12-02",
+        "origem": "github-actions",
+        "sha256": "c8c1ce7cb2ee7f623add877f33e695e03a3409c6b41e0b4f8007b37234090691",
+        "no_ar_em": "2026-12-03T21:00:00Z"
+      },
+      "tiktok": {
+        "status": "pendente"
+      }
     }
   }
 }
