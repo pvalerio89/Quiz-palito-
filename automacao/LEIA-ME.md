@@ -74,3 +74,11 @@ Para trocar um ID gravado de propósito: `py -3 automacao/marcar_publicado.py <p
 ## Rodar no PC
 
 `py -3 automacao/gerar.py shorts/brasil-1 --previa` faz o mesmo que a nuvem e põe o resultado em `saida/`.
+
+## Capa dos Shorts (2026-12-02)
+A capa automática do YouTube/TikTok caía no meio da transição SPLASH. Agora `automacao/capa_short.py` pega um
+quadro parado do começo do Short (1ª pergunta inteira) e:
+- YouTube: `publicar_youtube.py` sobe esse quadro como miniatura logo depois do envio do Short;
+- TikTok (post direto): `video_cover_timestamp_ms` nesse instante. Rascunho pela caixa de entrada não aceita capa
+  pela API: ao publicar no celular, tocar em "Editar capa" e deixar no começo (1ª pergunta).
+- Shorts já publicados: workflow **Capa dos Shorts** (pastas = `todos` ou `shorts/xxx`), usa o mp4 da Release.
