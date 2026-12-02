@@ -1,17 +1,39 @@
 {
- "data": "2026-11-27",
+ "data": "2026-11-29",
  "canal": {
-  "viewCount": "21477",
-  "subscriberCount": "86",
+  "viewCount": "22053",
+  "subscriberCount": "87",
   "hiddenSubscriberCount": false,
-  "videoCount": "109"
+  "videoCount": "115"
  },
  "videos": [
+  {
+   "id": "PqKZWuvCO3M",
+   "titulo": "TIMES DE A a Z parte 2 ⚽ Se acertar 4, você é fera! #shorts",
+   "publicado": "2026-11-29",
+   "privacidade": "private",
+   "tipo": "short",
+   "duracao": 49,
+   "views": 0,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "bU2H-v4pHTQ",
+   "titulo": "ALFABETO DOS TIMES de A a Z – PARTE 2 ⚽ 36 escudos: o último ninguém acerta! | Quiz Palito",
+   "publicado": "2026-11-29",
+   "privacidade": "private",
+   "tipo": "longo",
+   "duracao": 756,
+   "views": 0,
+   "likes": 0,
+   "comentarios": 0
+  },
   {
    "id": "9cvSiKLucDs",
    "titulo": "NÃO DIGA O MESMO QUE O PALITO 2 🤐 Você tem só 3 vidas! #shorts",
    "publicado": "2026-11-27",
-   "privacidade": "private",
+   "privacidade": "public",
    "tipo": "short",
    "duracao": 47,
    "views": 0,
@@ -22,10 +44,54 @@
    "id": "RjUojg6ZUeA",
    "titulo": "NÃO DIGA O MESMO QUE O PALITO 2 🤐 Você tem 8 vidas: com quantas termina? | Quiz Palito",
    "publicado": "2026-11-27",
-   "privacidade": "private",
+   "privacidade": "public",
    "tipo": "longo",
    "duracao": 748,
-   "views": 0,
+   "views": 2,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "xceT1TLYFz8",
+   "titulo": "SCIENCE REVIEW 3RD GRADE 🐪 Can you pass the test? #shorts",
+   "publicado": "2026-11-27",
+   "privacidade": "public",
+   "tipo": "short",
+   "duracao": 44,
+   "views": 4,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "6GvZ7QHLkec",
+   "titulo": "SCIENCE REVIEW 3RD GRADE 🐪🍔 49 Questions in English: Water, Food and the Camel! | Quiz Palito",
+   "publicado": "2026-11-27",
+   "privacidade": "public",
+   "tipo": "longo",
+   "duracao": 980,
+   "views": 1,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "irVOY8vAOuI",
+   "titulo": "PROVA DE MATEMÁTICA DO 3º ANO ✏️ Só gênio acerta todas! #shorts",
+   "publicado": "2026-11-27",
+   "privacidade": "public",
+   "tipo": "short",
+   "duracao": 45,
+   "views": 2,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "pg1LwKjZvpw",
+   "titulo": "PROVA DE MATEMÁTICA DO 3º ANO ✏️ 45 Questões com Vai Um, Medidas, Dinheiro e Figuras! | Quiz Palito",
+   "publicado": "2026-11-27",
+   "privacidade": "public",
+   "tipo": "longo",
+   "duracao": 1188,
+   "views": 5,
    "likes": 0,
    "comentarios": 0
   },
@@ -36,9 +102,13 @@
    "privacidade": "public",
    "tipo": "short",
    "duracao": 46,
-   "views": 1,
+   "views": 15,
    "likes": 0,
-   "comentarios": 0
+   "comentarios": 0,
+   "dur_media": 4,
+   "pct_media": 9.2,
+   "inscritos": 0,
+   "minutos": 0
   },
   {
    "id": "VMMwVaVdkFE",
@@ -47,9 +117,13 @@
    "privacidade": "public",
    "tipo": "longo",
    "duracao": 879,
-   "views": 2,
+   "views": 6,
    "likes": 0,
-   "comentarios": 0
+   "comentarios": 0,
+   "dur_media": 17,
+   "pct_media": 1.96,
+   "inscritos": 0,
+   "minutos": 0
   },
   {
    "id": "huq8ls3eqK0",
@@ -58,9 +132,13 @@
    "privacidade": "public",
    "tipo": "short",
    "duracao": 52,
-   "views": 2,
+   "views": 3,
    "likes": 0,
-   "comentarios": 0
+   "comentarios": 0,
+   "dur_media": 51,
+   "pct_media": 99.54,
+   "inscritos": 0,
+   "minutos": 0
   },
   {
    "id": "lR5bacabl0o",
@@ -71,7 +149,11 @@
    "duracao": 721,
    "views": 1,
    "likes": 0,
-   "comentarios": 0
+   "comentarios": 0,
+   "dur_media": 718,
+   "pct_media": 99.59,
+   "inscritos": 0,
+   "minutos": 11
   },
   {
    "id": "Xw0-kZ28Vc0",
@@ -80,9 +162,13 @@
    "privacidade": "public",
    "tipo": "short",
    "duracao": 51,
-   "views": 18,
+   "views": 21,
    "likes": 0,
-   "comentarios": 0
+   "comentarios": 0,
+   "dur_media": 39,
+   "pct_media": 77.05,
+   "inscritos": 0,
+   "minutos": 6
   },
   {
    "id": "34xHgqibLCA",
@@ -91,7 +177,7 @@
    "privacidade": "public",
    "tipo": "longo",
    "duracao": 764,
-   "views": 0,
+   "views": 2,
    "likes": 0,
    "comentarios": 0
   },
@@ -102,9 +188,13 @@
    "privacidade": "public",
    "tipo": "short",
    "duracao": 50,
-   "views": 66,
-   "likes": 1,
-   "comentarios": 0
+   "views": 111,
+   "likes": 2,
+   "comentarios": 0,
+   "dur_media": 22,
+   "pct_media": 45.99,
+   "inscritos": 0,
+   "minutos": 18
   },
   {
    "id": "LEqP4UpqAvs",
@@ -113,9 +203,13 @@
    "privacidade": "public",
    "tipo": "longo",
    "duracao": 1005,
-   "views": 49,
+   "views": 72,
    "likes": 1,
-   "comentarios": 0
+   "comentarios": 0,
+   "dur_media": 437,
+   "pct_media": 43.5,
+   "inscritos": 1,
+   "minutos": 324
   },
   {
    "id": "db7njbApb-M",
@@ -168,10 +262,10 @@
    "views": 5,
    "likes": 0,
    "comentarios": 0,
-   "dur_media": 0,
-   "pct_media": 0,
+   "dur_media": 208,
+   "pct_media": 25.6,
    "inscritos": 0,
-   "minutos": 0
+   "minutos": 6
   },
   {
    "id": "jnnoFR2MNmc",
@@ -180,7 +274,7 @@
    "privacidade": "public",
    "tipo": "short",
    "duracao": 20,
-   "views": 16,
+   "views": 19,
    "likes": 1,
    "comentarios": 1,
    "dur_media": 25,
@@ -195,13 +289,13 @@
    "privacidade": "public",
    "tipo": "longo",
    "duracao": 823,
-   "views": 4,
+   "views": 6,
    "likes": 1,
    "comentarios": 1,
-   "dur_media": 304,
-   "pct_media": 36.98,
+   "dur_media": 354,
+   "pct_media": 43.04,
    "inscritos": 0,
-   "minutos": 15
+   "minutos": 23
   },
   {
    "id": "LU-rRBvsigM",
@@ -243,10 +337,10 @@
    "views": 27,
    "likes": 0,
    "comentarios": 1,
-   "dur_media": 17,
-   "pct_media": 88.64,
+   "dur_media": 16,
+   "pct_media": 82.62,
    "inscritos": 0,
-   "minutos": 2
+   "minutos": 3
   },
   {
    "id": "hgDygRhl9sE",
@@ -255,13 +349,13 @@
    "privacidade": "public",
    "tipo": "longo",
    "duracao": 708,
-   "views": 95,
+   "views": 98,
    "likes": 1,
    "comentarios": 0,
-   "dur_media": 182,
-   "pct_media": 25.71,
+   "dur_media": 193,
+   "pct_media": 27.33,
    "inscritos": 0,
-   "minutos": 211
+   "minutos": 223
   },
   {
    "id": "bRDjuQARPd0",
@@ -273,10 +367,10 @@
    "views": 21,
    "likes": 0,
    "comentarios": 1,
-   "dur_media": 18,
-   "pct_media": 87.18,
+   "dur_media": 19,
+   "pct_media": 91.8,
    "inscritos": 0,
-   "minutos": 1
+   "minutos": 2
   },
   {
    "id": "0pUbPHDmF4Q",
@@ -315,13 +409,13 @@
    "privacidade": "public",
    "tipo": "short",
    "duracao": 48,
-   "views": 17,
+   "views": 18,
    "likes": 0,
    "comentarios": 0,
-   "dur_media": 18,
-   "pct_media": 38.53,
+   "dur_media": 17,
+   "pct_media": 37.29,
    "inscritos": 0,
-   "minutos": 1
+   "minutos": 2
   },
   {
    "id": "coK3jodkgU8",
@@ -330,13 +424,13 @@
    "privacidade": "public",
    "tipo": "longo",
    "duracao": 995,
-   "views": 15,
+   "views": 25,
    "likes": 1,
    "comentarios": 1,
-   "dur_media": 483,
-   "pct_media": 48.6,
+   "dur_media": 428,
+   "pct_media": 43.08,
    "inscritos": 0,
-   "minutos": 97
+   "minutos": 116
   },
   {
    "id": "Ab68bszQCP4",
@@ -423,8 +517,8 @@
    "views": 5,
    "likes": 0,
    "comentarios": 0,
-   "dur_media": 0,
-   "pct_media": 0,
+   "dur_media": 16,
+   "pct_media": 32.26,
    "inscritos": 0,
    "minutos": 0
   },
@@ -435,7 +529,7 @@
    "privacidade": "public",
    "tipo": "longo",
    "duracao": 900,
-   "views": 0,
+   "views": 1,
    "likes": 0,
    "comentarios": 0
   },
@@ -446,13 +540,13 @@
    "privacidade": "public",
    "tipo": "short",
    "duracao": 48,
-   "views": 44,
+   "views": 47,
    "likes": 0,
    "comentarios": 0,
-   "dur_media": 17,
-   "pct_media": 36.01,
+   "dur_media": 19,
+   "pct_media": 40.31,
    "inscritos": 0,
-   "minutos": 4
+   "minutos": 9
   },
   {
    "id": "8tw29KbsHRU",
@@ -464,10 +558,10 @@
    "views": 15,
    "likes": 1,
    "comentarios": 0,
-   "dur_media": 327,
-   "pct_media": 29.799999999999997,
+   "dur_media": 314,
+   "pct_media": 28.63,
    "inscritos": 0,
-   "minutos": 57
+   "minutos": 68
   },
   {
    "id": "ZJNzhSKcgek",
@@ -476,13 +570,13 @@
    "privacidade": "public",
    "tipo": "short",
    "duracao": 52,
-   "views": 44,
+   "views": 55,
    "likes": 1,
    "comentarios": 0,
-   "dur_media": 51,
-   "pct_media": 98.42,
+   "dur_media": 41,
+   "pct_media": 78.97,
    "inscritos": 0,
-   "minutos": 18
+   "minutos": 19
   },
   {
    "id": "25KlhR3fkyQ",
@@ -494,10 +588,10 @@
    "views": 37,
    "likes": 4,
    "comentarios": 0,
-   "dur_media": 360,
-   "pct_media": 35.28,
+   "dur_media": 338,
+   "pct_media": 33.07,
    "inscritos": 2,
-   "minutos": 185
+   "minutos": 187
   },
   {
    "id": "5al6GOYA740",
@@ -509,10 +603,10 @@
    "views": 37,
    "likes": 1,
    "comentarios": 0,
-   "dur_media": 21,
-   "pct_media": 38.26,
+   "dur_media": 24,
+   "pct_media": 43.4,
    "inscritos": 0,
-   "minutos": 6
+   "minutos": 9
   },
   {
    "id": "AW5p7qFabXI",
@@ -524,10 +618,10 @@
    "views": 19,
    "likes": 1,
    "comentarios": 0,
-   "dur_media": 208,
-   "pct_media": 22.85,
+   "dur_media": 201,
+   "pct_media": 22.05,
    "inscritos": 0,
-   "minutos": 45
+   "minutos": 47
   },
   {
    "id": "mRkL4ydM1P4",
@@ -551,13 +645,13 @@
    "privacidade": "public",
    "tipo": "short",
    "duracao": 52,
-   "views": 87,
+   "views": 98,
    "likes": 0,
    "comentarios": 2,
    "dur_media": 31,
-   "pct_media": 60.589999999999996,
+   "pct_media": 61.49,
    "inscritos": 0,
-   "minutos": 21
+   "minutos": 28
   },
   {
    "id": "S2X5K-jEREg",
@@ -566,13 +660,13 @@
    "privacidade": "public",
    "tipo": "longo",
    "duracao": 976,
-   "views": 47,
+   "views": 54,
    "likes": 4,
    "comentarios": 0,
-   "dur_media": 310,
-   "pct_media": 31.790000000000003,
+   "dur_media": 326,
+   "pct_media": 33.44,
    "inscritos": 0,
-   "minutos": 139
+   "minutos": 169
   },
   {
    "id": "Cd9k7MYRHXE",
@@ -581,13 +675,13 @@
    "privacidade": "public",
    "tipo": "longo",
    "duracao": 780,
-   "views": 13,
+   "views": 17,
    "likes": 0,
    "comentarios": 0,
-   "dur_media": 41,
-   "pct_media": 5.26,
+   "dur_media": 76,
+   "pct_media": 9.85,
    "inscritos": 0,
-   "minutos": 4
+   "minutos": 16
   },
   {
    "id": "TgzYRttPyBE",
@@ -620,6 +714,21 @@
    "minutos": 4
   },
   {
+   "id": "TgzYRttPyBE",
+   "titulo": "DE QUEM É ESSA CARREIRA? ⚽ Adivinhe 36 Jogadores pelos Clubes, do Fácil ao Impossível! | Quiz Palito",
+   "publicado": "2026-11-17",
+   "privacidade": "public",
+   "tipo": "longo",
+   "duracao": 735,
+   "views": 5,
+   "likes": 0,
+   "comentarios": 0,
+   "dur_media": 115,
+   "pct_media": 15.65,
+   "inscritos": 0,
+   "minutos": 1
+  },
+  {
    "id": "tCy6IZaQGG0",
    "titulo": "VOCÊ JÁ FEZ ISSO NA ESCOLA? 🏫 EU JÁ ou EU NUNCA? 50 Frases e NÃO VALE MENTIR! | Quiz Palito",
    "publicado": "2026-11-17",
@@ -629,10 +738,10 @@
    "views": 5,
    "likes": 0,
    "comentarios": 0,
-   "dur_media": 26,
-   "pct_media": 3.72,
+   "dur_media": 200,
+   "pct_media": 27.76,
    "inscritos": 0,
-   "minutos": 1
+   "minutos": 25
   },
   {
    "id": "o4ScKd6o8UI",
@@ -641,28 +750,13 @@
    "privacidade": "public",
    "tipo": "short",
    "duracao": 63,
-   "views": 30,
+   "views": 33,
    "likes": 1,
    "comentarios": 0,
    "dur_media": 28,
    "pct_media": 44.48,
    "inscritos": 0,
    "minutos": 9
-  },
-  {
-   "id": "RuhsgkfRDQk",
-   "titulo": "O ÚLTIMO PRATO É O MAIS DIFÍCIL! 🍽️ De que país ele é? #shorts",
-   "publicado": "2026-11-17",
-   "privacidade": "public",
-   "tipo": "short",
-   "duracao": 35,
-   "views": 4,
-   "likes": 0,
-   "comentarios": 0,
-   "dur_media": 12,
-   "pct_media": 34.87,
-   "inscritos": 0,
-   "minutos": 0
   },
   {
    "id": "Tq2y8ao4Bq4",
@@ -686,13 +780,13 @@
    "privacidade": "public",
    "tipo": "longo",
    "duracao": 710,
-   "views": 17,
+   "views": 18,
    "likes": 0,
    "comentarios": 0,
-   "dur_media": 104,
-   "pct_media": 14.78,
+   "dur_media": 100,
+   "pct_media": 14.09,
    "inscritos": 0,
-   "minutos": 24
+   "minutos": 29
   },
   {
    "id": "CHBirk8FIH4",
@@ -704,25 +798,25 @@
    "views": 43,
    "likes": 1,
    "comentarios": 0,
-   "dur_media": 35,
-   "pct_media": 57.38999999999999,
+   "dur_media": 36,
+   "pct_media": 59.35,
    "inscritos": 1,
-   "minutos": 13
+   "minutos": 15
   },
   {
-   "id": "7JmybQ2r0bE",
-   "titulo": "QUIZ DE ESPANHOL 🇪🇸 36 Perguntas do Fácil ao Impossível! Você Fala Espanhol? | Quiz Palito",
+   "id": "G_49n9y62-A",
+   "titulo": "#bug",
    "publicado": "2026-11-16",
    "privacidade": "public",
-   "tipo": "longo",
-   "duracao": 710,
-   "views": 17,
+   "tipo": "short",
+   "duracao": 61,
+   "views": 4,
    "likes": 0,
    "comentarios": 0,
-   "dur_media": 104,
-   "pct_media": 14.78,
+   "dur_media": 16,
+   "pct_media": 27.699999999999996,
    "inscritos": 0,
-   "minutos": 24
+   "minutos": 0
   },
   {
    "id": "v8-23OoLFjI",
@@ -731,13 +825,13 @@
    "privacidade": "public",
    "tipo": "short",
    "duracao": 70,
-   "views": 161,
+   "views": 173,
    "likes": 2,
    "comentarios": 0,
    "dur_media": 34,
-   "pct_media": 49.5,
+   "pct_media": 49.39,
    "inscritos": 1,
-   "minutos": 45
+   "minutos": 48
   },
   {
    "id": "SjNnNrhzQHM",
@@ -746,13 +840,13 @@
    "privacidade": "public",
    "tipo": "longo",
    "duracao": 635,
-   "views": 100,
+   "views": 133,
    "likes": 3,
    "comentarios": 1,
-   "dur_media": 274,
-   "pct_media": 43.19,
+   "dur_media": 271,
+   "pct_media": 42.76,
    "inscritos": 0,
-   "minutos": 293
+   "minutos": 372
   },
   {
    "id": "XANyHGQugNY",
@@ -761,13 +855,13 @@
    "privacidade": "public",
    "tipo": "short",
    "duracao": 57,
-   "views": 123,
+   "views": 128,
    "likes": 3,
    "comentarios": 0,
-   "dur_media": 33,
-   "pct_media": 58.48,
+   "dur_media": 37,
+   "pct_media": 65.58,
    "inscritos": 0,
-   "minutos": 29
+   "minutos": 42
   },
   {
    "id": "D5ml1lS-29k",
@@ -776,13 +870,13 @@
    "privacidade": "public",
    "tipo": "longo",
    "duracao": 655,
-   "views": 61,
+   "views": 68,
    "likes": 2,
    "comentarios": 0,
-   "dur_media": 273,
-   "pct_media": 41.78,
+   "dur_media": 246,
+   "pct_media": 37.66,
    "inscritos": 0,
-   "minutos": 127
+   "minutos": 161
   },
   {
    "id": "-QGDe5CO_No",
@@ -881,13 +975,13 @@
    "privacidade": "public",
    "tipo": "short",
    "duracao": 72,
-   "views": 257,
+   "views": 270,
    "likes": 6,
-   "comentarios": 2,
-   "dur_media": 40,
-   "pct_media": 55.730000000000004,
+   "comentarios": 3,
+   "dur_media": 39,
+   "pct_media": 55.47,
    "inscritos": 0,
-   "minutos": 69
+   "minutos": 86
   },
   {
    "id": "BfhCt2SxGyE",
@@ -896,13 +990,13 @@
    "privacidade": "public",
    "tipo": "longo",
    "duracao": 643,
-   "views": 79,
+   "views": 87,
    "likes": 4,
    "comentarios": 0,
-   "dur_media": 239,
-   "pct_media": 37.27,
+   "dur_media": 254,
+   "pct_media": 39.63,
    "inscritos": 0,
-   "minutos": 260
+   "minutos": 320
   },
   {
    "id": "mHz-g3_7Ek4",
@@ -926,7 +1020,7 @@
    "privacidade": "public",
    "tipo": "short",
    "duracao": 79,
-   "views": 7,
+   "views": 9,
    "likes": 0,
    "comentarios": 0,
    "dur_media": 31,
@@ -941,13 +1035,13 @@
    "privacidade": "public",
    "tipo": "longo",
    "duracao": 601,
-   "views": 10,
+   "views": 12,
    "likes": 2,
    "comentarios": 1,
-   "dur_media": 307,
-   "pct_media": 51.13999999999999,
+   "dur_media": 340,
+   "pct_media": 56.59,
    "inscritos": 0,
-   "minutos": 40
+   "minutos": 51
   },
   {
    "id": "fUpyh2FbCjA",
@@ -956,13 +1050,13 @@
    "privacidade": "public",
    "tipo": "short",
    "duracao": 74,
-   "views": 38,
+   "views": 42,
    "likes": 0,
    "comentarios": 0,
    "dur_media": 37,
-   "pct_media": 50,
+   "pct_media": 50.019999999999996,
    "inscritos": 0,
-   "minutos": 13
+   "minutos": 14
   },
   {
    "id": "elyYbkuLwlg",
@@ -971,7 +1065,7 @@
    "privacidade": "public",
    "tipo": "longo",
    "duracao": 747,
-   "views": 3,
+   "views": 4,
    "likes": 0,
    "comentarios": 0,
    "dur_media": 4,
@@ -1016,13 +1110,13 @@
    "privacidade": "public",
    "tipo": "longo",
    "duracao": 771,
-   "views": 19,
+   "views": 22,
    "likes": 0,
    "comentarios": 0,
-   "dur_media": 278,
-   "pct_media": 36.09,
+   "dur_media": 284,
+   "pct_media": 36.87,
    "inscritos": 0,
-   "minutos": 81
+   "minutos": 87
   },
   {
    "id": "1bNvLqwGcIc",
@@ -1079,10 +1173,10 @@
    "views": 13,
    "likes": 3,
    "comentarios": 0,
-   "dur_media": 267,
-   "pct_media": 39.56,
+   "dur_media": 276,
+   "pct_media": 41.01,
    "inscritos": 0,
-   "minutos": 46
+   "minutos": 56
   },
   {
    "id": "-_mZQhLOJAI",
@@ -1151,13 +1245,13 @@
    "privacidade": "public",
    "tipo": "longo",
    "duracao": 709,
-   "views": 125,
+   "views": 227,
    "likes": 4,
    "comentarios": 0,
-   "dur_media": 127,
-   "pct_media": 17.98,
+   "dur_media": 132,
+   "pct_media": 18.66,
    "inscritos": 0,
-   "minutos": 135
+   "minutos": 290
   },
   {
    "id": "OyevAvYqlKg",
@@ -1196,11 +1290,11 @@
    "privacidade": "public",
    "tipo": "short",
    "duracao": 82,
-   "views": 881,
+   "views": 882,
    "likes": 14,
    "comentarios": 3,
    "dur_media": 36,
-   "pct_media": 44.58,
+   "pct_media": 44.5,
    "inscritos": 1,
    "minutos": 333
   },
@@ -1211,13 +1305,13 @@
    "privacidade": "public",
    "tipo": "longo",
    "duracao": 633,
-   "views": 104,
+   "views": 105,
    "likes": 4,
    "comentarios": 1,
    "dur_media": 161,
-   "pct_media": 25.480000000000004,
+   "pct_media": 25.5,
    "inscritos": 2,
-   "minutos": 260
+   "minutos": 263
   },
   {
    "id": "rTmECoKfflk",
@@ -1271,7 +1365,7 @@
    "privacidade": "public",
    "tipo": "longo",
    "duracao": 518,
-   "views": 51,
+   "views": 52,
    "likes": 0,
    "comentarios": 0,
    "dur_media": 68,
@@ -1331,11 +1425,11 @@
    "privacidade": "public",
    "tipo": "longo",
    "duracao": 523,
-   "views": 147,
+   "views": 148,
    "likes": 4,
    "comentarios": 0,
-   "dur_media": 215,
-   "pct_media": 41.28,
+   "dur_media": 213,
+   "pct_media": 40.73,
    "inscritos": 1,
    "minutos": 265
   },
@@ -1376,13 +1470,13 @@
    "privacidade": "public",
    "tipo": "short",
    "duracao": 92,
-   "views": 1038,
+   "views": 1039,
    "likes": 24,
    "comentarios": 0,
    "dur_media": 50,
-   "pct_media": 55.279999999999994,
+   "pct_media": 55.32,
    "inscritos": 2,
-   "minutos": 446
+   "minutos": 447
   },
   {
    "id": "keMRIYfyBrA",
@@ -1421,13 +1515,13 @@
    "privacidade": "public",
    "tipo": "longo",
    "duracao": 1208,
-   "views": 78,
+   "views": 80,
    "likes": 0,
    "comentarios": 0,
-   "dur_media": 190,
-   "pct_media": 15.73,
+   "dur_media": 180,
+   "pct_media": 14.91,
    "inscritos": 0,
-   "minutos": 149
+   "minutos": 151
   },
   {
    "id": "_RpXAWiE3nA",
@@ -1451,7 +1545,7 @@
    "privacidade": "public",
    "tipo": "longo",
    "duracao": 691,
-   "views": 156,
+   "views": 157,
    "likes": 5,
    "comentarios": 2,
    "dur_media": 331,
@@ -1481,13 +1575,13 @@
    "privacidade": "public",
    "tipo": "longo",
    "duracao": 761,
-   "views": 791,
+   "views": 797,
    "likes": 15,
    "comentarios": 2,
-   "dur_media": 315,
-   "pct_media": 41.48,
+   "dur_media": 313,
+   "pct_media": 41.2,
    "inscritos": 5,
-   "minutos": 2136
+   "minutos": 2143
   },
   {
    "id": "SZjsj-f28r0",
@@ -1511,7 +1605,7 @@
    "privacidade": "public",
    "tipo": "longo",
    "duracao": 743,
-   "views": 212,
+   "views": 213,
    "likes": 3,
    "comentarios": 0,
    "dur_media": 238,
@@ -1526,13 +1620,13 @@
    "privacidade": "public",
    "tipo": "short",
    "duracao": 87,
-   "views": 1541,
+   "views": 1550,
    "likes": 40,
    "comentarios": 4,
    "dur_media": 56,
-   "pct_media": 65.07,
+   "pct_media": 65.23,
    "inscritos": 6,
-   "minutos": 760
+   "minutos": 778
   },
   {
    "id": "wxpJen34tis",
@@ -1586,11 +1680,11 @@
    "privacidade": "public",
    "tipo": "longo",
    "duracao": 1207,
-   "views": 243,
+   "views": 246,
    "likes": 3,
    "comentarios": 2,
-   "dur_media": 380,
-   "pct_media": 31.540000000000003,
+   "dur_media": 378,
+   "pct_media": 31.379999999999995,
    "inscritos": 3,
    "minutos": 1313
   },
@@ -1626,20 +1720,6 @@
   }
  ],
  "diario": [
-  [
-   "2026-08-29",
-   0,
-   0,
-   0,
-   0
-  ],
-  [
-   "2026-08-30",
-   0,
-   0,
-   0,
-   0
-  ],
   [
    "2026-08-31",
    0,
@@ -2239,6 +2319,20 @@
    "2026-11-24",
    180,
    360,
+   0,
+   0
+  ],
+  [
+   "2026-11-25",
+   225,
+   394,
+   1,
+   0
+  ],
+  [
+   "2026-11-26",
+   324,
+   542,
    0,
    0
   ]
