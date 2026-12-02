@@ -8,6 +8,7 @@ Uso: py -3 automacao/publicar_youtube.py <pasta> <arquivo.mp4> [--publico] [--ag
 Precisa das variáveis de ambiente (no GitHub vêm dos Secrets; nunca são impressas):
   YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN
 Título, descrição, tags e miniatura vêm de <pasta>/youtube/ (titulo.txt, descricao.txt, tags.txt, thumbnail.jpg).
+Short: a miniatura é um quadro limpo do começo do próprio vídeo (automacao/capa_short.py).
 Não envia de novo se o registro já tiver esse vídeo como 'publicado' ou 'privado_teste'.
 """
 import datetime, json, os, sys, urllib.error, urllib.parse, urllib.request
@@ -86,7 +87,15 @@ def main():
     vid, priv = enviar_video(tk, mp4, meta, publico and not agendar, notificar=True)
 
     thumb = os.path.join(yt, "thumbnail.jpg")
-    if os.path.exists(thumb) and not pasta.startswith("shorts/"):
+    if pasta.startswith("shorts/"):   # capa do Short = quadro limpo do começo, nunca o meio do SPLASH (2026-12-02)
+        try:
+            import capa_short
+            thumb = os.path.join(os.path.dirname(mp4), "capa-short.jpg")
+            print(f"Capa do Short: segundo {capa_short.gerar(mp4, thumb):.1f}")
+        except BaseException as e:   # sem ffmpeg/Pillow: segue sem capa, o vídeo já subiu
+            print(f"::warning::capa do Short não foi gerada ({e}); o YouTube escolhe sozinho.")
+            thumb = ""
+    if thumb and os.path.exists(thumb):
         try:
             urllib.request.urlopen(urllib.request.Request(
                 f"{API_UP}/thumbnails/set?videoId={vid}", data=open(thumb, "rb").read(),
