@@ -7,8 +7,14 @@ Responda tudo em português do Brasil. Siga o `CLAUDE.md` e a memória do projet
 **POSTAR MENOS (Patrick, 2026-11-27):** agora sai **1 item DIA SIM, DIA NÃO** (longo 18h00 + Short 20h30), porque desde 20/11
 20 vídeos novos somaram só ~330 views (`estatisticas/analise-2026-11-27.md`). `INTERVALO_DIAS = 2` em `automacao/fila.py`.
 Com esse ritmo, **estoque de no máximo 2 prontos**; com 2 ou mais prontos, não produza nada nesta rodada.
-**Provas/material da escola do filho do Patrick: ACABOU.** Os últimos são os que já estavam em produção em 26/11
-(Science parte 2 em inglês e matemática do simulado). Não faça mais vídeo de escola, a não ser que o Patrick peça de novo.
+**Provas/material da escola do filho do Patrick: ACABOU** (não usar mais fotos/PDFs dele).
+**FOCO NOVO (Patrick, 2026-12-06): REVISÃO ESCOLAR GERAL.** A busca por escola é a única coisa que ainda cresce
+(Prova de Ciências 3º ano: 187 views + Short 196; vídeos gerais novos 0–7). Ver `estatisticas/plano-crescimento-2026-12-06.md`.
+- Conteúdo geral do currículo (BNCC) da série e matéria, 3º ao 5º ano, sempre em português. Perguntas corretas, sem inventar.
+- Título = o que pais e alunos digitam + desafio: "PROVA DE CIÊNCIAS DO 4º ANO ✏️ 40 Questões: Você Passaria?".
+  Descrição com a matéria, o ano e os assuntos (palavras de busca). Short do próprio longo com matéria + ano no título.
+- Miniatura azul lisa, matéria e ano gigantes, número grande, Palito com cara de inteligente. 1ª pergunta em até 3 s.
+- Estilo diferente do vídeo anterior (`estilos-variados`). Itens `revisao-*` na fila (06/12).
 
 Antes eram **2 envios por dia, em horários diferentes** (Patrick, 2026-11-17): o **vídeo longo às 18h00** e o **Short às 20h30**
 de Brasília (pico do canal no Studio: 18h–21h todo dia). O workflow **Publicar do dia** agenda o 1º item `pronto`

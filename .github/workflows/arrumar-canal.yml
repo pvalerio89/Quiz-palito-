@@ -1,0 +1,36 @@
+# Arruma a página do canal: playlists por tema com todos os vídeos + descrição e palavras-chave do canal.
+# Só roda à mão. Deixe "modo" vazio para só ver o que faria; escreva APLICAR para valer.
+name: Arrumar canal
+
+on:
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "APLICAR para valer (vazio = só simulação)"
+        required: false
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  arrumar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      YT_CLIENT_ID: ${{ vars.YT_CLIENT_ID || secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      MODO: ${{ inputs.modo }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+      - name: Playlists e descrição
+        run: |
+          if [ "$MODO" = "APLICAR" ]; then
+            python automacao/arrumar_canal.py aplicar | tee -a "$GITHUB_STEP_SUMMARY"
+          else
+            python automacao/arrumar_canal.py | tee -a "$GITHUB_STEP_SUMMARY"
+          fi
