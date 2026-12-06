@@ -1322,6 +1322,36 @@
         "origem": "github-actions"
       }
     },
+    "videos/59-science-2": {
+      "youtube": {
+        "status": "publicado",
+        "id": "6GvZ7QHLkec",
+        "url": "https://youtu.be/6GvZ7QHLkec",
+        "data": "2026-11-27",
+        "origem": "github-actions",
+        "sha256": "d3e2c1ae719471b68143a901cbaed5bedebc1bdf6e78787ff0475296b5492f8f"
+      },
+      "tiktok": {
+        "status": "pendente"
+      }
+    },
+    "shorts/science-2": {
+      "titulo": "SCIENCE REVIEW 3RD GRADE 🐪 Can you pass the test? #shorts",
+      "youtube": {
+        "status": "publicado",
+        "id": "xceT1TLYFz8",
+        "url": "https://youtu.be/xceT1TLYFz8",
+        "data": "2026-11-27",
+        "origem": "github-actions",
+        "sha256": "498d2ae36d38880dc8ad557e5e1a5ef7f0b99cb89a2cd2c66325f525046a7446"
+      },
+      "tiktok": {
+        "status": "rascunho",
+        "id": "v_inbox_file~v2.7712699986722670610",
+        "data": "2026-11-27",
+        "origem": "github-actions"
+      }
+    },
     "videos/54-alfabeto-times-2": {
       "titulo": "ALFABETO DOS TIMES de A a Z – PARTE 2 ⚽ 36 escudos: o último ninguém acerta! | Quiz Palito",
       "youtube": {
@@ -1626,6 +1656,93 @@
         "id": "v_inbox_file~v2.7709644687216445460",
         "data": "2026-11-18",
         "origem": "github-actions"
+      }
+    },
+    "videos/58-science-agua-camelo": {
+      "youtube": {
+        "status": "publicado",
+        "id": "VMMwVaVdkFE",
+        "url": "https://youtu.be/VMMwVaVdkFE",
+        "data": "2026-11-27",
+        "origem": "github-actions",
+        "sha256": "754a8d792f3032b71a0514571c7990a66e1fa2805c63d17e538cb4f595df6d72"
+      },
+      "tiktok": {
+        "status": "pendente"
+      }
+    },
+    "shorts/science-1": {
+      "titulo": "PROVA DE SCIENCE DO 3º ANO 🐪 Seu pai acerta essas? #shorts",
+      "youtube": {
+        "status": "publicado",
+        "id": "NhlwIjRWYbs",
+        "url": "https://youtu.be/NhlwIjRWYbs",
+        "data": "2026-11-27",
+        "origem": "github-actions",
+        "sha256": "c2e363b00df0bc3d358efe3c1c607bd224c300ce73f3e137886b85a578f055f3"
+      },
+      "tiktok": {
+        "status": "rascunho",
+        "id": "v_inbox_file~v2.7712669618095294472",
+        "data": "2026-11-27",
+        "origem": "github-actions"
+      }
+    },
+    "videos/60-prova-matematica": {
+      "youtube": {
+        "status": "publicado",
+        "id": "pg1LwKjZvpw",
+        "url": "https://youtu.be/pg1LwKjZvpw",
+        "data": "2026-11-27",
+        "origem": "github-actions",
+        "sha256": "86be5c15cb0592683e81d2400827a3918ea9b0813f7d7e3e7756295eaefe758d"
+      },
+      "tiktok": {
+        "status": "pendente"
+      }
+    },
+    "shorts/matematica-2": {
+      "titulo": "PROVA DE MATEMÁTICA DO 3º ANO ✏️ Só gênio acerta todas! #shorts",
+      "youtube": {
+        "status": "publicado",
+        "id": "irVOY8vAOuI",
+        "url": "https://youtu.be/irVOY8vAOuI",
+        "data": "2026-11-27",
+        "origem": "github-actions",
+        "sha256": "8f102c26e53d362639fc2a06c39e77f0abfaa3f5460219e639cf68290b413a03"
+      },
+      "tiktok": {
+        "status": "rascunho",
+        "id": "v_inbox_file~v2.7712689218967832628",
+        "data": "2026-11-27",
+        "origem": "github-actions"
+      }
+    },
+    "videos/42-prova-historia": {
+      "youtube": {
+        "status": "publicado",
+        "id": "coK3jodkgU8",
+        "url": "https://youtu.be/coK3jodkgU8",
+        "data": "2026-11-19",
+        "origem": "github-actions",
+        "sha256": "eaa6eba37d0149163cd6559a7a77647efdecfebd0c9ce872937aae6c6f4c34bb"
+      },
+      "tiktok": {
+        "status": "pendente"
+      }
+    },
+    "shorts/historia-3": {
+      "titulo": "PROVA DE HISTÓRIA DO 3º ANO! ⛵ Seu pai acerta essas? #shorts",
+      "youtube": {
+        "status": "publicado",
+        "id": "NPgi_73JATw",
+        "url": "https://youtu.be/NPgi_73JATw",
+        "data": "2026-11-19",
+        "origem": "github-actions",
+        "sha256": "d9f64d8d1360a8dc93dfd84dc090822043aab2fb3287d44e7e0802f10ed7566d"
+      },
+      "tiktok": {
+        "status": "pendente"
       }
     }
   }

@@ -7,8 +7,14 @@ Responda tudo em português do Brasil. Siga o `CLAUDE.md` e a memória do projet
 **POSTAR MENOS (Patrick, 2026-11-27):** agora sai **1 item DIA SIM, DIA NÃO** (longo 18h00 + Short 20h30), porque desde 20/11
 20 vídeos novos somaram só ~330 views (`estatisticas/analise-2026-11-27.md`). `INTERVALO_DIAS = 2` em `automacao/fila.py`.
 Com esse ritmo, **estoque de no máximo 2 prontos**; com 2 ou mais prontos, não produza nada nesta rodada.
-**Provas/material da escola do filho do Patrick: ACABOU.** Os últimos são os que já estavam em produção em 26/11
-(Science parte 2 em inglês e matemática do simulado). Não faça mais vídeo de escola, a não ser que o Patrick peça de novo.
+**Provas/material da escola do filho do Patrick: ACABOU** (não usar mais fotos/PDFs dele).
+**FOCO NOVO (Patrick, 2026-12-06): REVISÃO ESCOLAR GERAL.** A busca por escola é a única coisa que ainda cresce
+(Prova de Ciências 3º ano: 187 views + Short 196; vídeos gerais novos 0–7). Ver `estatisticas/plano-crescimento-2026-12-06.md`.
+- Conteúdo geral do currículo (BNCC) da série e matéria, 3º ao 5º ano, sempre em português. Perguntas corretas, sem inventar.
+- Título = o que pais e alunos digitam + desafio: "PROVA DE CIÊNCIAS DO 4º ANO ✏️ 40 Questões: Você Passaria?".
+  Descrição com a matéria, o ano e os assuntos (palavras de busca). Short do próprio longo com matéria + ano no título.
+- Miniatura azul lisa, matéria e ano gigantes, número grande, Palito com cara de inteligente. 1ª pergunta em até 3 s.
+- Estilo diferente do vídeo anterior (`estilos-variados`). Itens `revisao-*` na fila (06/12).
 
 Antes eram **2 envios por dia, em horários diferentes** (Patrick, 2026-11-17): o **vídeo longo às 18h00** e o **Short às 20h30**
 de Brasília (pico do canal no Studio: 18h–21h todo dia). O workflow **Publicar do dia** agenda o 1º item `pronto`
@@ -165,11 +171,14 @@ copiar" (https://claude.ai/artifact/HpiLhDUBrcT8wjDEp8iUGJ). Regras:
      temas abstratos (palavras, cores, sentimentos) ou bandeiras/logos (bandeiras SVG, simple-icons CC0).
    - Item sem `referencia` (tema próprio): produza direto pelo `tema`/`obs`, seguindo "O QUE SEGURA O PÚBLICO".
    - **Miniatura pelo Google Flow (Patrick, 2026-11-12):** além da miniatura por código (reserva), grave em
-     `youtube/prompt-flow.txt` um prompt pronto para o Google Flow (Palito, boneco de palito, enorme em pânico;
-     título grande; elementos do tema gigantes; fundo colorido com raios; faixa "VOCÊ CONSEGUE?"). Não precisa
-     mandar ao Patrick: a rotina de hora em hora (`fila/MINIATURAS-FLOW.md`) gera no Flow assim que o PC ligar e troca.
+     `youtube/prompt-flow.txt` um prompt pronto para o Google Flow (modelo: `videos/59-science-2/youtube/prompt-flow.txt`:
+     fundo azul liso, número/título grande, desafio literal, Palito enorme com CARA DE INTELIGENTE, nunca em pânico).
+     Não precisa mandar ao Patrick: a tarefa das miniaturas (`fila/MINIATURAS-FLOW.md`) gera no Flow assim que o PC
+     ligar e troca. **Nunca** crie `youtube/miniatura-flow.ok` nem `thumbnail-codigo.jpg` você mesmo (2026-12-02):
+     isso marca a miniatura como "já do Flow" e ela nunca é trocada. Vale também para vídeo "publicado JÁ pela branch".
    - Vídeo longo com kit completo em `youtube/`: título, descrição, tags e **miniatura** (título emocional grande,
-     elementos recortados gigantes, **fundo colorido com raios**, Palito enorme em pânico, faixa "VOCÊ CONSEGUE?").
+     elementos recortados gigantes, fundo azul liso, Palito enorme com cara de inteligente, "VOCÊ CONSEGUE?"): é só
+     reserva até a do Google Flow entrar.
    - Short 9:16 com movimento, **tirado do próprio longo**: use `shorts/do_longo.py` (exemplos `shorts/portugal-1`,
      `jogador-pais-1`, `pais-filhos-1`, `selecoes-1`, `animal-pais-1`) ou copie `shorts/modelo/` quando o longo tiver
      molde próprio. 4 ou 5 perguntas do longo, mesmas fotos reais. **VARIAR (Patrick, 2026-11-22):** o cartão
