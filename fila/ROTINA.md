@@ -15,6 +15,10 @@ Com esse ritmo, **estoque de no máximo 2 prontos**; com 2 ou mais prontos, não
   Descrição com a matéria, o ano e os assuntos (palavras de busca). Short do próprio longo com matéria + ano no título.
 - Miniatura azul lisa, matéria e ano gigantes, número grande, Palito com cara de inteligente. 1ª pergunta em até 3 s.
 - Estilo diferente do vídeo anterior (`estilos-variados`). Itens `revisao-*` na fila (06/12).
+**FÉRIAS (Patrick, 2026-12-07): dezembro a janeiro = TEMAS DO MOMENTO** (itens `revisao-*` ficam `esperando` até fevereiro).
+Pesquisa 07/12 no YouTube BR (últimos 30 dias): música do TikTok com emojis 400–870 mil; jogo das escolhas de Natal
+("escolha seu presente") 155–655 mil; anime 280–385 mil (imagens com dono: evitar). Regras: sem áudio/letra de música,
+sem imagens de filmes/desenhos/jogos com dono; Natal publicado antes de 20/12.
 
 Antes eram **2 envios por dia, em horários diferentes** (Patrick, 2026-11-17): o **vídeo longo às 18h00** e o **Short às 20h30**
 de Brasília (pico do canal no Studio: 18h–21h todo dia). O workflow **Publicar do dia** agenda o 1º item `pronto`
