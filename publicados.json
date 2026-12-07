@@ -1744,6 +1744,20 @@
       "tiktok": {
         "status": "pendente"
       }
+    },
+    "videos/61-escolha-presente-natal": {
+      "youtube": {
+        "status": "publicado",
+        "id": "gdZWXMrtvJ4",
+        "url": "https://youtu.be/gdZWXMrtvJ4",
+        "data": "2026-12-07",
+        "origem": "github-actions",
+        "sha256": "35c02eb6475e7a71d937039dbc2f718d2a9a7c36198dce65ed66cc90458c799f",
+        "no_ar_em": "2026-12-07T21:00:00Z"
+      },
+      "tiktok": {
+        "status": "pendente"
+      }
     }
   }
 }
