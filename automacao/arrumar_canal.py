@@ -21,8 +21,8 @@ PLAYLISTS = [
     ("Quiz de Futebol ⚽ Craques, Times e Desafios",
      "Escudos, jogadores, seleções e times de A a Z. Você manja de futebol?",
      ["FUTEBOL", "TIMES", "JOGADOR", "CRAQUE", "SELECAO", "CLUBE", "CARREIRA", "QUEM JOGOU"], True),
-    ("Provas do 3º Ano ✏️ Revisão de Português, Matemática, Ciências e História",
-     "Quizzes de revisão para o 3º ano do ensino fundamental: português, matemática, ciências, história, geografia e inglês. "
+    ("Revisão Escolar ✏️ Provas do 3º ao 9º Ano: Português, Matemática, Ciências e Mais",
+     "Quizzes de revisão do ensino fundamental (3º ao 9º ano): português, matemática, ciências, história, geografia e inglês. "
      "Ótimo para estudar para a prova brincando.",
      ["3º ANO", "3O ANO", "3RD GRADE", "5º ANO", "6º AO 9º", "5º AO 9º"], True),
     ("Animais e Fotos Reais 🦁 Adivinhe pela Foto",
