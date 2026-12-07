@@ -1,0 +1,1334 @@
+[
+ {
+  "n": 1,
+  "fase": 1,
+  "fase_titulo": "O PRESENTE",
+  "fase_emoji": "🎁",
+  "fase_fala": "Fase um: o presente! Qual caixa você abre?",
+  "cores": [
+   "rosa",
+   "dourada",
+   "verde"
+  ],
+  "caixas": [
+   {
+    "emoji": "🧦",
+    "nome": "uma meia",
+    "tipo": "mico"
+   },
+   {
+    "emoji": "🎮",
+    "nome": "um videogame",
+    "tipo": "top"
+   },
+   {
+    "emoji": "⚽",
+    "nome": "uma bola",
+    "tipo": "legal"
+   }
+  ],
+  "fala_q": "Rosa, dourada ou verde? Escolhe!",
+  "falas_a": [
+   "Na rosa... uma meia! Que mico!",
+   "Na dourada... um videogame! Que sorte!",
+   "E na verde... uma bola!"
+  ],
+  "count": 4.0,
+  "final": false
+ },
+ {
+  "n": 2,
+  "fase": 1,
+  "fase_titulo": "O PRESENTE",
+  "fase_emoji": "🎁",
+  "fase_fala": null,
+  "cores": [
+   "vermelha",
+   "azul",
+   "prata"
+  ],
+  "caixas": [
+   {
+    "emoji": "🧸",
+    "nome": "um ursinho",
+    "tipo": "legal"
+   },
+   {
+    "emoji": "🚲",
+    "nome": "uma bicicleta",
+    "tipo": "top"
+   },
+   {
+    "emoji": "🧼",
+    "nome": "um sabonete",
+    "tipo": "mico"
+   }
+  ],
+  "fala_q": "Vermelha, azul ou prateada? Qual você abre?",
+  "falas_a": [
+   "Na vermelha... um ursinho!",
+   "Na azul... uma bicicleta! Esse é o bom!",
+   "E na prateada... um sabonete! Ai, que azar!"
+  ],
+  "count": 4.0,
+  "final": false
+ },
+ {
+  "n": 3,
+  "fase": 1,
+  "fase_titulo": "O PRESENTE",
+  "fase_emoji": "🎁",
+  "fase_fala": null,
+  "cores": [
+   "roxa",
+   "laranja",
+   "branca"
+  ],
+  "caixas": [
+   {
+    "emoji": "📱",
+    "nome": "um celular novo",
+    "tipo": "top"
+   },
+   {
+    "emoji": "📦",
+    "nome": "uma caixa vazia",
+    "tipo": "mico"
+   },
+   {
+    "emoji": "🎧",
+    "nome": "um fone de ouvido",
+    "tipo": "legal"
+   }
+  ],
+  "fala_q": "Roxa, laranja ou branca? E agora?",
+  "falas_a": [
+   "Na roxa... um celular novo! Uhuul!",
+   "Na laranja... uma caixa vazia! Vixe!",
+   "E na branca... um fone de ouvido!"
+  ],
+  "count": 5.0,
+  "final": false
+ },
+ {
+  "n": 4,
+  "fase": 1,
+  "fase_titulo": "O PRESENTE",
+  "fase_emoji": "🎁",
+  "fase_fala": null,
+  "cores": [
+   "preta",
+   "dourada",
+   "turquesa"
+  ],
+  "caixas": [
+   {
+    "emoji": "📘",
+    "nome": "um livro de tabuada",
+    "tipo": "mico"
+   },
+   {
+    "emoji": "🛹",
+    "nome": "um skate",
+    "tipo": "top"
+   },
+   {
+    "emoji": "🎲",
+    "nome": "um jogo de tabuleiro",
+    "tipo": "legal"
+   }
+  ],
+  "fala_q": "Preta, dourada ou turquesa? Pensa bem!",
+  "falas_a": [
+   "Na preta... um livro de tabuada! Ninguém merece!",
+   "Na dourada... um skate! Tirou a sorte grande!",
+   "E na turquesa... um jogo de tabuleiro!"
+  ],
+  "count": 5.0,
+  "final": false
+ },
+ {
+  "n": 5,
+  "fase": 1,
+  "fase_titulo": "O PRESENTE",
+  "fase_emoji": "🎁",
+  "fase_fala": null,
+  "cores": [
+   "verde",
+   "vermelha",
+   "rosa"
+  ],
+  "caixas": [
+   {
+    "emoji": "🏎️",
+    "nome": "um carrinho de controle remoto",
+    "tipo": "top"
+   },
+   {
+    "emoji": "☂️",
+    "nome": "um guarda-chuva",
+    "tipo": "mico"
+   },
+   {
+    "emoji": "🎸",
+    "nome": "um violão",
+    "tipo": "legal"
+   }
+  ],
+  "fala_q": "Verde, vermelha ou rosa? Vai na intuição!",
+  "falas_a": [
+   "Na verde... um carrinho de controle remoto! Olha que demais!",
+   "Na vermelha... um guarda-chuva! Coitado de quem pegou!",
+   "E na rosa... um violão!"
+  ],
+  "count": 5.0,
+  "final": false
+ },
+ {
+  "n": 6,
+  "fase": 1,
+  "fase_titulo": "O PRESENTE",
+  "fase_emoji": "🎁",
+  "fase_fala": null,
+  "cores": [
+   "azul",
+   "marrom",
+   "dourada"
+  ],
+  "caixas": [
+   {
+    "emoji": "🧻",
+    "nome": "papel higiênico",
+    "tipo": "mico"
+   },
+   {
+    "emoji": "💻",
+    "nome": "um notebook",
+    "tipo": "top"
+   },
+   {
+    "emoji": "⌚",
+    "nome": "um relógio",
+    "tipo": "legal"
+   }
+  ],
+  "fala_q": "Azul, marrom ou dourada? Qual delas?",
+  "falas_a": [
+   "Na azul... papel higiênico! Hahaha, que fria!",
+   "Na marrom... um notebook! Presentão!",
+   "E na dourada... um relógio!"
+  ],
+  "count": 5.0,
+  "final": false
+ },
+ {
+  "n": 7,
+  "fase": 2,
+  "fase_titulo": "A CEIA",
+  "fase_emoji": "🍗",
+  "fase_fala": "Fase dois: a ceia de Natal! O que vai pro seu prato?",
+  "cores": [
+   "prata",
+   "roxa",
+   "laranja"
+  ],
+  "caixas": [
+   {
+    "emoji": "🍗",
+    "nome": "um frango assado",
+    "tipo": "top"
+   },
+   {
+    "emoji": "🍇",
+    "nome": "uva-passa no arroz",
+    "tipo": "mico"
+   },
+   {
+    "emoji": "🍚",
+    "nome": "arroz branquinho",
+    "tipo": "legal"
+   }
+  ],
+  "fala_q": "Prateada, roxa ou laranja? Essa é difícil!",
+  "falas_a": [
+   "Na prateada... um frango assado! Que sorte!",
+   "Na roxa... uva-passa no arroz! Tá de brincadeira!",
+   "E na laranja... arroz branquinho!"
+  ],
+  "count": 5.0,
+  "final": false
+ },
+ {
+  "n": 8,
+  "fase": 2,
+  "fase_titulo": "A CEIA",
+  "fase_emoji": "🍗",
+  "fase_fala": null,
+  "cores": [
+   "turquesa",
+   "rosa",
+   "preta"
+  ],
+  "caixas": [
+   {
+    "emoji": "🥣",
+    "nome": "sopa de chuchu",
+    "tipo": "mico"
+   },
+   {
+    "emoji": "🍕",
+    "nome": "uma pizza",
+    "tipo": "top"
+   },
+   {
+    "emoji": "🥗",
+    "nome": "salada",
+    "tipo": "legal"
+   }
+  ],
+  "fala_q": "Turquesa, rosa ou preta? Rápido, escolhe!",
+  "falas_a": [
+   "Na turquesa... sopa de chuchu! Socorro!",
+   "Na rosa... uma pizza! Esse é o bom!",
+   "E na preta... salada!"
+  ],
+  "count": 5.0,
+  "final": false
+ },
+ {
+  "n": 9,
+  "fase": 2,
+  "fase_titulo": "A CEIA",
+  "fase_emoji": "🍗",
+  "fase_fala": null,
+  "cores": [
+   "branca",
+   "vermelha",
+   "azul"
+  ],
+  "caixas": [
+   {
+    "emoji": "🥦",
+    "nome": "brócolis",
+    "tipo": "mico"
+   },
+   {
+    "emoji": "🎂",
+    "nome": "bolo de chocolate",
+    "tipo": "top"
+   },
+   {
+    "emoji": "🍮",
+    "nome": "pudim",
+    "tipo": "legal"
+   }
+  ],
+  "fala_q": "Branca, vermelha ou azul? Confia no coração!",
+  "falas_a": [
+   "Na branca... brócolis! Quem pegou, chorou!",
+   "Na vermelha... bolo de chocolate! Uhuul!",
+   "E na azul... pudim!"
+  ],
+  "count": 5.0,
+  "final": false
+ },
+ {
+  "n": 10,
+  "fase": 2,
+  "fase_titulo": "A CEIA",
+  "fase_emoji": "🍗",
+  "fase_fala": null,
+  "cores": [
+   "rosa",
+   "dourada",
+   "verde"
+  ],
+  "caixas": [
+   {
+    "emoji": "🍉",
+    "nome": "melancia",
+    "tipo": "legal"
+   },
+   {
+    "emoji": "🍨",
+    "nome": "sorvete",
+    "tipo": "top"
+   },
+   {
+    "emoji": "🌶️",
+    "nome": "pimenta",
+    "tipo": "mico"
+   }
+  ],
+  "fala_q": "Rosa, dourada ou verde? Hum... qual?",
+  "falas_a": [
+   "Na rosa... melancia!",
+   "Na dourada... sorvete! Tirou a sorte grande!",
+   "E na verde... pimenta! Que mico!"
+  ],
+  "count": 5.0,
+  "final": false
+ },
+ {
+  "n": 11,
+  "fase": 2,
+  "fase_titulo": "A CEIA",
+  "fase_emoji": "🍗",
+  "fase_fala": null,
+  "cores": [
+   "vermelha",
+   "azul",
+   "prata"
+  ],
+  "caixas": [
+   {
+    "emoji": "🥪",
+    "nome": "um sanduíche",
+    "tipo": "legal"
+   },
+   {
+    "emoji": "🍔",
+    "nome": "um hambúrguer",
+    "tipo": "top"
+   },
+   {
+    "emoji": "🍞",
+    "nome": "pão velho",
+    "tipo": "mico"
+   }
+  ],
+  "fala_q": "Vermelha, azul ou prateada? Escolhe uma!",
+  "falas_a": [
+   "Na vermelha... um sanduíche!",
+   "Na azul... um hambúrguer! Olha que demais!",
+   "E na prateada... pão velho! Ai, que azar!"
+  ],
+  "count": 5.0,
+  "final": false
+ },
+ {
+  "n": 12,
+  "fase": 2,
+  "fase_titulo": "A CEIA",
+  "fase_emoji": "🍗",
+  "fase_fala": null,
+  "cores": [
+   "roxa",
+   "laranja",
+   "branca"
+  ],
+  "caixas": [
+   {
+    "emoji": "🥚",
+    "nome": "ovo cozido",
+    "tipo": "mico"
+   },
+   {
+    "emoji": "🍫",
+    "nome": "uma barra de chocolate",
+    "tipo": "top"
+   },
+   {
+    "emoji": "🍪",
+    "nome": "biscoito",
+    "tipo": "legal"
+   }
+  ],
+  "fala_q": "Roxa, laranja ou branca? E essa?",
+  "falas_a": [
+   "Na roxa... ovo cozido! Vixe!",
+   "Na laranja... uma barra de chocolate! Presentão!",
+   "E na branca... biscoito!"
+  ],
+  "count": 5.0,
+  "final": false
+ },
+ {
+  "n": 13,
+  "fase": 3,
+  "fase_titulo": "A ROUPA",
+  "fase_emoji": "👕",
+  "fase_fala": "Fase três: a roupa da noite de Natal!",
+  "cores": [
+   "preta",
+   "dourada",
+   "turquesa"
+  ],
+  "caixas": [
+   {
+    "emoji": "🧥",
+    "nome": "um casaco que pinica",
+    "tipo": "mico"
+   },
+   {
+    "emoji": "🎅",
+    "nome": "fantasia de Papai Noel",
+    "tipo": "top"
+   },
+   {
+    "emoji": "👕",
+    "nome": "camiseta nova",
+    "tipo": "legal"
+   }
+  ],
+  "fala_q": "Preta, dourada ou turquesa? Escolhe!",
+  "falas_a": [
+   "Na preta... um casaco que pinica! Ninguém merece!",
+   "Na dourada... fantasia de Papai Noel! Que sorte!",
+   "E na turquesa... camiseta nova!"
+  ],
+  "count": 5.0,
+  "final": false
+ },
+ {
+  "n": 14,
+  "fase": 3,
+  "fase_titulo": "A ROUPA",
+  "fase_emoji": "👕",
+  "fase_fala": null,
+  "cores": [
+   "verde",
+   "vermelha",
+   "rosa"
+  ],
+  "caixas": [
+   {
+    "emoji": "👞",
+    "nome": "um sapato apertado",
+    "tipo": "mico"
+   },
+   {
+    "emoji": "🧢",
+    "nome": "um boné",
+    "tipo": "legal"
+   },
+   {
+    "emoji": "👟",
+    "nome": "um tênis novo",
+    "tipo": "top"
+   }
+  ],
+  "fala_q": "Verde, vermelha ou rosa? Qual você abre?",
+  "falas_a": [
+   "Na verde... um sapato apertado! Coitado de quem pegou!",
+   "Na vermelha... um boné!",
+   "E na rosa... um tênis novo! Esse é o bom!"
+  ],
+  "count": 5.0,
+  "final": false
+ },
+ {
+  "n": 15,
+  "fase": 3,
+  "fase_titulo": "A ROUPA",
+  "fase_emoji": "👕",
+  "fase_fala": null,
+  "cores": [
+   "azul",
+   "marrom",
+   "dourada"
+  ],
+  "caixas": [
+   {
+    "emoji": "👑",
+    "nome": "uma coroa de rei",
+    "tipo": "top"
+   },
+   {
+    "emoji": "👒",
+    "nome": "chapéu de vovó",
+    "tipo": "mico"
+   },
+   {
+    "emoji": "🕶️",
+    "nome": "óculos escuros",
+    "tipo": "legal"
+   }
+  ],
+  "fala_q": "Azul, marrom ou dourada? E agora?",
+  "falas_a": [
+   "Na azul... uma coroa de rei! Uhuul!",
+   "Na marrom... chapéu de vovó! Hahaha, que fria!",
+   "E na dourada... óculos escuros!"
+  ],
+  "count": 5.0,
+  "final": false
+ },
+ {
+  "n": 16,
+  "fase": 3,
+  "fase_titulo": "A ROUPA",
+  "fase_emoji": "👕",
+  "fase_fala": null,
+  "cores": [
+   "prata",
+   "roxa",
+   "laranja"
+  ],
+  "caixas": [
+   {
+    "emoji": "🦸",
+    "nome": "capa de super-herói",
+    "tipo": "top"
+   },
+   {
+    "emoji": "🧣",
+    "nome": "um cachecol",
+    "tipo": "legal"
+   },
+   {
+    "emoji": "👢",
+    "nome": "uma bota de chuva",
+    "tipo": "mico"
+   }
+  ],
+  "fala_q": "Prateada, roxa ou laranja? Pensa bem!",
+  "falas_a": [
+   "Na prateada... capa de super-herói! Tirou a sorte grande!",
+   "Na roxa... um cachecol!",
+   "E na laranja... uma bota de chuva! Tá de brincadeira!"
+  ],
+  "count": 5.0,
+  "final": false
+ },
+ {
+  "n": 17,
+  "fase": 3,
+  "fase_titulo": "A ROUPA",
+  "fase_emoji": "👕",
+  "fase_fala": null,
+  "cores": [
+   "turquesa",
+   "rosa",
+   "preta"
+  ],
+  "caixas": [
+   {
+    "emoji": "🦖",
+    "nome": "fantasia de dinossauro",
+    "tipo": "top"
+   },
+   {
+    "emoji": "🤡",
+    "nome": "roupa de palhaço",
+    "tipo": "mico"
+   },
+   {
+    "emoji": "👗",
+    "nome": "roupa de festa",
+    "tipo": "legal"
+   }
+  ],
+  "fala_q": "Turquesa, rosa ou preta? Vai na intuição!",
+  "falas_a": [
+   "Na turquesa... fantasia de dinossauro! Olha que demais!",
+   "Na rosa... roupa de palhaço! Socorro!",
+   "E na preta... roupa de festa!"
+  ],
+  "count": 5.0,
+  "final": false
+ },
+ {
+  "n": 18,
+  "fase": 3,
+  "fase_titulo": "A ROUPA",
+  "fase_emoji": "👕",
+  "fase_fala": null,
+  "cores": [
+   "branca",
+   "vermelha",
+   "azul"
+  ],
+  "caixas": [
+   {
+    "emoji": "🥊",
+    "nome": "luvas de boxe",
+    "tipo": "top"
+   },
+   {
+    "emoji": "🎒",
+    "nome": "uma mochila",
+    "tipo": "legal"
+   },
+   {
+    "emoji": "👜",
+    "nome": "bolsa da vovó",
+    "tipo": "mico"
+   }
+  ],
+  "fala_q": "Branca, vermelha ou azul? Qual delas?",
+  "falas_a": [
+   "Na branca... luvas de boxe! Presentão!",
+   "Na vermelha... uma mochila!",
+   "E na azul... bolsa da vovó! Quem pegou, chorou!"
+  ],
+  "count": 5.0,
+  "final": false
+ },
+ {
+  "n": 19,
+  "fase": 4,
+  "fase_titulo": "O BICHINHO",
+  "fase_emoji": "🐶",
+  "fase_fala": "Fase quatro: o Papai Noel te deu um bichinho!",
+  "cores": [
+   "rosa",
+   "dourada",
+   "verde"
+  ],
+  "caixas": [
+   {
+    "emoji": "🐟",
+    "nome": "um peixinho",
+    "tipo": "legal"
+   },
+   {
+    "emoji": "🐶",
+    "nome": "um cachorrinho",
+    "tipo": "top"
+   },
+   {
+    "emoji": "🦟",
+    "nome": "um mosquito",
+    "tipo": "mico"
+   }
+  ],
+  "fala_q": "Rosa, dourada ou verde? Essa é difícil!",
+  "falas_a": [
+   "Na rosa... um peixinho!",
+   "Na dourada... um cachorrinho! Que sorte!",
+   "E na verde... um mosquito! Que mico!"
+  ],
+  "count": 5.0,
+  "final": false
+ },
+ {
+  "n": 20,
+  "fase": 4,
+  "fase_titulo": "O BICHINHO",
+  "fase_emoji": "🐶",
+  "fase_fala": null,
+  "cores": [
+   "vermelha",
+   "azul",
+   "prata"
+  ],
+  "caixas": [
+   {
+    "emoji": "🐱",
+    "nome": "um gatinho",
+    "tipo": "top"
+   },
+   {
+    "emoji": "🐢",
+    "nome": "uma tartaruga",
+    "tipo": "legal"
+   },
+   {
+    "emoji": "🐛",
+    "nome": "uma lagarta",
+    "tipo": "mico"
+   }
+  ],
+  "fala_q": "Vermelha, azul ou prateada? Rápido, escolhe!",
+  "falas_a": [
+   "Na vermelha... um gatinho! Esse é o bom!",
+   "Na azul... uma tartaruga!",
+   "E na prateada... uma lagarta! Ai, que azar!"
+  ],
+  "count": 5.0,
+  "final": false
+ },
+ {
+  "n": 21,
+  "fase": 4,
+  "fase_titulo": "O BICHINHO",
+  "fase_emoji": "🐶",
+  "fase_fala": null,
+  "cores": [
+   "roxa",
+   "laranja",
+   "branca"
+  ],
+  "caixas": [
+   {
+    "emoji": "🦄",
+    "nome": "um unicórnio",
+    "tipo": "top"
+   },
+   {
+    "emoji": "🐌",
+    "nome": "uma lesma",
+    "tipo": "mico"
+   },
+   {
+    "emoji": "🐰",
+    "nome": "um coelho",
+    "tipo": "legal"
+   }
+  ],
+  "fala_q": "Roxa, laranja ou branca? Confia no coração!",
+  "falas_a": [
+   "Na roxa... um unicórnio! Uhuul!",
+   "Na laranja... uma lesma! Vixe!",
+   "E na branca... um coelho!"
+  ],
+  "count": 5.0,
+  "final": false
+ },
+ {
+  "n": 22,
+  "fase": 4,
+  "fase_titulo": "O BICHINHO",
+  "fase_emoji": "🐶",
+  "fase_fala": null,
+  "cores": [
+   "preta",
+   "dourada",
+   "turquesa"
+  ],
+  "caixas": [
+   {
+    "emoji": "🦜",
+    "nome": "um papagaio",
+    "tipo": "legal"
+   },
+   {
+    "emoji": "🕷️",
+    "nome": "uma aranha",
+    "tipo": "mico"
+   },
+   {
+    "emoji": "🐧",
+    "nome": "um pinguim",
+    "tipo": "top"
+   }
+  ],
+  "fala_q": "Preta, dourada ou turquesa? Hum... qual?",
+  "falas_a": [
+   "Na preta... um papagaio!",
+   "Na dourada... uma aranha! Ninguém merece!",
+   "E na turquesa... um pinguim! Tirou a sorte grande!"
+  ],
+  "count": 5.0,
+  "final": false
+ },
+ {
+  "n": 23,
+  "fase": 4,
+  "fase_titulo": "O BICHINHO",
+  "fase_emoji": "🐶",
+  "fase_fala": null,
+  "cores": [
+   "verde",
+   "vermelha",
+   "rosa"
+  ],
+  "caixas": [
+   {
+    "emoji": "🐹",
+    "nome": "um hamster",
+    "tipo": "legal"
+   },
+   {
+    "emoji": "🐀",
+    "nome": "um rato",
+    "tipo": "mico"
+   },
+   {
+    "emoji": "🐉",
+    "nome": "um dragão",
+    "tipo": "top"
+   }
+  ],
+  "fala_q": "Verde, vermelha ou rosa? Escolhe uma!",
+  "falas_a": [
+   "Na verde... um hamster!",
+   "Na vermelha... um rato! Coitado de quem pegou!",
+   "E na rosa... um dragão! Olha que demais!"
+  ],
+  "count": 5.0,
+  "final": false
+ },
+ {
+  "n": 24,
+  "fase": 4,
+  "fase_titulo": "O BICHINHO",
+  "fase_emoji": "🐶",
+  "fase_fala": null,
+  "cores": [
+   "azul",
+   "marrom",
+   "dourada"
+  ],
+  "caixas": [
+   {
+    "emoji": "🐴",
+    "nome": "um cavalo",
+    "tipo": "top"
+   },
+   {
+    "emoji": "🦆",
+    "nome": "um pato",
+    "tipo": "legal"
+   },
+   {
+    "emoji": "🦂",
+    "nome": "um escorpião",
+    "tipo": "mico"
+   }
+  ],
+  "fala_q": "Azul, marrom ou dourada? E essa?",
+  "falas_a": [
+   "Na azul... um cavalo! Presentão!",
+   "Na marrom... um pato!",
+   "E na dourada... um escorpião! Hahaha, que fria!"
+  ],
+  "count": 5.0,
+  "final": false
+ },
+ {
+  "n": 25,
+  "fase": 5,
+  "fase_titulo": "AS FÉRIAS",
+  "fase_emoji": "🏖️",
+  "fase_fala": "Fase cinco: pra onde você vai nas férias?",
+  "cores": [
+   "prata",
+   "roxa",
+   "laranja"
+  ],
+  "caixas": [
+   {
+    "emoji": "🧹",
+    "nome": "arrumar o quarto",
+    "tipo": "mico"
+   },
+   {
+    "emoji": "🏖️",
+    "nome": "praia",
+    "tipo": "top"
+   },
+   {
+    "emoji": "⛺",
+    "nome": "acampamento",
+    "tipo": "legal"
+   }
+  ],
+  "fala_q": "Prateada, roxa ou laranja? Escolhe!",
+  "falas_a": [
+   "Na prateada... arrumar o quarto! Tá de brincadeira!",
+   "Na roxa... praia! Que sorte!",
+   "E na laranja... acampamento!"
+  ],
+  "count": 5.0,
+  "final": false
+ },
+ {
+  "n": 26,
+  "fase": 5,
+  "fase_titulo": "AS FÉRIAS",
+  "fase_emoji": "🏖️",
+  "fase_fala": null,
+  "cores": [
+   "turquesa",
+   "rosa",
+   "preta"
+  ],
+  "caixas": [
+   {
+    "emoji": "🚀",
+    "nome": "viagem ao espaço",
+    "tipo": "top"
+   },
+   {
+    "emoji": "🎢",
+    "nome": "parque de diversões",
+    "tipo": "legal"
+   },
+   {
+    "emoji": "🏦",
+    "nome": "fila do banco",
+    "tipo": "mico"
+   }
+  ],
+  "fala_q": "Turquesa, rosa ou preta? Qual você abre?",
+  "falas_a": [
+   "Na turquesa... viagem ao espaço! Esse é o bom!",
+   "Na rosa... parque de diversões!",
+   "E na preta... fila do banco! Socorro!"
+  ],
+  "count": 5.0,
+  "final": false
+ },
+ {
+  "n": 27,
+  "fase": 5,
+  "fase_titulo": "AS FÉRIAS",
+  "fase_emoji": "🏖️",
+  "fase_fala": null,
+  "cores": [
+   "branca",
+   "vermelha",
+   "azul"
+  ],
+  "caixas": [
+   {
+    "emoji": "🦷",
+    "nome": "dentista",
+    "tipo": "mico"
+   },
+   {
+    "emoji": "🐄",
+    "nome": "fazenda",
+    "tipo": "legal"
+   },
+   {
+    "emoji": "🏝️",
+    "nome": "uma ilha só sua",
+    "tipo": "top"
+   }
+  ],
+  "fala_q": "Branca, vermelha ou azul? E agora?",
+  "falas_a": [
+   "Na branca... dentista! Quem pegou, chorou!",
+   "Na vermelha... fazenda!",
+   "E na azul... uma ilha só sua! Uhuul!"
+  ],
+  "count": 5.0,
+  "final": false
+ },
+ {
+  "n": 28,
+  "fase": 5,
+  "fase_titulo": "AS FÉRIAS",
+  "fase_emoji": "🏖️",
+  "fase_fala": null,
+  "cores": [
+   "rosa",
+   "dourada",
+   "verde"
+  ],
+  "caixas": [
+   {
+    "emoji": "🔧",
+    "nome": "consertar o carro",
+    "tipo": "mico"
+   },
+   {
+    "emoji": "🏊",
+    "nome": "piscina",
+    "tipo": "legal"
+   },
+   {
+    "emoji": "🚢",
+    "nome": "um cruzeiro",
+    "tipo": "top"
+   }
+  ],
+  "fala_q": "Rosa, dourada ou verde? Pensa bem!",
+  "falas_a": [
+   "Na rosa... consertar o carro! Que mico!",
+   "Na dourada... piscina!",
+   "E na verde... um cruzeiro! Tirou a sorte grande!"
+  ],
+  "count": 5.0,
+  "final": false
+ },
+ {
+  "n": 29,
+  "fase": 5,
+  "fase_titulo": "AS FÉRIAS",
+  "fase_emoji": "🏖️",
+  "fase_fala": null,
+  "cores": [
+   "vermelha",
+   "azul",
+   "prata"
+  ],
+  "caixas": [
+   {
+    "emoji": "🦁",
+    "nome": "zoológico",
+    "tipo": "legal"
+   },
+   {
+    "emoji": "📝",
+    "nome": "aula de reforço",
+    "tipo": "mico"
+   },
+   {
+    "emoji": "⛄",
+    "nome": "ver neve",
+    "tipo": "top"
+   }
+  ],
+  "fala_q": "Vermelha, azul ou prateada? Vai na intuição!",
+  "falas_a": [
+   "Na vermelha... zoológico!",
+   "Na azul... aula de reforço! Ai, que azar!",
+   "E na prateada... ver neve! Olha que demais!"
+  ],
+  "count": 5.0,
+  "final": false
+ },
+ {
+  "n": 30,
+  "fase": 5,
+  "fase_titulo": "AS FÉRIAS",
+  "fase_emoji": "🏖️",
+  "fase_fala": null,
+  "cores": [
+   "roxa",
+   "laranja",
+   "branca"
+  ],
+  "caixas": [
+   {
+    "emoji": "🏰",
+    "nome": "um castelo",
+    "tipo": "top"
+   },
+   {
+    "emoji": "🧺",
+    "nome": "lavar roupa",
+    "tipo": "mico"
+   },
+   {
+    "emoji": "🎬",
+    "nome": "cinema",
+    "tipo": "legal"
+   }
+  ],
+  "fala_q": "Roxa, laranja ou branca? Qual delas?",
+  "falas_a": [
+   "Na roxa... um castelo! Presentão!",
+   "Na laranja... lavar roupa! Vixe!",
+   "E na branca... cinema!"
+  ],
+  "count": 5.0,
+  "final": false
+ },
+ {
+  "n": 31,
+  "fase": 6,
+  "fase_titulo": "O SUPERPODER",
+  "fase_emoji": "⚡",
+  "fase_fala": "Fase seis: o Papai Noel te deu um superpoder!",
+  "cores": [
+   "preta",
+   "dourada",
+   "turquesa"
+  ],
+  "caixas": [
+   {
+    "emoji": "👀",
+    "nome": "ver no escuro",
+    "tipo": "legal"
+   },
+   {
+    "emoji": "🦅",
+    "nome": "voar",
+    "tipo": "top"
+   },
+   {
+    "emoji": "😵",
+    "nome": "soluço sem fim",
+    "tipo": "mico"
+   }
+  ],
+  "fala_q": "Preta, dourada ou turquesa? Essa é difícil!",
+  "falas_a": [
+   "Na preta... ver no escuro!",
+   "Na dourada... voar! Que sorte!",
+   "E na turquesa... soluço sem fim! Ninguém merece!"
+  ],
+  "count": 5.0,
+  "final": false
+ },
+ {
+  "n": 32,
+  "fase": 6,
+  "fase_titulo": "O SUPERPODER",
+  "fase_emoji": "⚡",
+  "fase_fala": null,
+  "cores": [
+   "verde",
+   "vermelha",
+   "rosa"
+  ],
+  "caixas": [
+   {
+    "emoji": "🤧",
+    "nome": "espirrar purpurina",
+    "tipo": "mico"
+   },
+   {
+    "emoji": "👻",
+    "nome": "ficar invisível",
+    "tipo": "top"
+   },
+   {
+    "emoji": "⚡",
+    "nome": "correr muito rápido",
+    "tipo": "legal"
+   }
+  ],
+  "fala_q": "Verde, vermelha ou rosa? Rápido, escolhe!",
+  "falas_a": [
+   "Na verde... espirrar purpurina! Coitado de quem pegou!",
+   "Na vermelha... ficar invisível! Esse é o bom!",
+   "E na rosa... correr muito rápido!"
+  ],
+  "count": 5.0,
+  "final": false
+ },
+ {
+  "n": 33,
+  "fase": 6,
+  "fase_titulo": "O SUPERPODER",
+  "fase_emoji": "⚡",
+  "fase_fala": null,
+  "cores": [
+   "azul",
+   "marrom",
+   "dourada"
+  ],
+  "caixas": [
+   {
+    "emoji": "🐸",
+    "nome": "virar sapo",
+    "tipo": "mico"
+   },
+   {
+    "emoji": "💪",
+    "nome": "superforça",
+    "tipo": "legal"
+   },
+   {
+    "emoji": "🌀",
+    "nome": "teletransporte",
+    "tipo": "top"
+   }
+  ],
+  "fala_q": "Azul, marrom ou dourada? Confia no coração!",
+  "falas_a": [
+   "Na azul... virar sapo! Hahaha, que fria!",
+   "Na marrom... superforça!",
+   "E na dourada... teletransporte! Uhuul!"
+  ],
+  "count": 5.0,
+  "final": false
+ },
+ {
+  "n": 34,
+  "fase": 6,
+  "fase_titulo": "O SUPERPODER",
+  "fase_emoji": "⚡",
+  "fase_fala": null,
+  "cores": [
+   "prata",
+   "roxa",
+   "laranja"
+  ],
+  "caixas": [
+   {
+    "emoji": "🐾",
+    "nome": "falar com os bichos",
+    "tipo": "top"
+   },
+   {
+    "emoji": "🐠",
+    "nome": "respirar debaixo d'água",
+    "tipo": "legal"
+   },
+   {
+    "emoji": "🦶",
+    "nome": "chulé poderoso",
+    "tipo": "mico"
+   }
+  ],
+  "fala_q": "Prateada, roxa ou laranja? Hum... qual?",
+  "falas_a": [
+   "Na prateada... falar com os bichos! Tirou a sorte grande!",
+   "Na roxa... respirar debaixo d'água!",
+   "E na laranja... chulé poderoso! Tá de brincadeira!"
+  ],
+  "count": 5.0,
+  "final": false
+ },
+ {
+  "n": 35,
+  "fase": 6,
+  "fase_titulo": "O SUPERPODER",
+  "fase_emoji": "⚡",
+  "fase_fala": null,
+  "cores": [
+   "turquesa",
+   "rosa",
+   "preta"
+  ],
+  "caixas": [
+   {
+    "emoji": "💨",
+    "nome": "arroto trovão",
+    "tipo": "mico"
+   },
+   {
+    "emoji": "🧠",
+    "nome": "ler pensamentos",
+    "tipo": "legal"
+   },
+   {
+    "emoji": "⏰",
+    "nome": "parar o tempo",
+    "tipo": "top"
+   }
+  ],
+  "fala_q": "Turquesa, rosa ou preta? Escolhe uma!",
+  "falas_a": [
+   "Na turquesa... arroto trovão! Socorro!",
+   "Na rosa... ler pensamentos!",
+   "E na preta... parar o tempo! Olha que demais!"
+  ],
+  "count": 5.0,
+  "final": false
+ },
+ {
+  "n": 36,
+  "fase": 6,
+  "fase_titulo": "O SUPERPODER",
+  "fase_emoji": "⚡",
+  "fase_fala": null,
+  "cores": [
+   "branca",
+   "vermelha",
+   "azul"
+  ],
+  "caixas": [
+   {
+    "emoji": "🍬",
+    "nome": "fazer chover doce",
+    "tipo": "top"
+   },
+   {
+    "emoji": "🎤",
+    "nome": "falar só cantando",
+    "tipo": "mico"
+   },
+   {
+    "emoji": "🌋",
+    "nome": "soltar fogo pela mão",
+    "tipo": "legal"
+   }
+  ],
+  "fala_q": "A última escolha do Natal! Branca, vermelha ou azul?",
+  "falas_a": [
+   "Na branca... fazer chover doce! Presentão!",
+   "Na vermelha... falar só cantando! Quem pegou, chorou!",
+   "E na azul... soltar fogo pela mão!"
+  ],
+  "count": 5.0,
+  "final": true
+ }
+]
