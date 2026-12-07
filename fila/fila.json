@@ -968,16 +968,22 @@
     {
       "id": "2026-12-07-escolha-presente-natal",
       "tema": "ESCOLHA SEU PRESENTE DE NATAL 🎁 jogo das escolhas com o Palito",
-      "status": "aguardando",
+      "status": "pronto",
       "prioridade": 0,
-      "obs": "TEMA DO MOMENTO (pesquisa 07/12: 'Escolha seu presente! Rosa, dourado ou verde?' 655 mil em 2 sem.; outro 156 mil em 1 dia). Jogo das ESCOLHAS sem resposta certa: cada rodada 2 ou 3 caixas de presente (cor/laço/tamanho) e a pessoa escolhe; no fim revela o que tinha em cada uma e um resultado engraçado (ex.: 'seu Natal vai ser...'). Rodadas: presente, árvore, ceia, pijama, Papai Noel, viagem de férias. Desenhos/fotos livres, sem marcas. PUBLICAR ANTES DE 20/12. Título ex.: 'ESCOLHA SEU PRESENTE DE NATAL 🎁 Rosa, dourado ou verde? O que o Palito te deu?'. Short do próprio longo. Estilo diferente do anterior. Pede comentário: 'qual caixa você escolheu?'."
+      "obs": "TEMA DO MOMENTO (pesquisa 07/12: 'Escolha seu presente! Rosa, dourado ou verde?' 655 mil em 2 sem.; outro 156 mil em 1 dia). Jogo das ESCOLHAS sem resposta certa: cada rodada 2 ou 3 caixas de presente (cor/laço/tamanho) e a pessoa escolhe; no fim revela o que tinha em cada uma e um resultado engraçado (ex.: 'seu Natal vai ser...'). Rodadas: presente, árvore, ceia, pijama, Papai Noel, viagem de férias. Desenhos/fotos livres, sem marcas. PUBLICAR ANTES DE 20/12. Título ex.: 'ESCOLHA SEU PRESENTE DE NATAL 🎁 Rosa, dourado ou verde? O que o Palito te deu?'. Short do próprio longo. Estilo diferente do anterior. Pede comentário: 'qual caixa você escolheu?'. | FEITO (2026-12-07): vídeo 61, estilo NOVO (sem pergunta nem A/B/C): 36 rodadas em 6 fases (presente, ceia, roupa, bichinho, férias, superpoder), 3 caixas de presente coloridas por rodada, contagem pra escolher e as 3 abrem uma a uma (PRESENTÃO / LEGAL / MICO, só emojis); neve no fundo, cor por fase, contador 'CONTA SEUS PRESENTÕES', tela de resultado (0-9 / 10-17 / 18+), ~14,5 min, música Wallpaper. Short natal-1 (rodadas 1, 8, 23 e 36; chamada QUAL CAIXA VOCÊ ABRE?, música Sneaky Snitch, ~45 s).",
+      "video": "videos/61-escolha-presente-natal",
+      "short": "shorts/natal-1",
+      "titulo": "ESCOLHA SEU PRESENTE DE NATAL 🎁 Rosa, dourado ou verde? 36 escolhas: quantos presentões você pega? | Quiz Palito"
     },
     {
       "id": "2026-12-07-musica-tiktok-emojis",
       "tema": "ADIVINHE A MÚSICA DO TIKTOK PELOS EMOJIS 🎵 hits virais de 2026",
-      "status": "aguardando",
+      "status": "pronto",
       "prioridade": 1,
-      "obs": "TEMA DO MOMENTO (pesquisa 07/12: 'Adivinha a música do TikTok com emojis' 869 mil e MacaQuiz #21 397 mil em 2 sem.). SÓ EMOJIS + nome da música e do cantor ESCRITO na resposta: NUNCA tocar áudio da música nem mostrar letra (Content ID/direitos). Fundo com a música de sempre (Kevin MacLeod). Músicas virais 2025–2026 no Brasil (funk, sertanejo, pop; ex. Ana Castela, Emilly Vick) e alguns clássicos fáceis no começo. Conferir na web quais são os hits do momento. Título ex.: 'ADIVINHE A MÚSICA DO TIKTOK PELOS EMOJIS 🎵 30 hits virais de 2026'. Short do próprio longo. Estilo diferente do anterior."
+      "obs": "TEMA DO MOMENTO (pesquisa 07/12: 'Adivinha a música do TikTok com emojis' 869 mil e MacaQuiz #21 397 mil em 2 sem.). SÓ EMOJIS + nome da música e do cantor ESCRITO na resposta: NUNCA tocar áudio da música nem mostrar letra (Content ID/direitos). Fundo com a música de sempre (Kevin MacLeod). Músicas virais 2025–2026 no Brasil (funk, sertanejo, pop; ex. Ana Castela, Emilly Vick) e alguns clássicos fáceis no começo. Conferir na web quais são os hits do momento. Título ex.: 'ADIVINHE A MÚSICA DO TIKTOK PELOS EMOJIS 🎵 30 hits virais de 2026'. Short do próprio longo. Estilo diferente do anterior. | FEITO (2026-12-07): vídeo 62, estilo PALCO sem alternativas (só tempo): telão com os emojis do nome, holofotes, cronômetro redondo, DICA escrita e falada (o artista) no meio da contagem, resposta com nome da música e artista ESCRITOS + confete. 36 músicas em 4 níveis de 9 (ranking TikTok Brasil 2026: Peão Todo Tatuado, Morena, Jetski, Cravo e Canela, Lua Cheia, Hate That I Made You Love Me; mais tocadas 2025: P do Pecado, Tubarões, Coração Partido...; clássicos virais nos fáceis). Nenhum áudio/letra de música. ~12,3 min, música Carefree. Short musica-1 (Morango do Nordeste, Pipoco, Peão Todo Tatuado, Apaga Apaga Apaga; chamada SÓ COM EMOJIS! VOCÊ ACERTA?, música Fluffing a Duck).",
+      "video": "videos/62-musica-emojis",
+      "short": "shorts/musica-1",
+      "titulo": "ADIVINHE A MÚSICA DO TIKTOK PELOS EMOJIS 🎵 36 hits: as últimas são IMPOSSÍVEIS! | Quiz Palito"
     }
   ]
 }
