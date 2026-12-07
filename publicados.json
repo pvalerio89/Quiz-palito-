@@ -1758,6 +1758,21 @@
       "tiktok": {
         "status": "pendente"
       }
+    },
+    "shorts/natal-1": {
+      "titulo": "ESCOLHA SEU PRESENTE DE NATAL 🎁 Qual caixa você abre? #shorts",
+      "youtube": {
+        "status": "publicado",
+        "id": "9yKXb7Wox9E",
+        "url": "https://youtu.be/9yKXb7Wox9E",
+        "data": "2026-12-07",
+        "origem": "github-actions",
+        "sha256": "cf6647e2cabd3d80ee293d9d22266b093d63579a089fb8d0b8c22720bf0b45f5",
+        "no_ar_em": "2026-12-07T23:30:00Z"
+      },
+      "tiktok": {
+        "status": "pendente"
+      }
     }
   }
 }
