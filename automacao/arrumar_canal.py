@@ -5,7 +5,7 @@ Uso (no GitHub Actions, com os Secrets do YouTube):
   python automacao/arrumar_canal.py aplicar  # cria/atualiza as playlists e a descrição
 Pode rodar quantas vezes quiser: não duplica playlist nem vídeo (rodar de novo põe os vídeos novos nas playlists).
 """
-import os, sys, unicodedata
+import os, sys, time, unicodedata
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from comentarios_youtube import token, chamar  # noqa: E402
@@ -79,6 +79,20 @@ def todas(tk, caminho, params):
         params["pageToken"] = r["nextPageToken"]
 
 
+def inserir(tk, pid, vid):
+    # O YouTube responde 409 (SERVICE_UNAVAILABLE) se inserir rápido demais: espera e tenta de novo.
+    for espera in (1, 3, 6, 12, 24, 0):
+        try:
+            chamar("POST", "playlistItems", tk, {"part": "snippet"},
+                   {"snippet": {"playlistId": pid, "resourceId": {"kind": "youtube#video", "videoId": vid}}})
+            time.sleep(1)
+            return
+        except SystemExit:
+            if not espera:
+                raise
+            time.sleep(espera)
+
+
 def main():
     aplicar = len(sys.argv) > 1 and sys.argv[1] == "aplicar"
     tk, _ = token()
@@ -116,8 +130,7 @@ def main():
         else:
             pid = chamar("POST", "playlists", tk, {"part": "snippet,status"}, corpo)["id"]
         for v in novos:
-            chamar("POST", "playlistItems", tk, {"part": "snippet"},
-                   {"snippet": {"playlistId": pid, "resourceId": {"kind": "youtube#video", "videoId": v[0]}}})
+            inserir(tk, pid, v[0])
 
     marca = canal["brandingSettings"]
     ch = marca.setdefault("channel", {})
