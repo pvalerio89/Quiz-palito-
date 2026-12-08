@@ -1790,6 +1790,21 @@
       "tiktok": {
         "status": "pendente"
       }
+    },
+    "shorts/musica-1": {
+      "titulo": "ADIVINHE A MÚSICA DO TIKTOK PELOS EMOJIS 🎵 Só com emojis! Você acerta? #shorts",
+      "youtube": {
+        "status": "publicado",
+        "id": "AokW6X2Vj4M",
+        "url": "https://youtu.be/AokW6X2Vj4M",
+        "data": "2026-12-08",
+        "origem": "github-actions",
+        "sha256": "e2251920a765959f9466fb01c4dcdddd5de2b1b892581260fafe8bf64c6ac8f2",
+        "no_ar_em": "2026-12-09T23:30:00Z"
+      },
+      "tiktok": {
+        "status": "pendente"
+      }
     }
   }
 }
