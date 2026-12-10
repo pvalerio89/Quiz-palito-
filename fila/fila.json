@@ -998,6 +998,16 @@
         "video": "https://youtu.be/-HlSbwp98wI",
         "short": "https://youtu.be/AokW6X2Vj4M"
       }
+    },
+    {
+      "id": "2026-12-10-enigmas-visuais",
+      "referencia": "https://youtu.be/OMmuPy723gM",
+      "tema": "ENIGMAS VISUAIS (Quem está colando?) do vídeo de referência do Patrick",
+      "status": "esperando",
+      "prioridade": 1,
+      "obs": "Vídeo 63 + Short enigmas-1 (estilo DETETIVE). Montados com cenas PROVISÓRIAS; esperando as 30 cenas do Google Flow (Chrome do perfil Quiz) em videos/63-enigmas-visuais/assets/cenas/eNN.jpg. Depois: render, kit e status 'pronto'. NÃO produzir pela rotina.",
+      "video": "videos/63-enigmas-visuais",
+      "short": "shorts/enigmas-1"
     }
   ]
 }
