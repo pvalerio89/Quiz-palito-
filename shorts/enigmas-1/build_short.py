@@ -24,7 +24,7 @@ A = lambda n: os.path.join(HERE, "assets", n)
 SAIDA = os.path.join(HERE, "short-enigmas-1.mp4")
 CHAMADA = "ACHE A PISTA! VOCÊ É DETETIVE?"   # frase própria do formato
 MUSICA = os.path.join(QP, "musicas", "Sneaky Snitch.mp3")
-COUNT = 5.0
+COUNT = 4.5
 ENIGMAS = [2, 11, 13, 21]          # números no enigmas.json do longo
 R = {r["n"]: r for r in json.load(open(os.path.join(LONGO, "enigmas.json"), encoding="utf-8"))}
 PERG = [R[n] for n in ENIGMAS]

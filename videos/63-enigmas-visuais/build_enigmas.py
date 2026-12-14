@@ -205,11 +205,11 @@ def resposta_frames(r, d):
         s = op.pula((tt - 0.25) / 0.35)
         if s > 0.02:
             txt = "PISTA: " + r["pista"].upper()
-            lay = Image.new("RGBA", (1300, 110), (0, 0, 0, 0))
+            lay = Image.new("RGBA", (1300, 76), (0, 0, 0, 0))   # embaixo da moldura: não cobre a pista
             dl = ImageDraw.Draw(lay)
-            dl.rounded_rectangle([4, 4, 1296, 106], 50, fill=b.YELLOW, outline=b.NAVY, width=7)
-            dl.text((650, 56), txt, font=nd.fit(dl, txt, 58, 1220), fill=b.NAVY, anchor="mm")
-            op.colar(img, lay, (CENA[0] + CENA[2]) / 2, CENA[3] - 80, s)
+            dl.rounded_rectangle([4, 4, 1296, 72], 34, fill=b.YELLOW, outline=b.NAVY, width=6)
+            dl.text((650, 39), txt, font=nd.fit(dl, txt, 46, 1220), fill=b.NAVY, anchor="mm")
+            op.colar(img, lay, (CENA[0] + CENA[2]) / 2, 1041, s)
         faixa_pergunta(img, r)
         coluna(img, r)
         eg.mais_um(img, COL - 40, 560, tt, size=40)
