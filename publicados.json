@@ -1821,6 +1821,20 @@
       "tiktok": {
         "status": "pendente"
       }
+    },
+    "shorts/enigmas-1": {
+      "titulo": "ENIGMAS VISUAIS 🔍 Ache a pista! Você é detetive? #shorts",
+      "youtube": {
+        "status": "publicado",
+        "id": "kGul4VLvJMQ",
+        "url": "https://youtu.be/kGul4VLvJMQ",
+        "data": "2026-12-14",
+        "origem": "github-actions",
+        "sha256": "b4f9a53b04efd76a298f6d772628d385f99b76b920eea4a04136d03f1bf7d1fb"
+      },
+      "tiktok": {
+        "status": "pendente"
+      }
     }
   }
 }
