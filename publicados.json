@@ -1809,6 +1809,33 @@
         "origem": "github-actions"
       }
     },
+    "videos/63-enigmas-visuais": {
+      "youtube": {
+        "status": "publicado",
+        "id": "S_xXIwKpT7A",
+        "url": "https://youtu.be/S_xXIwKpT7A",
+        "data": "2026-12-14",
+        "origem": "github-actions",
+        "sha256": "afdcb5d82488d81f5e38659471702aa68919818357fcdc3bccdf2c6adec05c2b"
+      },
+      "tiktok": {
+        "status": "pendente"
+      }
+    },
+    "shorts/enigmas-1": {
+      "titulo": "ENIGMAS VISUAIS 🔍 Ache a pista! Você é detetive? #shorts",
+      "youtube": {
+        "status": "publicado",
+        "id": "kGul4VLvJMQ",
+        "url": "https://youtu.be/kGul4VLvJMQ",
+        "data": "2026-12-14",
+        "origem": "github-actions",
+        "sha256": "b4f9a53b04efd76a298f6d772628d385f99b76b920eea4a04136d03f1bf7d1fb"
+      },
+      "tiktok": {
+        "status": "pendente"
+      }
+    },
     "videos/49-grammar-travel": {
       "youtube": {
         "status": "publicado",
