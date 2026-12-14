@@ -1808,6 +1808,19 @@
         "data": "2026-12-09",
         "origem": "github-actions"
       }
+    },
+    "videos/63-enigmas-visuais": {
+      "youtube": {
+        "status": "publicado",
+        "id": "S_xXIwKpT7A",
+        "url": "https://youtu.be/S_xXIwKpT7A",
+        "data": "2026-12-14",
+        "origem": "github-actions",
+        "sha256": "afdcb5d82488d81f5e38659471702aa68919818357fcdc3bccdf2c6adec05c2b"
+      },
+      "tiktok": {
+        "status": "pendente"
+      }
     }
   }
 }
