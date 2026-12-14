@@ -1833,7 +1833,10 @@
         "sha256": "b4f9a53b04efd76a298f6d772628d385f99b76b920eea4a04136d03f1bf7d1fb"
       },
       "tiktok": {
-        "status": "pendente"
+        "status": "rascunho",
+        "id": "v_inbox_file~v2.7719183569259907080",
+        "data": "2026-12-14",
+        "origem": "github-actions"
       }
     }
   }
