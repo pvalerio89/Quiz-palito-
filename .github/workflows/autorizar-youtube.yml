@@ -31,7 +31,7 @@ jobs:
       - name: Link ou troca do código
         run: |
           if [ -z "$ENDERECO" ]; then
-            { echo "### Abra este link e autorize com a conta do Quiz Palito"; echo; python automacao/comentarios_youtube.py link; } >> "$GITHUB_STEP_SUMMARY"
+            { echo "### Abra este link e autorize com a conta do Quiz Palito"; echo; python automacao/comentarios_youtube.py link; } | tee -a "$GITHUB_STEP_SUMMARY"
           else
             python automacao/comentarios_youtube.py trocar "$ENDERECO"
           fi
