@@ -1833,7 +1833,42 @@
         "sha256": "b4f9a53b04efd76a298f6d772628d385f99b76b920eea4a04136d03f1bf7d1fb"
       },
       "tiktok": {
+        "status": "rascunho",
+        "id": "v_inbox_file~v2.7719183569259907080",
+        "data": "2026-12-14",
+        "origem": "github-actions"
+      }
+    },
+    "videos/64-enigmas-visuais-2": {
+      "youtube": {
+        "status": "publicado",
+        "id": "UOIgNy1hqtY",
+        "url": "https://youtu.be/UOIgNy1hqtY",
+        "data": "2026-12-15",
+        "origem": "github-actions",
+        "sha256": "b24e6eeca5cb53ca0f819493cd7acaa9d5a1810129f6a867365f3d96fbd9fd0a",
+        "no_ar_em": "2026-12-15T21:00:00Z"
+      },
+      "tiktok": {
         "status": "pendente"
+      }
+    },
+    "shorts/enigmas-2": {
+      "titulo": "ENIGMAS VISUAIS 2 🔎 Só quem presta atenção acerta! #shorts",
+      "youtube": {
+        "status": "publicado",
+        "id": "OqpCMSqiLRU",
+        "url": "https://youtu.be/OqpCMSqiLRU",
+        "data": "2026-12-15",
+        "origem": "github-actions",
+        "sha256": "5aba618edd53ee8a94ab6399683857ca117d1e83e6736b861d1ec731bcb12713",
+        "no_ar_em": "2026-12-15T23:30:00Z"
+      },
+      "tiktok": {
+        "status": "rascunho",
+        "id": "v_inbox_file~v2.7719597480538769414",
+        "data": "2026-12-15",
+        "origem": "github-actions"
       }
     },
     "videos/49-grammar-travel": {

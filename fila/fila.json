@@ -1018,14 +1018,35 @@
       "id": "2026-12-10-enigmas-visuais",
       "referencia": "https://youtu.be/OMmuPy723gM",
       "tema": "ENIGMAS VISUAIS (Quem está colando?) do vídeo de referência do Patrick",
-      "status": "pronto",
+      "status": "publicado",
       "prioridade": 1,
       "obs": "FEITO (2026-12-14): vídeo 63 estilo DETETIVE (diferente do 62 palco/emojis), formato da referência (Mistérios Quiz '15 Enigmas Visuais'): cena ilustrada com 4 personagens numerados, pergunta na faixa vermelha, 10 s de lupa-cronômetro, resposta com o número em verde, os outros escurecidos e a PISTA numa linha (sem explicação). 30 enigmas em 3 níveis (fácil, médio, difícil), ~11 min, música Sneaky Snitch. Cenas: 27 do Google Flow (navegador do app Claude, conta do Patrick) + 3 do ElevenLabs. Short enigmas-1 (chuva, colando, campainha, janela; 49,7 s; chamada ACHE A PISTA! VOCÊ É DETETIVE?). Miniatura do Flow pendente (youtube/prompt-flow.txt); reserva por código.",
       "video": "videos/63-enigmas-visuais",
       "short": "shorts/enigmas-1",
       "titulo": "ENIGMAS VISUAIS 🔍 30 desafios: quem está colando? Só detetive de verdade acerta todos! | Quiz Palito",
-      "agendar_em": "2026-12-14T21:00:00Z",
-      "links": {}
+      "links": {
+        "video": "https://youtu.be/S_xXIwKpT7A",
+        "short": "https://youtu.be/kGul4VLvJMQ"
+      },
+      "publicado_em": "2026-12-14",
+      "agendar_em": "2026-12-14T21:00:00Z"
+    },
+    {
+      "id": "2026-12-15-enigmas-visuais-2",
+      "tema": "ENIGMAS VISUAIS 2 (mais difícil) — Patrick achou o 63 óbvio",
+      "status": "publicado",
+      "prioridade": 1,
+      "obs": "FEITO (2026-12-15): vídeo 64 estilo CINEMA+LUPA (cena em tela cheia, barra escura no topo, números roxos, cronômetro de anel, lupa na pista na resposta). 30 enigmas em 3 níveis (ATENTO, ESPERTO, MESTRE), um degrau acima do 63: pistas menores e uma pegadinha por cena. 8 s por enigma (pedido do Patrick). Cenas 3D do Google Flow (Nano Banana 3 e 2.1). Música Wallpaper. Short enigmas-2 (frio, copo, chuva, meias; chamada SÓ QUEM PRESTA ATENÇÃO ACERTA!). Miniatura do Google Flow (QUEM SE VESTIU NO ESCURO?). Patrick pediu para postar já.",
+      "video": "videos/64-enigmas-visuais-2",
+      "short": "shorts/enigmas-2",
+      "titulo": "ENIGMAS VISUAIS 2 🔍 Agora MAIS DIFÍCIL! 30 pistas escondidas: você acha todas? | Quiz Palito",
+      "publicado_em": "2026-12-15",
+      "no_ar_em": "2026-12-15T21:00:00Z",
+      "no_ar_brasilia": "15/12 18h00",
+      "links": {
+        "video": "https://youtu.be/UOIgNy1hqtY",
+        "short": "https://youtu.be/OqpCMSqiLRU"
+      }
     }
   ]
 }
