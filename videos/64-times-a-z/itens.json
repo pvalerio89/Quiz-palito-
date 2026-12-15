@@ -1,0 +1,445 @@
+[
+ {
+  "n": 1,
+  "letra": "A",
+  "times": [
+   "ATLÉTICO-MG",
+   "ARSENAL",
+   "AJAX"
+  ],
+  "escudos": [
+   "atletico-mineiro.png",
+   "arsenal.png",
+   "ajax.png"
+  ],
+  "fala_q": "Começando! Letra A: fala um time com A!",
+  "fala_r": "Podia ser Atlético Mineiro, Arsenal ou Ájax! Você falou qual? Começou bem!",
+  "count": 10.0
+ },
+ {
+  "n": 2,
+  "letra": "B",
+  "times": [
+   "BOTAFOGO",
+   "BARCELONA",
+   "BAHIA"
+  ],
+  "escudos": [
+   "botafogo.png",
+   "barcelona.png",
+   "bahia.png"
+  ],
+  "fala_q": "Letra B!",
+  "fala_r": "Podia ser Botafogo, Barcelona ou Bahia! Essa foi fácil, né?",
+  "count": 10.0
+ },
+ {
+  "n": 3,
+  "letra": "C",
+  "times": [
+   "CORINTHIANS",
+   "CRUZEIRO",
+   "CHELSEA"
+  ],
+  "escudos": [
+   "corinthians.png",
+   "cruzeiro.png",
+   "chelsea.png"
+  ],
+  "fala_q": "Agora a letra C!",
+  "fala_r": "Podia ser Corinthians, Cruzeiro ou Tchélsi! Falou outro? Também vale!",
+  "count": 10.0
+ },
+ {
+  "n": 4,
+  "letra": "D",
+  "times": [
+   "DÍNAMO ZAGREB",
+   "DEPORTIVO LA CORUÑA",
+   "DEFENSA Y JUSTICIA"
+  ],
+  "escudos": [
+   "dinamo-de-zagreb.png",
+   "deportivo-la-coruna.png",
+   "defensa-y-justicia.png"
+  ],
+  "fala_q": "Letra D... essa já complica!",
+  "fala_r": "Podia ser Dínamo Zágreb, Deportivo La Corunha ou Defensa i Rustícia! A letra D derruba muita gente!",
+  "count": 10.0
+ },
+ {
+  "n": 5,
+  "letra": "E",
+  "times": [
+   "EVERTON",
+   "ESTUDIANTES",
+   "EINTRACHT FRANKFURT"
+  ],
+  "escudos": [
+   "everton.png",
+   "estudiantes.png",
+   "eintracht-frankfurt.png"
+  ],
+  "fala_q": "Letra E!",
+  "fala_r": "Podia ser Éverton, Estudiantes ou Áintrart Frânkfurt! Pensou em algum desses?",
+  "count": 10.0
+ },
+ {
+  "n": 6,
+  "letra": "F",
+  "times": [
+   "FLAMENGO",
+   "FLUMINENSE",
+   "FORTALEZA"
+  ],
+  "escudos": [
+   "flamengo.png",
+   "fluminense.png",
+   "fortaleza.png"
+  ],
+  "fala_q": "Letra F, essa é moleza!",
+  "fala_r": "Podia ser Flamengo, Fluminense ou Fortaleza! Aposto que você acertou!",
+  "count": 10.0
+ },
+ {
+  "n": 7,
+  "letra": "G",
+  "times": [
+   "GRÊMIO",
+   "GOIÁS",
+   "GALATASARAY"
+  ],
+  "escudos": [
+   "gremio.png",
+   "goias.png",
+   "galatasaray.png"
+  ],
+  "fala_q": "Letra G!",
+  "fala_r": "Podia ser Grêmio, Goiás ou Galatassarái! Qual foi o seu?",
+  "count": 10.0
+ },
+ {
+  "n": 8,
+  "letra": "H",
+  "times": [
+   "HAMBURGO",
+   "HERTHA BERLIM",
+   "HURACÁN"
+  ],
+  "escudos": [
+   "hamburgo.png",
+   "hertha-berlim.png",
+   "huracan.png"
+  ],
+  "fala_q": "Letra H! Pensa rápido!",
+  "fala_r": "Podia ser Ramburgo, Rérta Berlim ou Uracán! Essa é difícil, hein?",
+  "count": 10.0
+ },
+ {
+  "n": 9,
+  "letra": "I",
+  "times": [
+   "INTERNACIONAL",
+   "INTER DE MILÃO",
+   "INDEPENDIENTE"
+  ],
+  "escudos": [
+   "internacional.png",
+   "inter-de-milao.png",
+   "independiente.png"
+  ],
+  "fala_q": "Letra I!",
+  "fala_r": "Podia ser Internacional, Inter de Milão ou Independiente! Tem Inter pra todo lado!",
+  "count": 10.0
+ },
+ {
+  "n": 10,
+  "letra": "J",
+  "times": [
+   "JUVENTUS",
+   "JUVENTUDE",
+   "JUNIOR BARRANQUILLA"
+  ],
+  "escudos": [
+   "juventus.png",
+   "juventude.png",
+   "junior.png"
+  ],
+  "fala_q": "Letra J!",
+  "fala_r": "Podia ser Juventus, Juventude ou Júnior Barranquilha! Falou Juventus? Quase todo mundo fala!",
+  "count": 10.0
+ },
+ {
+  "n": 11,
+  "letra": "K",
+  "times": [
+   "KAISERSLAUTERN",
+   "KASHIMA ANTLERS",
+   "KAWASAKI FRONTALE"
+  ],
+  "escudos": [
+   "kaiserslautern.png",
+   "kashima-antlers.png",
+   "kawasaki-frontale.png"
+  ],
+  "fala_q": "Agora complicou... letra K!",
+  "fala_r": "Podia ser Káiserslautern, Kachíma Ântlers ou Kauasáki Frontále! Se você lembrou de algum, parabéns!",
+  "count": 10.0
+ },
+ {
+  "n": 12,
+  "letra": "L",
+  "times": [
+   "LIVERPOOL",
+   "LAZIO",
+   "LEEDS"
+  ],
+  "escudos": [
+   "liverpool.png",
+   "lazio.png",
+   "leeds.png"
+  ],
+  "fala_q": "Letra L!",
+  "fala_r": "Podia ser Liverpool, Lázio ou Líds! Mais fácil essa, né?",
+  "count": 10.0
+ },
+ {
+  "n": 13,
+  "letra": "M",
+  "times": [
+   "MANCHESTER UNITED",
+   "MILAN",
+   "MIRASSOL"
+  ],
+  "escudos": [
+   "manchester-united.png",
+   "milan.png",
+   "mirassol.png"
+  ],
+  "fala_q": "Letra M!",
+  "fala_r": "Podia ser Mánchester Iunáited, Milan ou Mirassol! Falou outro? Comenta aí!",
+  "count": 10.0
+ },
+ {
+  "n": 14,
+  "letra": "N",
+  "times": [
+   "NAPOLI",
+   "NÁUTICO",
+   "NEWCASTLE"
+  ],
+  "escudos": [
+   "napoli.png",
+   "nautico.png",
+   "newcastle.png"
+  ],
+  "fala_q": "Letra N!",
+  "fala_r": "Podia ser Nápoli, Náutico ou Niucássol! Qual desses você falou?",
+  "count": 10.0
+ },
+ {
+  "n": 15,
+  "letra": "O",
+  "times": [
+   "OLIMPIA",
+   "OLYMPIQUE DE MARSELHA",
+   "OLYMPIACOS"
+  ],
+  "escudos": [
+   "olimpia.png",
+   "olympique-de-marselha.png",
+   "olympiacos.png"
+  ],
+  "fala_q": "Letra O!",
+  "fala_r": "Podia ser Olímpia, Olimpíque de Marselha ou Olimpiacós! Muito parecidos esses três!",
+  "count": 10.0
+ },
+ {
+  "n": 16,
+  "letra": "P",
+  "times": [
+   "PALMEIRAS",
+   "PSG",
+   "PORTO"
+  ],
+  "escudos": [
+   "palmeiras.png",
+   "psg.png",
+   "porto.png"
+  ],
+  "fala_q": "Letra P!",
+  "fala_r": "Podia ser Palmeiras, Pê Ésse Gê ou Porto! Essa todo mundo acerta!",
+  "count": 10.0
+ },
+ {
+  "n": 17,
+  "letra": "Q",
+  "times": [
+   "QUEENS PARK RANGERS",
+   "QUERÉTARO",
+   "QUILMES"
+  ],
+  "escudos": [
+   "queens-park-rangers.png",
+   "queretaro.png",
+   "quilmes.png"
+  ],
+  "fala_q": "Letra Q! Essa é muito difícil!",
+  "fala_r": "Podia ser Quíns Park Rêinjers, Querétaro ou Quilmes! Conseguiu? Então você entende de futebol!",
+  "count": 10.0
+ },
+ {
+  "n": 18,
+  "letra": "R",
+  "times": [
+   "REAL MADRID",
+   "RIVER PLATE",
+   "RACING"
+  ],
+  "escudos": [
+   "real-madrid.png",
+   "river-plate.png",
+   "racing.png"
+  ],
+  "fala_q": "Letra R!",
+  "fala_r": "Podia ser Real Madrid, Ríver Pléit ou Rácin! Essa foi tranquila!",
+  "count": 10.0
+ },
+ {
+  "n": 19,
+  "letra": "S",
+  "times": [
+   "SANTOS",
+   "SÃO PAULO",
+   "SPORTING"
+  ],
+  "escudos": [
+   "santos.png",
+   "sao-paulo.png",
+   "sporting.png"
+  ],
+  "fala_q": "Letra S!",
+  "fala_r": "Podia ser Santos, São Paulo ou Spórtin! Tem um monte com S!",
+  "count": 10.0
+ },
+ {
+  "n": 20,
+  "letra": "T",
+  "times": [
+   "TOTTENHAM",
+   "TORINO",
+   "TIGRE"
+  ],
+  "escudos": [
+   "tottenham.png",
+   "torino.png",
+   "tigre.png"
+  ],
+  "fala_q": "Letra T!",
+  "fala_r": "Podia ser Tótenram, Torino ou Tigre! Qual você falou?",
+  "count": 10.0
+ },
+ {
+  "n": 21,
+  "letra": "U",
+  "times": [
+   "UDINESE",
+   "UNION BERLIN",
+   "UNIVERSIDAD DE CHILE"
+  ],
+  "escudos": [
+   "udinese.png",
+   "union-berlin.png",
+   "universidad-de-chile.png"
+  ],
+  "fala_q": "Letra U!",
+  "fala_r": "Podia ser Udinéze, Iúnion Berlim ou Universidad de Tchíle! Essa pegou muita gente!",
+  "count": 10.0
+ },
+ {
+  "n": 22,
+  "letra": "V",
+  "times": [
+   "VASCO",
+   "VALENCIA",
+   "VITÓRIA"
+  ],
+  "escudos": [
+   "vasco.png",
+   "valencia.png",
+   "vitoria.png"
+  ],
+  "fala_q": "Letra V!",
+  "fala_r": "Podia ser Vasco, Valência ou Vitória! Falou Vasco? Quase todo mundo fala!",
+  "count": 10.0
+ },
+ {
+  "n": 23,
+  "letra": "W",
+  "times": [
+   "WEST HAM",
+   "WOLVERHAMPTON",
+   "WERDER BREMEN"
+  ],
+  "escudos": [
+   "west-ham.png",
+   "wolverhampton.png",
+   "werder-bremen.png"
+  ],
+  "fala_q": "Letra W! Agora é sério!",
+  "fala_r": "Podia ser Uést Rém, Uôlverrâmpton ou Vérder Brêmen! Se acertou essa, você é fera!",
+  "count": 10.0
+ },
+ {
+  "n": 24,
+  "letra": "X",
+  "times": [
+   "XEREZ",
+   "XV DE PIRACICABA",
+   "XANTHI"
+  ],
+  "escudos": [
+   "xerez.png",
+   "xv-de-piracicaba.png",
+   "xanthi.png"
+  ],
+  "fala_q": "Letra X! Pensa bem...",
+  "fala_r": "Podia ser Rérez, Quinze de Piracicaba ou Ksânti! E olha a pegadinha: o Quinze de Piracicaba se escreve com X!",
+  "count": 10.0
+ },
+ {
+  "n": 25,
+  "letra": "Y",
+  "times": [
+   "YOUNG BOYS",
+   "YOKOHAMA MARINOS",
+   "YPIRANGA"
+  ],
+  "escudos": [
+   "young-boys.png",
+   "yokohama-marinos.png",
+   "ypiranga.png"
+  ],
+  "fala_q": "Letra Y! Quase ninguém sabe!",
+  "fala_r": "Podia ser Iâng Bóis, Iocorrâma Marínos ou Ipiranga! Acertou? Comenta aí!",
+  "count": 10.0
+ },
+ {
+  "n": 26,
+  "letra": "Z",
+  "times": [
+   "ZENIT",
+   "ZARAGOZA",
+   "ZULTE WAREGEM"
+  ],
+  "escudos": [
+   "zenit.png",
+   "zaragoza.png",
+   "zulte-waregem.png"
+  ],
+  "fala_q": "A última! Letra Z!",
+  "fala_r": "Podia ser Zenít, Zaragoza ou Zúlte Uáreguem! E fechamos o alfabeto!",
+  "count": 10.0,
+  "final": true
+ }
+]
