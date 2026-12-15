@@ -40,6 +40,8 @@ CHAMADAS = [
     "PAIS OU FILHOS: QUEM GANHA?",
     "A 3ª ENGANA TODO MUNDO!",
     "SÓ QUEM PRESTA ATENÇÃO ACERTA!",
+    # 2026-12-15 (letra -> fale um time):
+    "VOCÊ CHEGA ATÉ O Z?",
 ]
 
 

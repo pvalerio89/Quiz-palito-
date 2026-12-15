@@ -246,6 +246,7 @@ def escudos(lista, pasta, lado=512):
             print("sem escudo:", nome, art, "infobox" if i0 >= 0 else "sem infobox", flush=True)
             continue
         src = "https:" + src if src.startswith("//") else src
+        src = src.replace("//thumb.wikimedia.org/", "//upload.wikimedia.org/")  # 2026-12: a Wikipédia passou a usar thumb.*
         urls = [re.sub(r"/\d+px-", f"/{px}px-", src) for px in (500, 330)] if "/thumb/" in src else []
         if not any(get(u, tmp) for u in urls + [src]):
             print("falhou download:", nome, src, flush=True)
