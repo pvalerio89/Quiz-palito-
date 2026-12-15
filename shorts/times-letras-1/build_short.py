@@ -1,4 +1,4 @@
-"""Short "Fale um TIME com cada LETRA" (times-letras-1), do vídeo 64 (videos/64-times-a-z).
+"""Short "Fale um TIME com cada LETRA" (times-letras-1), do vídeo 65 (videos/65-times-a-z).
 
 Mesmo formato do longo (pedido do Patrick, 2026-12-15): LETRA gigante, tempo para falar um time e depois 3 times
 que valiam (escudo + nome). 4 letras, do fácil ao difícil (C, P, K, Z), sem abertura: a 1ª imagem já é a letra,
@@ -19,9 +19,9 @@ import engaja as eg
 
 A = lambda n: os.path.join(HERE, "assets", n)
 SAIDA = os.path.join(HERE, "short-times-letras-1.mp4")
-V64 = os.path.join(QP, "videos", "64-times-a-z")
-R = {r["letra"]: r for r in json.load(open(os.path.join(V64, "itens.json"), encoding="utf-8"))}
-CRED = json.load(open(os.path.join(V64, "creditos.json"), encoding="utf-8"))
+V65 = os.path.join(QP, "videos", "65-times-a-z")
+R = {r["letra"]: r for r in json.load(open(os.path.join(V65, "itens.json"), encoding="utf-8"))}
+CRED = json.load(open(os.path.join(V65, "creditos.json"), encoding="utf-8"))
 CHAMADA = "VOCÊ CHEGA ATÉ O Z?"   # s.CHAMADAS; diferente dos últimos 3 Shorts
 MUSICA = os.path.join(QP, "musicas", "Fluffing a Duck.mp3")
 COUNT = 4
@@ -63,7 +63,7 @@ def vozes():
 
 
 def escudo(arq, lado):
-    im = Image.open(os.path.join(V64, "escudos", arq)).convert("RGBA")
+    im = Image.open(os.path.join(V65, "escudos", arq)).convert("RGBA")
     im.thumbnail((lado, lado), Image.LANCZOS)
     return im
 

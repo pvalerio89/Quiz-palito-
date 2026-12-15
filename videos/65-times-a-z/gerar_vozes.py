@@ -1,4 +1,4 @@
-"""Narração do vídeo 64 "Fale um TIME para cada LETRA" — Edge pt-BR-AntonioNeural +20%, pitch +2Hz.
+"""Narração do vídeo 65 "Fale um TIME para cada LETRA" — Edge pt-BR-AntonioNeural +20%, pitch +2Hz.
 
 Cria em assets/: intro, q1..q26 (a letra falada), p1..p26 ("Podia ser X, Y ou Z!" + reação), curtir/espero,
 metade, ultima, outro. Os nomes já vêm escritos do jeito que se fala em itens.json (fala_r).

@@ -1,4 +1,4 @@
-"""Itens do vídeo 64 "Fale um TIME para cada LETRA de A a Z" (formato pedido pelo Patrick em 2026-12-15).
+"""Itens do vídeo 65 "Fale um TIME para cada LETRA de A a Z" (formato pedido pelo Patrick em 2026-12-15).
 
 Formato: aparece a LETRA gigante, 10 segundos para a pessoa FALAR um time com essa letra; depois o vídeo mostra
 3 times que valiam (escudo + nome). Não tem alternativa certa/errada: as 3 são exemplos de resposta.

@@ -1,4 +1,4 @@
-"""Kit do YouTube do vídeo 64: thumbnail 1280x720 (reserva), título, descrição (com capítulos) e tags.
+"""Kit do YouTube do vídeo 65: thumbnail 1280x720 (reserva), título, descrição (com capítulos) e tags.
 
 Uso: py -3 gerar_kit.py           (depois do render; lê tempos.json)
      py -3 gerar_kit.py --thumb   (só a thumbnail)

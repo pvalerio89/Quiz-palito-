@@ -1,4 +1,4 @@
-"""Quiz Palito — vídeo 64 "Fale um TIME para cada LETRA de A a Z" (pedido do Patrick, 2026-12-15).
+"""Quiz Palito — vídeo 65 "Fale um TIME para cada LETRA de A a Z" (pedido do Patrick, 2026-12-15).
 
 Formato (palavras do Patrick): aparece a LETRA grande, 10 segundos para a pessoa falar um time com essa letra, e
 depois o vídeo mostra 3 respostas que valiam (escudo + nome), ex.: B -> Botafogo, Barcelona, Bahia.
