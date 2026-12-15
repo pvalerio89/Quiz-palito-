@@ -1,0 +1,1472 @@
+[
+ {
+  "n": 1,
+  "nivel": "ATENTO",
+  "pergunta": "QUEM ACABOU DE CHEGAR DO FRIO?",
+  "resposta": 3,
+  "pista": "Óculos embaçados",
+  "prompt": "High quality 3D animated movie style render, soft cinematic lighting, rich detail, sharp focus, 16:9 wide shot. Exactly four characters standing side by side in a row facing the camera, evenly spaced, full bodies visible from head to shoes, clear space above their heads. No text, no letters, no numbers anywhere. The clue is small but clearly visible when you look closely; only the character described has it. Cozy warm living room with a fireplace. Four adults all wearing winter coats and scarves. Persons 1 and 3 wear eyeglasses. Person 3's eyeglasses are completely fogged up white with condensation. Person 1's glasses are perfectly clear. Person 2 holds a mug of hot chocolate.",
+  "nums": [
+   [
+    0.22,
+    0.066
+   ],
+   [
+    0.417,
+    0.126
+   ],
+   [
+    0.603,
+    0.06
+   ],
+   [
+    0.796,
+    0.12
+   ]
+  ],
+  "faixas": [
+   [
+    0.0,
+    0.3185
+   ],
+   [
+    0.3185,
+    0.51
+   ],
+   [
+    0.51,
+    0.6995
+   ],
+   [
+    0.6995,
+    1.0
+   ]
+  ],
+  "lupa": [
+   0.603,
+   0.18,
+   0.075
+  ]
+ },
+ {
+  "n": 2,
+  "nivel": "ATENTO",
+  "pergunta": "QUEM COMEU O SORVETE DE MORANGO?",
+  "resposta": 4,
+  "pista": "Pingo rosa na camisa",
+  "prompt": "High quality 3D animated movie style render, soft cinematic lighting, rich detail, sharp focus, 16:9 wide shot. Exactly four characters standing side by side in a row facing the camera, evenly spaced, full bodies visible from head to shoes, clear space above their heads. No text, no letters, no numbers anywhere. The clue is small but clearly visible when you look closely; only the character described has it. Kitchen. On the table in front, an empty glass bowl with traces of PINK strawberry ice cream and a spoon. Four kids in white t-shirts. Kid 4 has one small pink ice cream drip stain on the white t-shirt. Kid 1 has a brown chocolate smudge on the cheek. Kid 2 holds an orange popsicle stick. Kid 3 is clean.",
+  "nums": [
+   [
+    0.264,
+    0.1
+   ],
+   [
+    0.428,
+    0.17
+   ],
+   [
+    0.577,
+    0.17
+   ],
+   [
+    0.74,
+    0.11
+   ]
+  ],
+  "faixas": [
+   [
+    0.0,
+    0.346
+   ],
+   [
+    0.346,
+    0.5025
+   ],
+   [
+    0.5025,
+    0.6585
+   ],
+   [
+    0.6585,
+    1.0
+   ]
+  ],
+  "lupa": [
+   0.755,
+   0.41,
+   0.07
+  ]
+ },
+ {
+  "n": 3,
+  "nivel": "ATENTO",
+  "pergunta": "QUEM ACABOU DE CORTAR O CABELO?",
+  "resposta": 1,
+  "pista": "Cabelinhos no ombro",
+  "prompt": "High quality 3D animated movie style render, soft cinematic lighting, rich detail, sharp focus, 16:9 wide shot. Exactly four characters standing side by side in a row facing the camera, evenly spaced, full bodies visible from head to shoes, clear space above their heads. No text, no letters, no numbers anywhere. The clue is small but clearly visible when you look closely; only the character described has it. Sidewalk in front of a barber shop with a red and white barber pole. Four men in dark t-shirts. Man 1 has very short fresh haircut and many tiny cut hair clippings on his shoulders. Man 3 wears a cap. Men 2 and 4 have medium hair and clean shoulders.",
+  "nums": [
+   [
+    0.27,
+    0.16
+   ],
+   [
+    0.43,
+    0.145
+   ],
+   [
+    0.57,
+    0.165
+   ],
+   [
+    0.72,
+    0.16
+   ]
+  ],
+  "faixas": [
+   [
+    0.0,
+    0.35
+   ],
+   [
+    0.35,
+    0.5
+   ],
+   [
+    0.5,
+    0.645
+   ],
+   [
+    0.645,
+    1.0
+   ]
+  ],
+  "lupa": [
+   0.23,
+   0.38,
+   0.08
+  ]
+ },
+ {
+  "n": 4,
+  "nivel": "ATENTO",
+  "pergunta": "QUAL GARRAFA ACABOU DE SAIR DA GELADEIRA?",
+  "resposta": 2,
+  "pista": "Gotinhas geladas",
+  "prompt": "High quality 3D animated movie style render, soft cinematic lighting, rich detail, sharp focus, 16:9 wide shot. Exactly four characters standing side by side in a row facing the camera, evenly spaced, full bodies visible from head to shoes, clear space above their heads. No text, no letters, no numbers anywhere. The clue is small but clearly visible when you look closely; only the character described has it. Wooden kitchen counter, an open refrigerator in the background. Four identical glass bottles of orange juice in a row on the counter instead of people, large and centered. Bottle 2 is covered with cold condensation water droplets. Bottles 1, 3 and 4 are dry. Bottle 4 is half empty.",
+  "nums": [
+   [
+    0.216,
+    0.225
+   ],
+   [
+    0.405,
+    0.225
+   ],
+   [
+    0.595,
+    0.225
+   ],
+   [
+    0.78,
+    0.225
+   ]
+  ],
+  "faixas": [
+   [
+    0.0,
+    0.3105
+   ],
+   [
+    0.3105,
+    0.5
+   ],
+   [
+    0.5,
+    0.6875
+   ],
+   [
+    0.6875,
+    1.0
+   ]
+  ],
+  "lupa": [
+   0.405,
+   0.44,
+   0.1
+  ]
+ },
+ {
+  "n": 5,
+  "nivel": "ATENTO",
+  "pergunta": "QUEM PERDEU O BOTÃO?",
+  "resposta": 3,
+  "pista": "Falta um botão",
+  "prompt": "High quality 3D animated movie style render, soft cinematic lighting, rich detail, sharp focus, 16:9 wide shot. Exactly four characters standing side by side in a row facing the camera, evenly spaced, full bodies visible from head to shoes, clear space above their heads. No text, no letters, no numbers anywhere. The clue is small but clearly visible when you look closely; only the character described has it. School hallway. One round yellow button lies on the floor in front. Four kids wearing identical blue cardigans with yellow buttons. Kid 3's cardigan is missing one button in the middle (a gap with loose threads). Kid 1 wears a yellow cap. The others have all buttons.",
+  "nums": [
+   [
+    0.23,
+    0.13
+   ],
+   [
+    0.413,
+    0.13
+   ],
+   [
+    0.588,
+    0.14
+   ],
+   [
+    0.763,
+    0.13
+   ]
+  ],
+  "faixas": [
+   [
+    0.0,
+    0.3215
+   ],
+   [
+    0.3215,
+    0.5005
+   ],
+   [
+    0.5005,
+    0.6755
+   ],
+   [
+    0.6755,
+    1.0
+   ]
+  ],
+  "lupa": [
+   0.584,
+   0.53,
+   0.08
+  ]
+ },
+ {
+  "n": 6,
+  "nivel": "ATENTO",
+  "pergunta": "QUEM ESTÁ COM O CASACO DO IRMÃO MAIS VELHO?",
+  "resposta": 2,
+  "pista": "Mangas compridas demais",
+  "prompt": "High quality 3D animated movie style render, soft cinematic lighting, rich detail, sharp focus, 16:9 wide shot. Exactly four characters standing side by side in a row facing the camera, evenly spaced, full bodies visible from head to shoes, clear space above their heads. No text, no letters, no numbers anywhere. The clue is small but clearly visible when you look closely; only the character described has it. Front yard of a house. Four kids about 8 years old in jackets. Kid 2's jacket is far too big: the sleeves cover the hands completely and hang down. Kid 4 wears a big hat. The others' jackets fit perfectly.",
+  "nums": [
+   [
+    0.223,
+    0.14
+   ],
+   [
+    0.41,
+    0.17
+   ],
+   [
+    0.61,
+    0.18
+   ],
+   [
+    0.78,
+    0.12
+   ]
+  ],
+  "faixas": [
+   [
+    0.0,
+    0.3165
+   ],
+   [
+    0.3165,
+    0.51
+   ],
+   [
+    0.51,
+    0.6950000000000001
+   ],
+   [
+    0.6950000000000001,
+    1.0
+   ]
+  ],
+  "lupa": [
+   0.41,
+   0.66,
+   0.13
+  ]
+ },
+ {
+  "n": 7,
+  "nivel": "ATENTO",
+  "pergunta": "QUEM É O DONO DO GATO BRANCO?",
+  "resposta": 4,
+  "pista": "Pelos brancos na calça",
+  "prompt": "High quality 3D animated movie style render, soft cinematic lighting, rich detail, sharp focus, 16:9 wide shot. Exactly four characters standing side by side in a row facing the camera, evenly spaced, full bodies visible from head to shoes, clear space above their heads. No text, no letters, no numbers anywhere. The clue is small but clearly visible when you look closely; only the character described has it. Living room, a fluffy white cat sleeps on the sofa behind them. Four adults all wearing black pants. Person 4 has white cat hair all over the black pants. Person 1 holds a cat toy with a feather. Persons 2 and 3 have clean black pants.",
+  "nums": [
+   [
+    0.238,
+    0.08
+   ],
+   [
+    0.405,
+    0.125
+   ],
+   [
+    0.606,
+    0.075
+   ],
+   [
+    0.785,
+    0.13
+   ]
+  ],
+  "faixas": [
+   [
+    0.0,
+    0.3215
+   ],
+   [
+    0.3215,
+    0.5055000000000001
+   ],
+   [
+    0.5055000000000001,
+    0.6955
+   ],
+   [
+    0.6955,
+    1.0
+   ]
+  ],
+  "lupa": [
+   0.785,
+   0.74,
+   0.1
+  ]
+ },
+ {
+  "n": 8,
+  "nivel": "ATENTO",
+  "pergunta": "QUEM ESTÁ MEXENDO NO CELULAR ESCONDIDO?",
+  "resposta": 1,
+  "pista": "Luz no rosto",
+  "prompt": "High quality 3D animated movie style render, soft cinematic lighting, rich detail, sharp focus, 16:9 wide shot. Exactly four characters standing side by side in a row facing the camera, evenly spaced, full bodies visible from head to shoes, clear space above their heads. No text, no letters, no numbers anywhere. The clue is small but clearly visible when you look closely; only the character described has it. Dim classroom during a movie projection, room lights off. Four teenagers sitting at desks in a row facing the camera, hands under the desks. Teen 1 has a soft bluish glow lighting up the face from below the desk. Teen 3 holds a pencil. The others are in shadow.",
+  "nums": [
+   [
+    0.18,
+    0.29
+   ],
+   [
+    0.4,
+    0.27
+   ],
+   [
+    0.614,
+    0.27
+   ],
+   [
+    0.826,
+    0.3
+   ]
+  ],
+  "faixas": [
+   [
+    0.0,
+    0.29000000000000004
+   ],
+   [
+    0.29000000000000004,
+    0.507
+   ],
+   [
+    0.507,
+    0.72
+   ],
+   [
+    0.72,
+    1.0
+   ]
+  ],
+  "lupa": [
+   0.186,
+   0.44,
+   0.1
+  ]
+ },
+ {
+  "n": 9,
+  "nivel": "ATENTO",
+  "pergunta": "QUAL VELA ACABOU DE SER APAGADA?",
+  "resposta": 4,
+  "pista": "Fumacinha no pavio",
+  "prompt": "High quality 3D animated movie style render, soft cinematic lighting, rich detail, sharp focus, 16:9 wide shot. Exactly four characters standing side by side in a row facing the camera, evenly spaced, full bodies visible from head to shoes, clear space above their heads. No text, no letters, no numbers anywhere. The clue is small but clearly visible when you look closely; only the character described has it. Dark table with four unlit white candles of the same height in a row, large and centered, instead of people. Only candle 4 has a thin wisp of smoke rising from its black wick. Candle 2 has old melted wax drips. Candles 1 and 3 are clean.",
+  "nums": [
+   [
+    0.214,
+    0.37
+   ],
+   [
+    0.405,
+    0.37
+   ],
+   [
+    0.595,
+    0.37
+   ],
+   [
+    0.785,
+    0.37
+   ]
+  ],
+  "faixas": [
+   [
+    0.0,
+    0.3095
+   ],
+   [
+    0.3095,
+    0.5
+   ],
+   [
+    0.5,
+    0.69
+   ],
+   [
+    0.69,
+    1.0
+   ]
+  ],
+  "lupa": [
+   0.785,
+   0.25,
+   0.1
+  ]
+ },
+ {
+  "n": 10,
+  "nivel": "ATENTO",
+  "pergunta": "QUEM COMEU OS BISCOITOS DO PAPAI NOEL?",
+  "resposta": 2,
+  "pista": "Bigode de leite",
+  "prompt": "High quality 3D animated movie style render, soft cinematic lighting, rich detail, sharp focus, 16:9 wide shot. Exactly four characters standing side by side in a row facing the camera, evenly spaced, full bodies visible from head to shoes, clear space above their heads. No text, no letters, no numbers anywhere. The clue is small but clearly visible when you look closely; only the character described has it. Living room at Christmas night, decorated Christmas tree, a plate with only cookie crumbs and an empty milk glass on a small table. Four kids in pajamas. Kid 2 has a white milk mustache on the upper lip. Kid 3 wears a Santa hat. Kid 1 holds a teddy bear. Kid 4 is clean.",
+  "nums": [
+   [
+    0.264,
+    0.125
+   ],
+   [
+    0.42,
+    0.16
+   ],
+   [
+    0.573,
+    0.1
+   ],
+   [
+    0.748,
+    0.15
+   ]
+  ],
+  "faixas": [
+   [
+    0.0,
+    0.34199999999999997
+   ],
+   [
+    0.34199999999999997,
+    0.49649999999999994
+   ],
+   [
+    0.49649999999999994,
+    0.6605
+   ],
+   [
+    0.6605,
+    1.0
+   ]
+  ],
+  "lupa": [
+   0.42,
+   0.33,
+   0.07
+  ]
+ },
+ {
+  "n": 11,
+  "nivel": "ESPERTO",
+  "pergunta": "QUEM ABRIU O PRESENTE ANTES DO NATAL?",
+  "resposta": 3,
+  "pista": "Fita do presente no sapato",
+  "prompt": "High quality 3D animated movie style render, soft cinematic lighting, rich detail, sharp focus, 16:9 wide shot. Exactly four characters standing side by side in a row facing the camera, evenly spaced, full bodies visible from head to shoes, clear space above their heads. No text, no letters, no numbers anywhere. The clue is small but clearly visible when you look closely; only the character described has it. Living room with a Christmas tree and wrapped presents underneath, one present has torn red wrapping paper. Four kids. Kid 3 has a small piece of red ribbon stuck on the shoe. Kid 1 holds a wrapped green present. Kid 4 wears a red sweater.",
+  "nums": [
+   [
+    0.28,
+    0.11
+   ],
+   [
+    0.43,
+    0.19
+   ],
+   [
+    0.577,
+    0.2
+   ],
+   [
+    0.74,
+    0.105
+   ]
+  ],
+  "faixas": [
+   [
+    0.0,
+    0.355
+   ],
+   [
+    0.355,
+    0.5035
+   ],
+   [
+    0.5035,
+    0.6585
+   ],
+   [
+    0.6585,
+    1.0
+   ]
+  ],
+  "lupa": [
+   0.62,
+   0.92,
+   0.07
+  ]
+ },
+ {
+  "n": 12,
+  "nivel": "ESPERTO",
+  "pergunta": "QUEM BEBEU NESTE COPO?",
+  "resposta": 1,
+  "pista": "Mesmo batom vermelho",
+  "prompt": "High quality 3D animated movie style render, soft cinematic lighting, rich detail, sharp focus, 16:9 wide shot. Exactly four characters standing side by side in a row facing the camera, evenly spaced, full bodies visible from head to shoes, clear space above their heads. No text, no letters, no numbers anywhere. The clue is small but clearly visible when you look closely; only the character described has it. Restaurant. In front, on a small table, a glass of water with a RED lipstick mark on the rim. Four women. Woman 1 wears bright red lipstick. Woman 3 wears pink lipstick. Women 2 and 4 wear no lipstick. Woman 4 wears a red dress.",
+  "nums": [
+   [
+    0.268,
+    0.093
+   ],
+   [
+    0.428,
+    0.11
+   ],
+   [
+    0.573,
+    0.12
+   ],
+   [
+    0.73,
+    0.1
+   ]
+  ],
+  "faixas": [
+   [
+    0.0,
+    0.348
+   ],
+   [
+    0.348,
+    0.5005
+   ],
+   [
+    0.5005,
+    0.6515
+   ],
+   [
+    0.6515,
+    1.0
+   ]
+  ],
+  "lupa": [
+   0.279,
+   0.235,
+   0.07
+  ]
+ },
+ {
+  "n": 13,
+  "nivel": "ESPERTO",
+  "pergunta": "QUEM DORMIU NO SOFÁ?",
+  "resposta": 4,
+  "pista": "Marca da almofada no rosto",
+  "prompt": "High quality 3D animated movie style render, soft cinematic lighting, rich detail, sharp focus, 16:9 wide shot. Exactly four characters standing side by side in a row facing the camera, evenly spaced, full bodies visible from head to shoes, clear space above their heads. No text, no letters, no numbers anywhere. The clue is small but clearly visible when you look closely; only the character described has it. Living room, a sofa with a messy blanket and a cushion with a ribbed pattern. Four adults dressed for the day. Person 4 has a red pillow crease mark on one cheek and slightly messy hair. Person 2 is yawning. Persons 1 and 3 look fresh.",
+  "nums": [
+   [
+    0.227,
+    0.13
+   ],
+   [
+    0.41,
+    0.08
+   ],
+   [
+    0.584,
+    0.13
+   ],
+   [
+    0.766,
+    0.073
+   ]
+  ],
+  "faixas": [
+   [
+    0.0,
+    0.3185
+   ],
+   [
+    0.3185,
+    0.497
+   ],
+   [
+    0.497,
+    0.675
+   ],
+   [
+    0.675,
+    1.0
+   ]
+  ],
+  "lupa": [
+   0.748,
+   0.21,
+   0.06
+  ]
+ },
+ {
+  "n": 14,
+  "nivel": "ESPERTO",
+  "pergunta": "QUEM COLHEU AS AMORAS?",
+  "resposta": 2,
+  "pista": "Dedos roxos",
+  "prompt": "High quality 3D animated movie style render, soft cinematic lighting, rich detail, sharp focus, 16:9 wide shot. Exactly four characters standing side by side in a row facing the camera, evenly spaced, full bodies visible from head to shoes, clear space above their heads. No text, no letters, no numbers anywhere. The clue is small but clearly visible when you look closely; only the character described has it. Farm with blackberry bushes, a basket full of blackberries on the ground. Four kids. Kid 2 has purple stained fingertips. Kid 1 wears a purple t-shirt. Kid 4 holds an empty basket. Kid 3 has clean hands.",
+  "nums": [
+   [
+    0.245,
+    0.12
+   ],
+   [
+    0.42,
+    0.17
+   ],
+   [
+    0.584,
+    0.12
+   ],
+   [
+    0.76,
+    0.13
+   ]
+  ],
+  "faixas": [
+   [
+    0.0,
+    0.3325
+   ],
+   [
+    0.3325,
+    0.502
+   ],
+   [
+    0.502,
+    0.6719999999999999
+   ],
+   [
+    0.6719999999999999,
+    1.0
+   ]
+  ],
+  "lupa": [
+   0.33,
+   0.65,
+   0.1
+  ]
+ },
+ {
+  "n": 15,
+  "nivel": "ESPERTO",
+  "pergunta": "QUEM NÃO SAIU NA CHUVA?",
+  "resposta": 3,
+  "pista": "Guarda-chuva seco",
+  "prompt": "High quality 3D animated movie style render, soft cinematic lighting, rich detail, sharp focus, 16:9 wide shot. Exactly four characters standing side by side in a row facing the camera, evenly spaced, full bodies visible from head to shoes, clear space above their heads. No text, no letters, no numbers anywhere. The clue is small but clearly visible when you look closely; only the character described has it. Building entrance on a rainy day, wet floor. Four people each holding a closed umbrella pointing down. Umbrellas 1, 2 and 4 are wet and dripping water with small puddles under them and wet shoes. Person 3's umbrella is neatly rolled, dry, with no puddle, and dry shoes.",
+  "nums": [
+   [
+    0.254,
+    0.12
+   ],
+   [
+    0.423,
+    0.15
+   ],
+   [
+    0.58,
+    0.095
+   ],
+   [
+    0.755,
+    0.185
+   ]
+  ],
+  "faixas": [
+   [
+    0.0,
+    0.3385
+   ],
+   [
+    0.3385,
+    0.5015
+   ],
+   [
+    0.5015,
+    0.6675
+   ],
+   [
+    0.6675,
+    1.0
+   ]
+  ],
+  "lupa": [
+   0.526,
+   0.88,
+   0.09
+  ]
+ },
+ {
+  "n": 16,
+  "nivel": "ESPERTO",
+  "pergunta": "QUEM QUEBROU O VASO?",
+  "resposta": 1,
+  "pista": "Pétala amarela no cabelo",
+  "prompt": "High quality 3D animated movie style render, soft cinematic lighting, rich detail, sharp focus, 16:9 wide shot. Exactly four characters standing side by side in a row facing the camera, evenly spaced, full bodies visible from head to shoes, clear space above their heads. No text, no letters, no numbers anywhere. The clue is small but clearly visible when you look closely; only the character described has it. Hallway, a broken ceramic vase on the floor with a fallen sunflower. Four kids standing innocently. Kid 1 has one small yellow sunflower petal in the hair. Kid 3 wears a yellow t-shirt. Kid 2 holds a ball.",
+  "nums": [
+   [
+    0.305,
+    0.18
+   ],
+   [
+    0.437,
+    0.19
+   ],
+   [
+    0.565,
+    0.15
+   ],
+   [
+    0.703,
+    0.17
+   ]
+  ],
+  "faixas": [
+   [
+    0.0,
+    0.371
+   ],
+   [
+    0.371,
+    0.501
+   ],
+   [
+    0.501,
+    0.6339999999999999
+   ],
+   [
+    0.6339999999999999,
+    1.0
+   ]
+  ],
+  "lupa": [
+   0.28,
+   0.255,
+   0.06
+  ]
+ },
+ {
+  "n": 17,
+  "nivel": "ESPERTO",
+  "pergunta": "QUEM SENTOU NO BANCO PINTADO?",
+  "resposta": 4,
+  "pista": "Tinta verde na roupa",
+  "prompt": "High quality 3D animated movie style render, soft cinematic lighting, rich detail, sharp focus, 16:9 wide shot. Exactly four characters standing side by side in a row facing the camera, evenly spaced, full bodies visible from head to shoes, clear space above their heads. No text, no letters, no numbers anywhere. The clue is small but clearly visible when you look closely; only the character described has it. Park, a freshly painted green bench with an open paint can and a brush next to it. Four people. Person 4 has green paint stripes on the sleeves of a white shirt. Person 2 wears a solid green shirt. Person 1 holds a newspaper.",
+  "nums": [
+   [
+    0.285,
+    0.16
+   ],
+   [
+    0.43,
+    0.15
+   ],
+   [
+    0.57,
+    0.2
+   ],
+   [
+    0.718,
+    0.16
+   ]
+  ],
+  "faixas": [
+   [
+    0.0,
+    0.3575
+   ],
+   [
+    0.3575,
+    0.5
+   ],
+   [
+    0.5,
+    0.6439999999999999
+   ],
+   [
+    0.6439999999999999,
+    1.0
+   ]
+  ],
+  "lupa": [
+   0.74,
+   0.55,
+   0.08
+  ]
+ },
+ {
+  "n": 18,
+  "nivel": "ESPERTO",
+  "pergunta": "QUEM SUBIU NA ÁRVORE?",
+  "resposta": 2,
+  "pista": "Folhinhas no cabelo",
+  "prompt": "High quality 3D animated movie style render, soft cinematic lighting, rich detail, sharp focus, 16:9 wide shot. Exactly four characters standing side by side in a row facing the camera, evenly spaced, full bodies visible from head to shoes, clear space above their heads. No text, no letters, no numbers anywhere. The clue is small but clearly visible when you look closely; only the character described has it. Backyard with a big tree, a kite stuck high in the branches. Four kids. Kid 2 has small green leaves and a twig in the hair. Kid 1 holds one leaf in the hand. Kid 4 has a band-aid on the knee.",
+  "nums": [
+   [
+    0.297,
+    0.33
+   ],
+   [
+    0.43,
+    0.34
+   ],
+   [
+    0.565,
+    0.3
+   ],
+   [
+    0.71,
+    0.32
+   ]
+  ],
+  "faixas": [
+   [
+    0.0,
+    0.3635
+   ],
+   [
+    0.3635,
+    0.49749999999999994
+   ],
+   [
+    0.49749999999999994,
+    0.6375
+   ],
+   [
+    0.6375,
+    1.0
+   ]
+  ],
+  "lupa": [
+   0.41,
+   0.36,
+   0.07
+  ]
+ },
+ {
+  "n": 19,
+  "nivel": "ESPERTO",
+  "pergunta": "QUEM ESTAVA CORTANDO CEBOLA?",
+  "resposta": 3,
+  "pista": "Olhos lacrimejando",
+  "prompt": "High quality 3D animated movie style render, soft cinematic lighting, rich detail, sharp focus, 16:9 wide shot. Exactly four characters standing side by side in a row facing the camera, evenly spaced, full bodies visible from head to shoes, clear space above their heads. No text, no letters, no numbers anywhere. The clue is small but clearly visible when you look closely; only the character described has it. Restaurant kitchen, a chopping board with half-chopped onions. Four cooks in white aprons. Cook 3 has watery teary eyes with tears on the cheeks. Cook 1 holds a red tomato. Cook 4 is laughing.",
+  "nums": [
+   [
+    0.197,
+    0.16
+   ],
+   [
+    0.395,
+    0.16
+   ],
+   [
+    0.585,
+    0.17
+   ],
+   [
+    0.826,
+    0.17
+   ]
+  ],
+  "faixas": [
+   [
+    0.0,
+    0.29600000000000004
+   ],
+   [
+    0.29600000000000004,
+    0.49
+   ],
+   [
+    0.49,
+    0.7055
+   ],
+   [
+    0.7055,
+    1.0
+   ]
+  ],
+  "lupa": [
+   0.575,
+   0.3,
+   0.06
+  ]
+ },
+ {
+  "n": 20,
+  "nivel": "ESPERTO",
+  "pergunta": "QUEM SOLTAVA A PIPA?",
+  "resposta": 4,
+  "pista": "Linha enrolada no dedo",
+  "prompt": "High quality 3D animated movie style render, soft cinematic lighting, rich detail, sharp focus, 16:9 wide shot. Exactly four characters standing side by side in a row facing the camera, evenly spaced, full bodies visible from head to shoes, clear space above their heads. No text, no letters, no numbers anywhere. The clue is small but clearly visible when you look closely; only the character described has it. Open field, a colorful kite stuck in a tree behind. Four kids. Kid 4 has kite string wrapped around one finger with a loose end hanging. Kid 2 holds a paper airplane. Kid 1 points at the sky.",
+  "nums": [
+   [
+    0.3,
+    0.28
+   ],
+   [
+    0.435,
+    0.34
+   ],
+   [
+    0.575,
+    0.29
+   ],
+   [
+    0.737,
+    0.33
+   ]
+  ],
+  "faixas": [
+   [
+    0.0,
+    0.3675
+   ],
+   [
+    0.3675,
+    0.505
+   ],
+   [
+    0.505,
+    0.6559999999999999
+   ],
+   [
+    0.6559999999999999,
+    1.0
+   ]
+  ],
+  "lupa": [
+   0.7,
+   0.56,
+   0.06
+  ]
+ },
+ {
+  "n": 21,
+  "nivel": "MESTRE",
+  "pergunta": "QUEM DECOROU A ÁRVORE DE NATAL?",
+  "resposta": 1,
+  "pista": "Purpurina dourada nas mãos",
+  "prompt": "High quality 3D animated movie style render, soft cinematic lighting, rich detail, sharp focus, 16:9 wide shot. Exactly four characters standing side by side in a row facing the camera, evenly spaced, full bodies visible from head to shoes, clear space above their heads. No text, no letters, no numbers anywhere. The clue is small but clearly visible when you look closely; only the character described has it. Living room with a freshly decorated Christmas tree with gold ornaments. Four kids. Kid 1 has sparkling gold glitter on both hands. Kid 3 wears a Christmas sweater. Kid 2 holds a candy cane.",
+  "nums": [
+   [
+    0.253,
+    0.32
+   ],
+   [
+    0.415,
+    0.28
+   ],
+   [
+    0.635,
+    0.19
+   ],
+   [
+    0.77,
+    0.22
+   ]
+  ],
+  "faixas": [
+   [
+    0.0,
+    0.33399999999999996
+   ],
+   [
+    0.33399999999999996,
+    0.525
+   ],
+   [
+    0.525,
+    0.7025
+   ],
+   [
+    0.7025,
+    1.0
+   ]
+  ],
+  "lupa": [
+   0.21,
+   0.66,
+   0.08
+  ]
+ },
+ {
+  "n": 22,
+  "nivel": "MESTRE",
+  "pergunta": "QUEM PASSEOU COM O CACHORRO?",
+  "resposta": 2,
+  "pista": "Guia no bolso",
+  "prompt": "High quality 3D animated movie style render, soft cinematic lighting, rich detail, sharp focus, 16:9 wide shot. Exactly four characters standing side by side in a row facing the camera, evenly spaced, full bodies visible from head to shoes, clear space above their heads. No text, no letters, no numbers anywhere. The clue is small but clearly visible when you look closely; only the character described has it. Front door of a house, a happy golden dog lying on the doormat. Four adults. Person 2 has a red dog leash rolled up sticking out of the jacket pocket. Person 4 wears a t-shirt with a paw print. Person 1 holds a coffee cup.",
+  "nums": [
+   [
+    0.195,
+    0.16
+   ],
+   [
+    0.39,
+    0.11
+   ],
+   [
+    0.625,
+    0.16
+   ],
+   [
+    0.83,
+    0.12
+   ]
+  ],
+  "faixas": [
+   [
+    0.0,
+    0.2925
+   ],
+   [
+    0.2925,
+    0.5075000000000001
+   ],
+   [
+    0.5075000000000001,
+    0.7275
+   ],
+   [
+    0.7275,
+    1.0
+   ]
+  ],
+  "lupa": [
+   0.435,
+   0.475,
+   0.06
+  ]
+ },
+ {
+  "n": 23,
+  "nivel": "MESTRE",
+  "pergunta": "QUEM VEIO DE BICICLETA?",
+  "resposta": 3,
+  "pista": "Graxa na perna da calça",
+  "prompt": "High quality 3D animated movie style render, soft cinematic lighting, rich detail, sharp focus, 16:9 wide shot. Exactly four characters standing side by side in a row facing the camera, evenly spaced, full bodies visible from head to shoes, clear space above their heads. No text, no letters, no numbers anywhere. The clue is small but clearly visible when you look closely; only the character described has it. Office lobby. Four adults in light colored pants. Person 3 has a black bicycle chain grease mark on the lower right pant leg near the ankle. Person 1 wears sporty clothes. Person 4 holds car keys.",
+  "nums": [
+   [
+    0.22,
+    0.11
+   ],
+   [
+    0.42,
+    0.165
+   ],
+   [
+    0.583,
+    0.13
+   ],
+   [
+    0.765,
+    0.11
+   ]
+  ],
+  "faixas": [
+   [
+    0.0,
+    0.32
+   ],
+   [
+    0.32,
+    0.5015
+   ],
+   [
+    0.5015,
+    0.6739999999999999
+   ],
+   [
+    0.6739999999999999,
+    1.0
+   ]
+  ],
+  "lupa": [
+   0.628,
+   0.87,
+   0.07
+  ]
+ },
+ {
+  "n": 24,
+  "nivel": "MESTRE",
+  "pergunta": "QUEM ESTAVA NA PISCINA?",
+  "resposta": 4,
+  "pista": "Cabelo pingando",
+  "prompt": "High quality 3D animated movie style render, soft cinematic lighting, rich detail, sharp focus, 16:9 wide shot. Exactly four characters standing side by side in a row facing the camera, evenly spaced, full bodies visible from head to shoes, clear space above their heads. No text, no letters, no numbers anywhere. The clue is small but clearly visible when you look closely; only the character described has it. Hotel corridor. Four kids in t-shirts and shorts. Kid 4 has wet hair with water drops dripping on the shoulders. Kid 2 holds a dry rolled-up towel. Kid 1 wears sunglasses on the head.",
+  "nums": [
+   [
+    0.195,
+    0.15
+   ],
+   [
+    0.41,
+    0.2
+   ],
+   [
+    0.615,
+    0.2
+   ],
+   [
+    0.825,
+    0.19
+   ]
+  ],
+  "faixas": [
+   [
+    0.0,
+    0.3025
+   ],
+   [
+    0.3025,
+    0.5125
+   ],
+   [
+    0.5125,
+    0.72
+   ],
+   [
+    0.72,
+    1.0
+   ]
+  ],
+  "lupa": [
+   0.825,
+   0.3,
+   0.08
+  ]
+ },
+ {
+  "n": 25,
+  "nivel": "MESTRE",
+  "pergunta": "QUEM DESENHOU NA PAREDE?",
+  "resposta": 2,
+  "pista": "Giz roxo no bolso",
+  "prompt": "High quality 3D animated movie style render, soft cinematic lighting, rich detail, sharp focus, 16:9 wide shot. Exactly four characters standing side by side in a row facing the camera, evenly spaced, full bodies visible from head to shoes, clear space above their heads. No text, no letters, no numbers anywhere. The clue is small but clearly visible when you look closely; only the character described has it. Bedroom with a purple crayon drawing of a cat on the white wall. Four kids. Kid 2 has a purple crayon sticking out of the shirt pocket. Kid 4 wears a purple cap. Kid 1 holds a pencil.",
+  "nums": [
+   [
+    0.2,
+    0.2
+   ],
+   [
+    0.405,
+    0.21
+   ],
+   [
+    0.59,
+    0.25
+   ],
+   [
+    0.785,
+    0.21
+   ]
+  ],
+  "faixas": [
+   [
+    0.0,
+    0.3025
+   ],
+   [
+    0.3025,
+    0.4975
+   ],
+   [
+    0.4975,
+    0.6875
+   ],
+   [
+    0.6875,
+    1.0
+   ]
+  ],
+  "lupa": [
+   0.418,
+   0.485,
+   0.05
+  ]
+ },
+ {
+  "n": 26,
+  "nivel": "MESTRE",
+  "pergunta": "QUEM ESCREVEU NO QUADRO?",
+  "resposta": 1,
+  "pista": "Mão manchada de azul",
+  "prompt": "High quality 3D animated movie style render, soft cinematic lighting, rich detail, sharp focus, 16:9 wide shot. Exactly four characters standing side by side in a row facing the camera, evenly spaced, full bodies visible from head to shoes, clear space above their heads. No text, no letters, no numbers anywhere. The clue is small but clearly visible when you look closely; only the character described has it. Classroom with a whiteboard with blue marker scribbles. Four students. Student 1 has blue ink smudge on the side of the hand. Student 3 holds a red marker. Student 4 has a blue backpack.",
+  "nums": [
+   [
+    0.25,
+    0.11
+   ],
+   [
+    0.418,
+    0.19
+   ],
+   [
+    0.585,
+    0.135
+   ],
+   [
+    0.77,
+    0.185
+   ]
+  ],
+  "faixas": [
+   [
+    0.0,
+    0.33399999999999996
+   ],
+   [
+    0.33399999999999996,
+    0.5015
+   ],
+   [
+    0.5015,
+    0.6775
+   ],
+   [
+    0.6775,
+    1.0
+   ]
+  ],
+  "lupa": [
+   0.238,
+   0.42,
+   0.05
+  ]
+ },
+ {
+  "n": 27,
+  "nivel": "MESTRE",
+  "pergunta": "QUEM CHEGOU CORRENDO?",
+  "resposta": 3,
+  "pista": "Suado e ofegante",
+  "prompt": "High quality 3D animated movie style render, soft cinematic lighting, rich detail, sharp focus, 16:9 wide shot. Exactly four characters standing side by side in a row facing the camera, evenly spaced, full bodies visible from head to shoes, clear space above their heads. No text, no letters, no numbers anywhere. The clue is small but clearly visible when you look closely; only the character described has it. School gate in the morning. Four kids with backpacks. Kid 3 is sweaty with sweat drops on the forehead, red cheeks and breathing hard. Kid 1 wears a soccer uniform and looks calm. Kid 4 holds a sandwich.",
+  "nums": [
+   [
+    0.175,
+    0.17
+   ],
+   [
+    0.385,
+    0.21
+   ],
+   [
+    0.62,
+    0.21
+   ],
+   [
+    0.825,
+    0.21
+   ]
+  ],
+  "faixas": [
+   [
+    0.0,
+    0.28
+   ],
+   [
+    0.28,
+    0.5025
+   ],
+   [
+    0.5025,
+    0.7224999999999999
+   ],
+   [
+    0.7224999999999999,
+    1.0
+   ]
+  ],
+  "lupa": [
+   0.62,
+   0.33,
+   0.07
+  ]
+ },
+ {
+  "n": 28,
+  "nivel": "MESTRE",
+  "pergunta": "QUEM ESTAVA NA FOGUEIRA?",
+  "resposta": 2,
+  "pista": "Marshmallow na manga",
+  "prompt": "High quality 3D animated movie style render, soft cinematic lighting, rich detail, sharp focus, 16:9 wide shot. Exactly four characters standing side by side in a row facing the camera, evenly spaced, full bodies visible from head to shoes, clear space above their heads. No text, no letters, no numbers anywhere. The clue is small but clearly visible when you look closely; only the character described has it. Camping site in the morning, a tent and an extinguished campfire. Four campers. Camper 2 has a small melted white marshmallow stuck on the sleeve. Camper 1 holds a flashlight. Camper 4 holds a stick.",
+  "nums": [
+   [
+    0.2,
+    0.22
+   ],
+   [
+    0.4,
+    0.17
+   ],
+   [
+    0.6,
+    0.23
+   ],
+   [
+    0.815,
+    0.19
+   ]
+  ],
+  "faixas": [
+   [
+    0.0,
+    0.30000000000000004
+   ],
+   [
+    0.30000000000000004,
+    0.5
+   ],
+   [
+    0.5,
+    0.7075
+   ],
+   [
+    0.7075,
+    1.0
+   ]
+  ],
+  "lupa": [
+   0.455,
+   0.41,
+   0.05
+  ]
+ },
+ {
+  "n": 29,
+  "nivel": "MESTRE",
+  "pergunta": "QUEM SE VESTIU NO ESCURO?",
+  "resposta": 4,
+  "pista": "Meias trocadas",
+  "prompt": "High quality 3D animated movie style render, soft cinematic lighting, rich detail, sharp focus, 16:9 wide shot. Exactly four characters standing side by side in a row facing the camera, evenly spaced, full bodies visible from head to shoes, clear space above their heads. No text, no letters, no numbers anywhere. The clue is small but clearly visible when you look closely; only the character described has it. Bedroom in the morning. Four kids in shorts with visible socks. Kid 4 wears one red sock and one blue sock. Kid 1 wears colorful striped socks, both the same. Kids 2 and 3 wear matching white socks.",
+  "nums": [
+   [
+    0.23,
+    0.07
+   ],
+   [
+    0.415,
+    0.1
+   ],
+   [
+    0.585,
+    0.1
+   ],
+   [
+    0.785,
+    0.1
+   ]
+  ],
+  "faixas": [
+   [
+    0.0,
+    0.3225
+   ],
+   [
+    0.3225,
+    0.5
+   ],
+   [
+    0.5,
+    0.685
+   ],
+   [
+    0.685,
+    1.0
+   ]
+  ],
+  "lupa": [
+   0.755,
+   0.89,
+   0.07
+  ]
+ },
+ {
+  "n": 30,
+  "nivel": "MESTRE",
+  "pergunta": "QUEM CHUPOU O PIRULITO AZUL?",
+  "resposta": 1,
+  "pista": "Língua azul",
+  "prompt": "High quality 3D animated movie style render, soft cinematic lighting, rich detail, sharp focus, 16:9 wide shot. Exactly four characters standing side by side in a row facing the camera, evenly spaced, full bodies visible from head to shoes, clear space above their heads. No text, no letters, no numbers anywhere. The clue is small but clearly visible when you look closely; only the character described has it. Candy shop. A blue lollipop wrapper on the floor in front. Four kids smiling. Kid 1 is sticking out a bright blue tongue a little. Kid 3 holds a blue balloon. Kid 2 holds a red lollipop still wrapped.",
+  "nums": [
+   [
+    0.23,
+    0.21
+   ],
+   [
+    0.42,
+    0.26
+   ],
+   [
+    0.61,
+    0.26
+   ],
+   [
+    0.79,
+    0.245
+   ]
+  ],
+  "faixas": [
+   [
+    0.0,
+    0.325
+   ],
+   [
+    0.325,
+    0.515
+   ],
+   [
+    0.515,
+    0.7
+   ],
+   [
+    0.7,
+    1.0
+   ]
+  ],
+  "lupa": [
+   0.23,
+   0.38,
+   0.06
+  ]
+ }
+]
