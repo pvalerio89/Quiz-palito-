@@ -1018,12 +1018,19 @@
     {
       "id": "2026-12-15-enigmas-visuais-2",
       "tema": "ENIGMAS VISUAIS 2 (mais difícil) — Patrick achou o 63 óbvio",
-      "status": "pronto",
+      "status": "publicado",
       "prioridade": 1,
       "obs": "FEITO (2026-12-15): vídeo 64 estilo CINEMA+LUPA (cena em tela cheia, barra escura no topo, números roxos, cronômetro de anel, lupa na pista na resposta). 30 enigmas em 3 níveis (ATENTO, ESPERTO, MESTRE), um degrau acima do 63: pistas menores e uma pegadinha por cena. 8 s por enigma (pedido do Patrick). Cenas 3D do Google Flow (Nano Banana 3 e 2.1). Música Wallpaper. Short enigmas-2 (frio, copo, chuva, meias; chamada SÓ QUEM PRESTA ATENÇÃO ACERTA!). Miniatura do Google Flow (QUEM SE VESTIU NO ESCURO?). Patrick pediu para postar já.",
       "video": "videos/64-enigmas-visuais-2",
       "short": "shorts/enigmas-2",
-      "titulo": "ENIGMAS VISUAIS 2 🔍 Agora MAIS DIFÍCIL! 30 pistas escondidas: você acha todas? | Quiz Palito"
+      "titulo": "ENIGMAS VISUAIS 2 🔍 Agora MAIS DIFÍCIL! 30 pistas escondidas: você acha todas? | Quiz Palito",
+      "publicado_em": "2026-12-15",
+      "no_ar_em": "2026-12-15T21:00:00Z",
+      "no_ar_brasilia": "15/12 18h00",
+      "links": {
+        "video": "https://youtu.be/UOIgNy1hqtY",
+        "short": "https://youtu.be/OqpCMSqiLRU"
+      }
     },
     {
       "id": "2026-12-15-times-por-letra",
