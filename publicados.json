@@ -1852,6 +1852,21 @@
       "tiktok": {
         "status": "pendente"
       }
+    },
+    "shorts/enigmas-2": {
+      "titulo": "ENIGMAS VISUAIS 2 🔎 Só quem presta atenção acerta! #shorts",
+      "youtube": {
+        "status": "publicado",
+        "id": "OqpCMSqiLRU",
+        "url": "https://youtu.be/OqpCMSqiLRU",
+        "data": "2026-12-15",
+        "origem": "github-actions",
+        "sha256": "5aba618edd53ee8a94ab6399683857ca117d1e83e6736b861d1ec731bcb12713",
+        "no_ar_em": "2026-12-15T23:30:00Z"
+      },
+      "tiktok": {
+        "status": "pendente"
+      }
     }
   }
 }
