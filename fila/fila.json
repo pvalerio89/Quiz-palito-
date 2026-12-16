@@ -1036,12 +1036,19 @@
       "id": "2026-12-15-times-por-letra",
       "referencia": "",
       "tema": "Fale um TIME para cada LETRA de A a Z (formato do Patrick, 15/12)",
-      "status": "pronto",
+      "status": "publicado",
       "prioridade": 1,
       "obs": "Pedido do Patrick (2026-12-15): aparece a LETRA grande, 10 s para FALAR um time com ela, depois o vídeo mostra 3 times que valiam (escudo + nome), ex.: B -> Botafogo, Barcelona, Bahia. Sem alternativa certa/errada. FEITO (2026-12-15): vídeo 65, 26 letras A-Z em ordem (X com pegadinha do XV de Piracicaba), fundo azul/roxo, transição SPLASH com 'LETRA F', alfabeto embaixo marcando o progresso, tela METADE na letra M, ~9,5 min, música Fluffing a Duck. 13 escudos novos (novos/, Wikipédia) + escudos dos vídeos 16 e 54. Short times-letras-1 (C, P, K, Z; 4 s por letra, 52 s; chamada VOCÊ CHEGA ATÉ O Z?). Miniatura do Flow pendente (youtube/prompt-flow.txt); reserva por código.",
       "video": "videos/65-times-a-z",
       "short": "shorts/times-letras-1",
-      "titulo": "Fale um TIME para cada LETRA de A a Z ⚽ 10 segundos por letra: você trava no K? | Quiz Palito"
+      "titulo": "Fale um TIME para cada LETRA de A a Z ⚽ 10 segundos por letra: você trava no K? | Quiz Palito",
+      "publicado_em": "2026-12-16",
+      "no_ar_em": "2026-12-17T21:00:00Z",
+      "no_ar_brasilia": "17/12 18h00",
+      "links": {
+        "video": "https://youtu.be/Zkxp9LNXxPI",
+        "short": "https://youtu.be/iXjav-cos3w"
+      }
     }
   ]
 }
