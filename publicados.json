@@ -1871,6 +1871,36 @@
         "origem": "github-actions"
       }
     },
+    "videos/65-times-a-z": {
+      "titulo": "Fale um TIME para cada LETRA de A a Z ⚽ 10 segundos por letra: você trava no K? | Quiz Palito",
+      "youtube": {
+        "status": "publicado",
+        "id": "Zkxp9LNXxPI",
+        "url": "https://youtu.be/Zkxp9LNXxPI",
+        "data": "2026-12-16",
+        "origem": "github-actions",
+        "sha256": "2eb195773420681bee0af07b8f6835611925d45d3a5dfa4646dc6c9d4fbf4d33",
+        "no_ar_em": "2026-12-17T21:00:00Z"
+      },
+      "tiktok": {
+        "status": "pendente"
+      }
+    },
+    "shorts/times-letras-1": {
+      "titulo": "Fale um TIME com cada LETRA ⚽ Você chega até o Z? #shorts",
+      "youtube": {
+        "status": "publicado",
+        "id": "iXjav-cos3w",
+        "url": "https://youtu.be/iXjav-cos3w",
+        "data": "2026-12-16",
+        "origem": "github-actions",
+        "sha256": "83166d6d2a69e0207eb75b6ffa7bad8d62b5c291080738e554c9b4a9364eb763",
+        "no_ar_em": "2026-12-17T23:30:00Z"
+      },
+      "tiktok": {
+        "status": "pendente"
+      }
+    },
     "videos/49-grammar-travel": {
       "youtube": {
         "status": "publicado",

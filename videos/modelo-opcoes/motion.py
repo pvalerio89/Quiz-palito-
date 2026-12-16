@@ -339,7 +339,7 @@ def _splash_frames(antes, depois, n, total, dur):
     e a próxima pergunta aparece de dentro de um último respingo que cresce."""
     w, h = antes.size
     u = min(w, h) / 1080
-    rnd = random.Random(1000 + (n or 0))
+    rnd = random.Random(1000 + (n if isinstance(n, int) else sum(map(ord, str(n or "")))))
     D = math.hypot(w, h)
     horiz = w > h
     # (cor, centro, início, raio final)
