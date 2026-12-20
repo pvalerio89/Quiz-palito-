@@ -42,6 +42,8 @@ CHAMADAS = [
     "SÓ QUEM PRESTA ATENÇÃO ACERTA!",
     # 2026-12-15 (letra -> fale um time):
     "VOCÊ CHEGA ATÉ O Z?",
+    # 2026-12-20 (jogo de personalidade, escolha e descubra):
+    "DESCUBRA QUEM VOCÊ É!",
 ]
 
 

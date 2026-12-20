@@ -1898,7 +1898,42 @@
         "no_ar_em": "2026-12-17T23:30:00Z"
       },
       "tiktok": {
+        "status": "rascunho",
+        "id": "v_inbox_file~v2.7720049530611320853",
+        "data": "2026-12-16",
+        "origem": "github-actions"
+      }
+    },
+    "videos/66-emoji-diferente": {
+      "youtube": {
+        "status": "publicado",
+        "id": "JrwsFCvMQf4",
+        "url": "https://youtu.be/JrwsFCvMQf4",
+        "data": "2026-12-20",
+        "origem": "github-actions",
+        "sha256": "eb3a4b550e2e22722fe3ee9b6f74762abf1761e854b7fbffc9fd766cd9982390",
+        "no_ar_em": "2026-12-21T21:00:00Z"
+      },
+      "tiktok": {
         "status": "pendente"
+      }
+    },
+    "shorts/emoji-1": {
+      "titulo": "ACHE O EMOJI DIFERENTE 👀 Se acertar 4, você é fera! #shorts",
+      "youtube": {
+        "status": "publicado",
+        "id": "uIKCx8m65Bs",
+        "url": "https://youtu.be/uIKCx8m65Bs",
+        "data": "2026-12-20",
+        "origem": "github-actions",
+        "sha256": "6f81f76d07ef570449e4168f9364e416fc1d847d7e785f7ca234968654cd777b",
+        "no_ar_em": "2026-12-21T23:30:00Z"
+      },
+      "tiktok": {
+        "status": "rascunho",
+        "id": "v_inbox_file~v2.7721537703434799105",
+        "data": "2026-12-20",
+        "origem": "github-actions"
       }
     },
     "videos/49-grammar-travel": {

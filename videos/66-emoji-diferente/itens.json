@@ -1,0 +1,663 @@
+[
+ {
+  "n": 1,
+  "nivel": 1,
+  "nivel_nome": "FÁCIL",
+  "cols": 5,
+  "rows": 3,
+  "base": "1f34e",
+  "dif": "1f345",
+  "pos": [
+   0,
+   1
+  ],
+  "count": 6.0,
+  "fala_q": "Pra começar, essa é rapidinha! Ache o diferente!",
+  "fala_r": "Tava aqui! Era um tomate no meio das maçãs! Começou bem?"
+ },
+ {
+  "n": 2,
+  "nivel": 1,
+  "nivel_nome": "FÁCIL",
+  "cols": 5,
+  "rows": 3,
+  "base": "1f435",
+  "dif": "1f648",
+  "pos": [
+   3,
+   0
+  ],
+  "count": 6.0,
+  "fala_q": "Olha bem os macaquinhos!",
+  "fala_r": "Tava aqui! O macaquinho tapando os olhos! Achou rapidinho?"
+ },
+ {
+  "n": 3,
+  "nivel": 1,
+  "nivel_nome": "FÁCIL",
+  "cols": 5,
+  "rows": 3,
+  "base": "1f315",
+  "dif": "1f31d",
+  "pos": [
+   2,
+   2
+  ],
+  "count": 7.0,
+  "fala_q": "Agora no céu!",
+  "fala_r": "Tava aqui! A lua com rostinho! Fácil, né?"
+ },
+ {
+  "n": 4,
+  "nivel": 1,
+  "nivel_nome": "FÁCIL",
+  "cols": 5,
+  "rows": 3,
+  "base": "1f34a",
+  "dif": "1f351",
+  "pos": [
+   3,
+   0
+  ],
+  "count": 7.0,
+  "fala_q": "Repara nas frutas!",
+  "fala_r": "Tava aqui! Um pêssego no meio das laranjas!"
+ },
+ {
+  "n": 5,
+  "nivel": 1,
+  "nivel_nome": "FÁCIL",
+  "cols": 5,
+  "rows": 3,
+  "base": "1f63a",
+  "dif": "1f638",
+  "pos": [
+   1,
+   2
+  ],
+  "count": 7.0,
+  "fala_q": "Gatinhos! Um é diferente!",
+  "fala_r": "Tava aqui! O gatinho de olho fechado! Acertou?"
+ },
+ {
+  "n": 6,
+  "nivel": 1,
+  "nivel_nome": "FÁCIL",
+  "cols": 5,
+  "rows": 3,
+  "base": "1f332",
+  "dif": "1f333",
+  "pos": [
+   4,
+   0
+  ],
+  "count": 7.0,
+  "fala_q": "Olha a floresta!",
+  "fala_r": "Tava aqui! A árvore redondinha no meio dos pinheiros!"
+ },
+ {
+  "n": 7,
+  "nivel": 1,
+  "nivel_nome": "FÁCIL",
+  "cols": 5,
+  "rows": 3,
+  "base": "2b50",
+  "dif": "1f31f",
+  "pos": [
+   0,
+   2
+  ],
+  "count": 7.0,
+  "fala_q": "Cadê a estrela diferente?",
+  "fala_r": "Tava aqui! A estrela brilhando! Tá contando os pontos?"
+ },
+ {
+  "n": 8,
+  "nivel": 1,
+  "nivel_nome": "FÁCIL",
+  "cols": 5,
+  "rows": 3,
+  "base": "1f36a",
+  "dif": "1f369",
+  "pos": [
+   3,
+   1
+  ],
+  "count": 7.0,
+  "fala_q": "Hora do lanche!",
+  "fala_r": "Tava aqui! Uma rosquinha no meio dos biscoitos!"
+ },
+ {
+  "n": 9,
+  "nivel": 1,
+  "nivel_nome": "FÁCIL",
+  "cols": 5,
+  "rows": 3,
+  "base": "1f697",
+  "dif": "1f699",
+  "pos": [
+   0,
+   0
+  ],
+  "count": 7.0,
+  "fala_q": "Trânsito! Ache o diferente!",
+  "fala_r": "Tava aqui! O carro azul!"
+ },
+ {
+  "n": 10,
+  "nivel": 1,
+  "nivel_nome": "FÁCIL",
+  "cols": 5,
+  "rows": 3,
+  "base": "1f981",
+  "dif": "1f42f",
+  "pos": [
+   2,
+   2
+  ],
+  "count": 7.0,
+  "fala_q": "Último do nível fácil!",
+  "fala_r": "Tava aqui! Um tigre no meio dos leões! Fechou o fácil!"
+ },
+ {
+  "n": 11,
+  "nivel": 2,
+  "nivel_nome": "MÉDIO",
+  "cols": 6,
+  "rows": 4,
+  "base": "1f600",
+  "dif": "1f603",
+  "pos": [
+   2,
+   3
+  ],
+  "count": 8.0,
+  "fala_q": "Agora é médio! Carinhas felizes!",
+  "fala_r": "Tava aqui! Esse tem os olhos maiores! Achou?"
+ },
+ {
+  "n": 12,
+  "nivel": 2,
+  "nivel_nome": "MÉDIO",
+  "cols": 6,
+  "rows": 4,
+  "base": "1f604",
+  "dif": "1f601",
+  "pos": [
+   0,
+   2
+  ],
+  "count": 8.0,
+  "fala_q": "Essa engana muita gente!",
+  "fala_r": "Tava aqui! Esse mostra os dentes! Caiu na pegadinha?"
+ },
+ {
+  "n": 13,
+  "nivel": 2,
+  "nivel_nome": "MÉDIO",
+  "cols": 6,
+  "rows": 4,
+  "base": "1f642",
+  "dif": "1f643",
+  "pos": [
+   2,
+   0
+  ],
+  "count": 8.0,
+  "fala_q": "Repara bem nas carinhas!",
+  "fala_r": "Tava aqui! A carinha de cabeça pra baixo!"
+ },
+ {
+  "n": 14,
+  "nivel": 2,
+  "nivel_nome": "MÉDIO",
+  "cols": 6,
+  "rows": 4,
+  "base": "1f41f",
+  "dif": "1f420",
+  "pos": [
+   4,
+   3
+  ],
+  "count": 8.0,
+  "fala_q": "Fundo do mar! Cadê o diferente?",
+  "fala_r": "Tava aqui! O peixe listrado! Esse foi bom!"
+ },
+ {
+  "n": 15,
+  "nivel": 2,
+  "nivel_nome": "MÉDIO",
+  "cols": 6,
+  "rows": 4,
+  "base": "1f34f",
+  "dif": "1f350",
+  "pos": [
+   2,
+   2
+  ],
+  "count": 8.0,
+  "fala_q": "Frutas verdes!",
+  "fala_r": "Tava aqui! Uma pera no meio das maçãs verdes!"
+ },
+ {
+  "n": 16,
+  "nivel": 2,
+  "nivel_nome": "MÉDIO",
+  "cols": 6,
+  "rows": 4,
+  "base": "1f311",
+  "dif": "1f31a",
+  "pos": [
+   5,
+   1
+  ],
+  "count": 8.0,
+  "fala_q": "Agora à noite!",
+  "fala_r": "Tava aqui! A lua nova com rostinho! Viu?"
+ },
+ {
+  "n": 17,
+  "nivel": 2,
+  "nivel_nome": "MÉDIO",
+  "cols": 6,
+  "rows": 4,
+  "base": "1f439",
+  "dif": "1f42d",
+  "pos": [
+   1,
+   0
+  ],
+  "count": 8.0,
+  "fala_q": "Bichinhos fofos!",
+  "fala_r": "Tava aqui! Um ratinho no meio dos hamsters!"
+ },
+ {
+  "n": 18,
+  "nivel": 2,
+  "nivel_nome": "MÉDIO",
+  "cols": 6,
+  "rows": 4,
+  "base": "1f512",
+  "dif": "1f513",
+  "pos": [
+   2,
+   2
+  ],
+  "count": 8.0,
+  "fala_q": "Olha os cadeados!",
+  "fala_r": "Tava aqui! O cadeado aberto!"
+ },
+ {
+  "n": 19,
+  "nivel": 2,
+  "nivel_nome": "MÉDIO",
+  "cols": 6,
+  "rows": 4,
+  "base": "1f499",
+  "dif": "1f49c",
+  "pos": [
+   4,
+   3
+  ],
+  "count": 8.0,
+  "fala_q": "Corações! Ache o diferente!",
+  "fala_r": "Tava aqui! O coração roxo!"
+ },
+ {
+  "n": 20,
+  "nivel": 2,
+  "nivel_nome": "MÉDIO",
+  "cols": 6,
+  "rows": 4,
+  "base": "1f411",
+  "dif": "1f40f",
+  "pos": [
+   2,
+   0
+  ],
+  "count": 8.0,
+  "fala_q": "Último do médio! Olha o rebanho!",
+  "fala_r": "Tava aqui! O carneiro de chifre! Acabou o médio!"
+ },
+ {
+  "n": 21,
+  "nivel": 3,
+  "nivel_nome": "DIFÍCIL",
+  "cols": 8,
+  "rows": 5,
+  "base": "1f610",
+  "dif": "1f611",
+  "pos": [
+   2,
+   2
+  ],
+  "count": 10.0,
+  "fala_q": "Nível difícil! Carinhas sérias!",
+  "fala_r": "Tava aqui! A carinha de olho fechado! Achou essa?",
+  "dica": "esquerda"
+ },
+ {
+  "n": 22,
+  "nivel": 3,
+  "nivel_nome": "DIFÍCIL",
+  "cols": 8,
+  "rows": 5,
+  "base": "1f62e",
+  "dif": "1f62f",
+  "pos": [
+   5,
+   0
+  ],
+  "count": 10.0,
+  "fala_q": "Cuidado, que essa tem pegadinha!",
+  "fala_r": "Tava aqui! Essa tem sobrancelha! Olho bom, hein!",
+  "dica": "direita"
+ },
+ {
+  "n": 23,
+  "nivel": 3,
+  "nivel_nome": "DIFÍCIL",
+  "cols": 8,
+  "rows": 5,
+  "base": "1f641",
+  "dif": "2639",
+  "pos": [
+   0,
+   3
+  ],
+  "count": 10.0,
+  "fala_q": "Carinhas tristes! Procura!",
+  "fala_r": "Tava aqui! A mais tristinha, com a boca maior!",
+  "dica": "esquerda"
+ },
+ {
+  "n": 24,
+  "nivel": 3,
+  "nivel_nome": "DIFÍCIL",
+  "cols": 8,
+  "rows": 5,
+  "base": "1f617",
+  "dif": "1f619",
+  "pos": [
+   2,
+   4
+  ],
+  "count": 10.0,
+  "fala_q": "Beijinhos! Ache o diferente!",
+  "fala_r": "Tava aqui! O beijinho de olho fechado!",
+  "dica": "esquerda"
+ },
+ {
+  "n": 25,
+  "nivel": 3,
+  "nivel_nome": "DIFÍCIL",
+  "cols": 8,
+  "rows": 5,
+  "base": "1f550",
+  "dif": "1f551",
+  "pos": [
+   6,
+   0
+  ],
+  "count": 10.0,
+  "fala_q": "Que horas são? Ache o diferente!",
+  "fala_r": "Tava aqui! O relógio das duas horas! Esse é difícil!",
+  "dica": "direita"
+ },
+ {
+  "n": 26,
+  "nivel": 3,
+  "nivel_nome": "DIFÍCIL",
+  "cols": 8,
+  "rows": 5,
+  "base": "1f316",
+  "dif": "1f317",
+  "pos": [
+   1,
+   2
+  ],
+  "count": 10.0,
+  "fala_q": "Fases da lua!",
+  "fala_r": "Tava aqui! A meia lua!",
+  "dica": "esquerda"
+ },
+ {
+  "n": 27,
+  "nivel": 3,
+  "nivel_nome": "DIFÍCIL",
+  "cols": 8,
+  "rows": 5,
+  "base": "1f402",
+  "dif": "1f403",
+  "pos": [
+   6,
+   4
+  ],
+  "count": 10.0,
+  "fala_q": "Olha a fazenda!",
+  "fala_r": "Tava aqui! O búfalo no meio dos bois!",
+  "dica": "direita"
+ },
+ {
+  "n": 28,
+  "nivel": 3,
+  "nivel_nome": "DIFÍCIL",
+  "cols": 8,
+  "rows": 5,
+  "base": "1f606",
+  "dif": "1f602",
+  "pos": [
+   3,
+   0
+  ],
+  "count": 10.0,
+  "fala_q": "Muita risada aqui!",
+  "fala_r": "Tava aqui! O que está chorando de rir!",
+  "dica": "esquerda"
+ },
+ {
+  "n": 29,
+  "nivel": 3,
+  "nivel_nome": "DIFÍCIL",
+  "cols": 8,
+  "rows": 5,
+  "base": "1f508",
+  "dif": "1f509",
+  "pos": [
+   0,
+   3
+  ],
+  "count": 10.0,
+  "fala_q": "Aumenta o som! Ache o diferente!",
+  "fala_r": "Tava aqui! O alto-falante com uma ondinha!",
+  "dica": "esquerda"
+ },
+ {
+  "n": 30,
+  "nivel": 3,
+  "nivel_nome": "DIFÍCIL",
+  "cols": 8,
+  "rows": 5,
+  "base": "1f61b",
+  "dif": "1f61d",
+  "pos": [
+   1,
+   1
+  ],
+  "count": 10.0,
+  "fala_q": "Último do difícil! Linguinha de fora!",
+  "fala_r": "Tava aqui! O de olho apertado! Se acertou, você é fera!",
+  "dica": "esquerda"
+ },
+ {
+  "n": 31,
+  "nivel": 4,
+  "nivel_nome": "GÊNIO",
+  "cols": 10,
+  "rows": 6,
+  "base": "1f614",
+  "dif": "1f61e",
+  "pos": [
+   8,
+   3
+  ],
+  "count": 12.0,
+  "fala_q": "Agora é o nível gênio! Boa sorte!",
+  "fala_r": "Tava aqui! O de olho aberto! Agora complicou!",
+  "dica": "direita"
+ },
+ {
+  "n": 32,
+  "nivel": 4,
+  "nivel_nome": "GÊNIO",
+  "cols": 10,
+  "rows": 6,
+  "base": "1f623",
+  "dif": "1f616",
+  "pos": [
+   5,
+   1
+  ],
+  "count": 12.0,
+  "fala_q": "Essa derruba muita gente!",
+  "fala_r": "Tava aqui! A boca em zigue-zague! Achou?",
+  "dica": "direita"
+ },
+ {
+  "n": 33,
+  "nivel": 4,
+  "nivel_nome": "GÊNIO",
+  "cols": 10,
+  "rows": 6,
+  "base": "1f613",
+  "dif": "1f625",
+  "pos": [
+   9,
+   0
+  ],
+  "count": 12.0,
+  "fala_q": "Carinhas suando!",
+  "fala_r": "Tava aqui! Esse tem sobrancelha!",
+  "dica": "direita"
+ },
+ {
+  "n": 34,
+  "nivel": 4,
+  "nivel_nome": "GÊNIO",
+  "cols": 10,
+  "rows": 6,
+  "base": "1f626",
+  "dif": "1f627",
+  "pos": [
+   4,
+   3
+  ],
+  "count": 12.0,
+  "fala_q": "Olho de águia agora!",
+  "fala_r": "Tava aqui! Esse tem sobrancelha preocupada! Muito parecido!",
+  "dica": "esquerda"
+ },
+ {
+  "n": 35,
+  "nivel": 4,
+  "nivel_nome": "GÊNIO",
+  "cols": 10,
+  "rows": 6,
+  "base": "1f552",
+  "dif": "1f553",
+  "pos": [
+   3,
+   2
+  ],
+  "count": 12.0,
+  "fala_q": "Relógios de novo, mas bem mais difícil!",
+  "fala_r": "Tava aqui! O relógio das quatro horas!",
+  "dica": "esquerda"
+ },
+ {
+  "n": 36,
+  "nivel": 4,
+  "nivel_nome": "GÊNIO",
+  "cols": 10,
+  "rows": 6,
+  "base": "1f318",
+  "dif": "1f312",
+  "pos": [
+   6,
+   0
+  ],
+  "count": 12.0,
+  "fala_q": "Lua de novo! Agora é sério!",
+  "fala_r": "Tava aqui! A lua virada pro outro lado!",
+  "dica": "direita"
+ },
+ {
+  "n": 37,
+  "nivel": 4,
+  "nivel_nome": "GÊNIO",
+  "cols": 10,
+  "rows": 6,
+  "base": "1f61a",
+  "dif": "1f619",
+  "pos": [
+   5,
+   1
+  ],
+  "count": 12.0,
+  "fala_q": "Beijinhos de novo! Cuidado!",
+  "fala_r": "Tava aqui! O beijinho sem bochecha rosada!",
+  "dica": "direita"
+ },
+ {
+  "n": 38,
+  "nivel": 4,
+  "nivel_nome": "GÊNIO",
+  "cols": 10,
+  "rows": 6,
+  "base": "1f642",
+  "dif": "1f636",
+  "pos": [
+   3,
+   5
+  ],
+  "count": 12.0,
+  "fala_q": "Quase lá! Ache o diferente!",
+  "fala_r": "Tava aqui! A carinha sem boca! Olho de águia!",
+  "dica": "esquerda"
+ },
+ {
+  "n": 39,
+  "nivel": 4,
+  "nivel_nome": "GÊNIO",
+  "cols": 10,
+  "rows": 6,
+  "base": "1f636",
+  "dif": "1f610",
+  "pos": [
+   2,
+   4
+  ],
+  "count": 12.0,
+  "fala_q": "Essa é só pra gênio!",
+  "fala_r": "Tava aqui! Esse tem boca! Só gênio acha essa!",
+  "dica": "esquerda"
+ },
+ {
+  "n": 40,
+  "nivel": 4,
+  "nivel_nome": "GÊNIO",
+  "cols": 10,
+  "rows": 6,
+  "base": "1f60a",
+  "dif": "263a",
+  "pos": [
+   3,
+   0
+  ],
+  "count": 13.0,
+  "fala_q": "Última! Ache o diferente!",
+  "fala_r": "Tava aqui! A bochecha mais rosada e o sorriso diferente! Se achou, comenta aí!",
+  "dica": "esquerda",
+  "final": true
+ }
+]
