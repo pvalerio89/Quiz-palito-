@@ -205,7 +205,13 @@ copiar" (https://claude.ai/artifact/HpiLhDUBrcT8wjDEp8iUGJ). Regras:
      antes da 1ª etapa, a fala chama para **clicar no coração e abrir os comentários para ir anotando; assim que
      terminar o vídeo, é só enviar**. Use `engaja.chamada_anotar(usadas=...)` (`videos/modelo-opcoes/engaja.py`),
      variando a frase em relação ao último vídeo desse tipo. Vale também para o Short (versão curta da frase).
-   - Voz: Edge TTS pt-BR-AntonioNeural rate +20% pitch +2Hz. Música só do `musicas/` com o crédito de 1 linha.
+   - Voz (Patrick 2026-12-20 pediu voz melhor): use `from voz import falar` (`automacao/voz.py`: Antonio +10%, tom normal,
+     números por extenso, volume igualado) nos `gerar_vozes.py` e Shorts novos (exemplo `videos/66-emoji-diferente`).
+     Música só do `musicas/` com o crédito de 1 linha.
+   - **NADA de tarja/faixa por cima da imagem** (Patrick 2026-12-20, no 64 a faixa vermelha e a barra do topo
+     cobriram parte da cena): gancho, avisos e dicas ficam numa barra FORA da imagem/grade, nunca por cima.
+   - Fila sem `pronto`/`aguardando`: crie temas próprios que tenham chance de bombar (Patrick 2026-12-20), com
+     dificuldade média (nada muito óbvio), sempre em estilo diferente do último.
    - Script de montagem precisa chamar `build_*.py` (o `automacao/gerar.py` acha sozinho).
    - **Confira** a prévia (`py automacao/gerar.py <pasta> --previa`, com as fontes substitutas descritas na memória):
      olhe a prancha, textos cortados, respostas certas, nenhuma pergunta repetida. Não precisa mostrar a ninguém.

@@ -10,8 +10,9 @@ Canal de quiz em português no **YouTube** (Quiz Palito, ID `UCerGMTooT9vl4yVgW7
 - `COMO-PEDIR.md` — pedidos prontos do usuário.
 
 ## Regras principais
-- Python: `py -3` (não `python`, não `-I`). Voz: Edge TTS **pt-BR-AntonioNeural rate +20% pitch +2Hz**.
+- Python: `py -3` (não `python`, não `-I`). Voz (2026-12-20): **`automacao/voz.py` `falar(texto, destino)`** (Edge pt-BR-AntonioNeural **+10%, tom normal**, números/ordinais por extenso, silêncio cortado e volume igualado); antes era +20% +2Hz.
 - Prévia (prancha) antes de renderizar; depois conferir quadros e volume (~−26 dB). Não guardar em cache imagens de tamanho variável (estoura RAM).
+- **Nada de tarja/faixa por cima da imagem do quiz** (Patrick 2026-12-20): textos, gancho e dica ficam em barras fora da imagem. Nível médio, nada muito óbvio.
 - Miniatura: título emocional grande, elementos recortados gigantes, fundo azul liso, **Palito enorme com cara de inteligente (nunca assustado, 2026-11-19)**, feita no Google Flow, faixa "VOCÊ CONSEGUE?".
 - Vídeo longo: sempre **mais de 8 min** (anúncio no meio); mirar **10–15 min** (Patrick 2026-11-20), 30–40 perguntas, ~20 s por pergunta com a pergunta falada (dados de retenção 2026-11-12, ver `fila/ROTINA.md`). Short: 30–50 s (2026-11-17), fala final curta. Ritmo (2026-11-27): 1 longo 18h + 1 Short 20h30 **dia sim, dia não**; vídeos de escola só como REVISÃO GERAL do currículo, nunca as provas do filho (Patrick 2026-12-06); regras novas em `fila/ROTINA.md` "PLANO DE MONETIZAÇÃO" (longo + Short do mesmo tema, Shorts campeões em parte 2, variar formato) e "NOVO RITMO".
 - Tema de coisas reais (frutas, animais, comidas, lugares): **fotos reais** de licença livre (`automacao/fotos_wiki.py`, Wikimedia; preferir domínio público/CC0). Créditos só numa tela curta no fim do vídeo, nunca em comentário/descrição.
