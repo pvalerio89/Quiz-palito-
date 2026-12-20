@@ -1917,6 +1917,21 @@
       "tiktok": {
         "status": "pendente"
       }
+    },
+    "shorts/emoji-1": {
+      "titulo": "ACHE O EMOJI DIFERENTE 👀 Se acertar 4, você é fera! #shorts",
+      "youtube": {
+        "status": "publicado",
+        "id": "uIKCx8m65Bs",
+        "url": "https://youtu.be/uIKCx8m65Bs",
+        "data": "2026-12-20",
+        "origem": "github-actions",
+        "sha256": "6f81f76d07ef570449e4168f9364e416fc1d847d7e785f7ca234968654cd777b",
+        "no_ar_em": "2026-12-21T23:30:00Z"
+      },
+      "tiktok": {
+        "status": "pendente"
+      }
     }
   }
 }
