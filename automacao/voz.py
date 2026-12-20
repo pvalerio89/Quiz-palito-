@@ -67,7 +67,7 @@ def falar(texto, destino, voz=VOZ, rate=RATE, pitch=PITCH):
             print("voz: erro", e, flush=True)
     filtro = ("silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.05,"
               "areverse,silenceremove=start_periods=1:start_threshold=-45dB:start_silence=0.08,areverse,"
-              "loudnorm=I=-20:TP=-1.5:LRA=11")
+              "loudnorm=I=-21:TP=-1.5:LRA=11")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", tmp, "-af", filtro, "-ar", "24000", "-ac", "1",
                     "-b:a", "96k", destino], check=True)
     os.remove(tmp)
