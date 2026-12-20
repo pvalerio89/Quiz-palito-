@@ -1054,12 +1054,19 @@
       "id": "2026-12-20-emoji-diferente",
       "referencia": "",
       "tema": "ACHE O EMOJI DIFERENTE (teste de visão, tema próprio do Claude, pedido do Patrick 20/12: temas que bombem)",
-      "status": "pronto",
+      "status": "publicado",
       "prioridade": 1,
       "obs": "Patrick (2026-12-20): criar temas que bombem, voz melhor, NADA de tarja por cima da imagem, nada muito óbvio, 1 vídeo para menina. FEITO: vídeo 66, 40 rodadas em 4 níveis (fácil 5x3, médio 6x4, difícil 8x5, gênio 10x6), grade branca sem nada por cima, dica que apaga metade da grade nos níveis difícil/gênio, ~12,3 min, música Wallpaper, emojis Noto em assets/emoji (PNG). VOZ NOVA automacao/voz.py (Antonio +10%, números por extenso, volume igual). Short emoji-1 (4 rodadas, 49 s, chamada SE ACERTAR 4, VOCÊ É FERA!). Miniatura do Flow pendente (youtube/prompt-flow.txt); reserva por código.",
       "video": "videos/66-emoji-diferente",
       "short": "shorts/emoji-1",
-      "titulo": "ACHE O EMOJI DIFERENTE 👀 Teste de visão com 40 rodadas: só GÊNIO acha os últimos! | Quiz Palito"
+      "titulo": "ACHE O EMOJI DIFERENTE 👀 Teste de visão com 40 rodadas: só GÊNIO acha os últimos! | Quiz Palito",
+      "publicado_em": "2026-12-20",
+      "no_ar_em": "2026-12-21T21:00:00Z",
+      "no_ar_brasilia": "21/12 18h00",
+      "links": {
+        "video": "https://youtu.be/JrwsFCvMQf4",
+        "short": "https://youtu.be/uIKCx8m65Bs"
+      }
     },
     {
       "id": "2026-12-20-ser-magico",
