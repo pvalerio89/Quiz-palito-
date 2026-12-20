@@ -1903,6 +1903,20 @@
         "data": "2026-12-16",
         "origem": "github-actions"
       }
+    },
+    "videos/66-emoji-diferente": {
+      "youtube": {
+        "status": "publicado",
+        "id": "JrwsFCvMQf4",
+        "url": "https://youtu.be/JrwsFCvMQf4",
+        "data": "2026-12-20",
+        "origem": "github-actions",
+        "sha256": "eb3a4b550e2e22722fe3ee9b6f74762abf1761e854b7fbffc9fd766cd9982390",
+        "no_ar_em": "2026-12-21T21:00:00Z"
+      },
+      "tiktok": {
+        "status": "pendente"
+      }
     }
   }
 }
