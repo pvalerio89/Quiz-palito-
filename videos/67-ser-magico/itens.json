@@ -1,0 +1,1263 @@
+[
+ {
+  "n": 1,
+  "fase": 1,
+  "fase_nome": "DOCES E COMIDINHAS",
+  "tela": "ESCOLHA UMA SOBREMESA",
+  "fala_q": "Escolha sua sobremesa!",
+  "cartas": [
+   {
+    "emoji": "1f967",
+    "nome": "TORTA",
+    "ser": "fada",
+    "simbolo": "1f340"
+   },
+   {
+    "emoji": "1f367",
+    "nome": "RASPADINHA",
+    "ser": "sereia",
+    "simbolo": "1f4a7"
+   },
+   {
+    "emoji": "1f370",
+    "nome": "BOLO",
+    "ser": "princesa",
+    "simbolo": "2b50"
+   },
+   {
+    "emoji": "1f9c1",
+    "nome": "CUPCAKE",
+    "ser": "unicornio",
+    "simbolo": "1f496"
+   }
+  ],
+  "fala_r": "Anotou o símbolo?",
+  "count": 6.0
+ },
+ {
+  "n": 2,
+  "fase": 1,
+  "fase_nome": "DOCES E COMIDINHAS",
+  "tela": "ESCOLHA UMA BEBIDA",
+  "fala_q": "Agora uma bebida!",
+  "cartas": [
+   {
+    "emoji": "1f9cb",
+    "nome": "CHÁ DE BOLINHAS",
+    "ser": "unicornio",
+    "simbolo": "1f496"
+   },
+   {
+    "emoji": "1f375",
+    "nome": "CHÁ VERDE",
+    "ser": "fada",
+    "simbolo": "1f340"
+   },
+   {
+    "emoji": "1f965",
+    "nome": "ÁGUA DE COCO",
+    "ser": "sereia",
+    "simbolo": "1f4a7"
+   },
+   {
+    "emoji": "2615",
+    "nome": "CHOCOLATE QUENTE",
+    "ser": "princesa",
+    "simbolo": "2b50"
+   }
+  ],
+  "fala_r": "Anota aí!",
+  "count": 6.0
+ },
+ {
+  "n": 3,
+  "fase": 1,
+  "fase_nome": "DOCES E COMIDINHAS",
+  "tela": "ESCOLHA UMA FRUTA",
+  "fala_q": "Qual fruta você prefere?",
+  "cartas": [
+   {
+    "emoji": "1f347",
+    "nome": "UVA",
+    "ser": "princesa",
+    "simbolo": "2b50"
+   },
+   {
+    "emoji": "1f349",
+    "nome": "MELANCIA",
+    "ser": "unicornio",
+    "simbolo": "1f496"
+   },
+   {
+    "emoji": "1f34f",
+    "nome": "MAÇÃ VERDE",
+    "ser": "fada",
+    "simbolo": "1f340"
+   },
+   {
+    "emoji": "1f95d",
+    "nome": "KIWI",
+    "ser": "sereia",
+    "simbolo": "1f4a7"
+   }
+  ],
+  "fala_r": "Escolheu? Anota o símbolo!",
+  "count": 8.0
+ },
+ {
+  "n": 4,
+  "fase": 1,
+  "fase_nome": "DOCES E COMIDINHAS",
+  "tela": "ESCOLHA UM DOCINHO",
+  "fala_q": "Hora do docinho!",
+  "cartas": [
+   {
+    "emoji": "1f36f",
+    "nome": "MEL",
+    "ser": "fada",
+    "simbolo": "1f340"
+   },
+   {
+    "emoji": "1f36e",
+    "nome": "PUDIM",
+    "ser": "sereia",
+    "simbolo": "1f4a7"
+   },
+   {
+    "emoji": "1f36c",
+    "nome": "BALA",
+    "ser": "unicornio",
+    "simbolo": "1f496"
+   },
+   {
+    "emoji": "1f36b",
+    "nome": "CHOCOLATE",
+    "ser": "princesa",
+    "simbolo": "2b50"
+   }
+  ],
+  "fala_r": "Essa foi difícil, hein?",
+  "count": 8.0
+ },
+ {
+  "n": 5,
+  "fase": 1,
+  "fase_nome": "DOCES E COMIDINHAS",
+  "tela": "ESCOLHA UM LANCHE",
+  "fala_q": "E de lanche?",
+  "cartas": [
+   {
+    "emoji": "1f363",
+    "nome": "SUSHI",
+    "ser": "sereia",
+    "simbolo": "1f4a7"
+   },
+   {
+    "emoji": "1f957",
+    "nome": "SALADA",
+    "ser": "fada",
+    "simbolo": "1f340"
+   },
+   {
+    "emoji": "1f35d",
+    "nome": "MACARRÃO",
+    "ser": "princesa",
+    "simbolo": "2b50"
+   },
+   {
+    "emoji": "1f355",
+    "nome": "PIZZA",
+    "ser": "unicornio",
+    "simbolo": "1f496"
+   }
+  ],
+  "fala_r": "Anotou?",
+  "count": 8.0
+ },
+ {
+  "n": 6,
+  "fase": 1,
+  "fase_nome": "DOCES E COMIDINHAS",
+  "tela": "CAFÉ DA MANHÃ",
+  "fala_q": "Seu café da manhã dos sonhos!",
+  "cartas": [
+   {
+    "emoji": "1fad6",
+    "nome": "CHÁ COM BISCOITO",
+    "ser": "princesa",
+    "simbolo": "2b50"
+   },
+   {
+    "emoji": "1f95e",
+    "nome": "PANQUECA",
+    "ser": "unicornio",
+    "simbolo": "1f496"
+   },
+   {
+    "emoji": "1f963",
+    "nome": "IOGURTE COM FRUTA",
+    "ser": "fada",
+    "simbolo": "1f340"
+   },
+   {
+    "emoji": "1f9c7",
+    "nome": "WAFFLE",
+    "ser": "sereia",
+    "simbolo": "1f4a7"
+   }
+  ],
+  "fala_r": "Boa escolha!",
+  "count": 8.0
+ },
+ {
+  "n": 7,
+  "fase": 1,
+  "fase_nome": "DOCES E COMIDINHAS",
+  "tela": "ESCOLHA UM SUCO",
+  "fala_q": "Escolha um suco!",
+  "cartas": [
+   {
+    "emoji": "1f34b",
+    "nome": "LIMÃO",
+    "ser": "fada",
+    "simbolo": "1f340"
+   },
+   {
+    "emoji": "1f34d",
+    "nome": "ABACAXI",
+    "ser": "sereia",
+    "simbolo": "1f4a7"
+   },
+   {
+    "emoji": "1f353",
+    "nome": "MORANGO",
+    "ser": "unicornio",
+    "simbolo": "1f496"
+   },
+   {
+    "emoji": "1f34a",
+    "nome": "LARANJA",
+    "ser": "princesa",
+    "simbolo": "2b50"
+   }
+  ],
+  "fala_r": "Anota o símbolo da sua!",
+  "count": 8.0
+ },
+ {
+  "n": 8,
+  "fase": 1,
+  "fase_nome": "DOCES E COMIDINHAS",
+  "tela": "LANCHE DA TARDE",
+  "fala_q": "Última da comida: lanche da tarde!",
+  "cartas": [
+   {
+    "emoji": "1f950",
+    "nome": "CROISSANT",
+    "ser": "princesa",
+    "simbolo": "2b50"
+   },
+   {
+    "emoji": "1f96a",
+    "nome": "SANDUÍCHE",
+    "ser": "fada",
+    "simbolo": "1f340"
+   },
+   {
+    "emoji": "1f37f",
+    "nome": "PIPOCA",
+    "ser": "sereia",
+    "simbolo": "1f4a7"
+   },
+   {
+    "emoji": "1f369",
+    "nome": "ROSQUINHA",
+    "ser": "unicornio",
+    "simbolo": "1f496"
+   }
+  ],
+  "fala_r": "Já anotou?",
+  "count": 8.0
+ },
+ {
+  "n": 9,
+  "fase": 2,
+  "fase_nome": "SEU ESTILO",
+  "tela": "ESCOLHA UM CALÇADO",
+  "fala_q": "Agora o seu estilo! Escolha um calçado!",
+  "cartas": [
+   {
+    "emoji": "1fa74",
+    "nome": "CHINELO",
+    "ser": "sereia",
+    "simbolo": "1f4a7"
+   },
+   {
+    "emoji": "1f45f",
+    "nome": "TÊNIS COLORIDO",
+    "ser": "unicornio",
+    "simbolo": "1f496"
+   },
+   {
+    "emoji": "1f97f",
+    "nome": "SAPATILHA",
+    "ser": "princesa",
+    "simbolo": "2b50"
+   },
+   {
+    "emoji": "1f462",
+    "nome": "BOTA",
+    "ser": "fada",
+    "simbolo": "1f340"
+   }
+  ],
+  "fala_r": "Hum, essa é boa!",
+  "count": 8.0
+ },
+ {
+  "n": 10,
+  "fase": 2,
+  "fase_nome": "SEU ESTILO",
+  "tela": "ENFEITE DE CABELO",
+  "fala_q": "Um enfeite pro cabelo!",
+  "cartas": [
+   {
+    "emoji": "1f33c",
+    "nome": "FLORZINHA",
+    "ser": "fada",
+    "simbolo": "1f340"
+   },
+   {
+    "emoji": "1f41a",
+    "nome": "CONCHINHA",
+    "ser": "sereia",
+    "simbolo": "1f4a7"
+   },
+   {
+    "emoji": "1f380",
+    "nome": "LAÇO",
+    "ser": "unicornio",
+    "simbolo": "1f496"
+   },
+   {
+    "emoji": "1f451",
+    "nome": "TIARA",
+    "ser": "princesa",
+    "simbolo": "2b50"
+   }
+  ],
+  "fala_r": "Anotou o símbolo?",
+  "count": 8.0
+ },
+ {
+  "n": 11,
+  "fase": 2,
+  "fase_nome": "SEU ESTILO",
+  "tela": "ESCOLHA UM ACESSÓRIO",
+  "fala_q": "Qual acessório?",
+  "cartas": [
+   {
+    "emoji": "1f45b",
+    "nome": "BOLSINHA",
+    "ser": "princesa",
+    "simbolo": "2b50"
+   },
+   {
+    "emoji": "1f9fa",
+    "nome": "CESTINHA",
+    "ser": "fada",
+    "simbolo": "1f340"
+   },
+   {
+    "emoji": "1f576",
+    "nome": "ÓCULOS DE SOL",
+    "ser": "sereia",
+    "simbolo": "1f4a7"
+   },
+   {
+    "emoji": "1f392",
+    "nome": "MOCHILA",
+    "ser": "unicornio",
+    "simbolo": "1f496"
+   }
+  ],
+  "fala_r": "Anota aí!",
+  "count": 8.0
+ },
+ {
+  "n": 12,
+  "fase": 2,
+  "fase_nome": "SEU ESTILO",
+  "tela": "ESCOLHA UMA ROUPA",
+  "fala_q": "Escolha uma roupa!",
+  "cartas": [
+   {
+    "emoji": "1f45a",
+    "nome": "BLUSA COLORIDA",
+    "ser": "unicornio",
+    "simbolo": "1f496"
+   },
+   {
+    "emoji": "1fa71",
+    "nome": "MAIÔ",
+    "ser": "sereia",
+    "simbolo": "1f4a7"
+   },
+   {
+    "emoji": "1f457",
+    "nome": "VESTIDO",
+    "ser": "princesa",
+    "simbolo": "2b50"
+   },
+   {
+    "emoji": "1f9e2",
+    "nome": "BONÉ",
+    "ser": "fada",
+    "simbolo": "1f340"
+   }
+  ],
+  "fala_r": "Escolheu? Anota o símbolo!",
+  "count": 8.0
+ },
+ {
+  "n": 13,
+  "fase": 2,
+  "fase_nome": "SEU ESTILO",
+  "tela": "SUA COR FAVORITA",
+  "fala_q": "Sua cor favorita!",
+  "cartas": [
+   {
+    "emoji": "1f499",
+    "nome": "AZUL",
+    "ser": "sereia",
+    "simbolo": "1f4a7"
+   },
+   {
+    "emoji": "1f49a",
+    "nome": "VERDE",
+    "ser": "fada",
+    "simbolo": "1f340"
+   },
+   {
+    "emoji": "1fa77",
+    "nome": "ROSA",
+    "ser": "unicornio",
+    "simbolo": "1f496"
+   },
+   {
+    "emoji": "1f49b",
+    "nome": "DOURADO",
+    "ser": "princesa",
+    "simbolo": "2b50"
+   }
+  ],
+  "fala_r": "Essa foi difícil, hein?",
+  "count": 8.0
+ },
+ {
+  "n": 14,
+  "fase": 2,
+  "fase_nome": "SEU ESTILO",
+  "tela": "ESCOLHA UMA JOIA",
+  "fala_q": "Escolha uma joia!",
+  "cartas": [
+   {
+    "emoji": "1f48d",
+    "nome": "ANEL",
+    "ser": "princesa",
+    "simbolo": "2b50"
+   },
+   {
+    "emoji": "2728",
+    "nome": "PULSEIRA DE BRILHO",
+    "ser": "unicornio",
+    "simbolo": "1f496"
+   },
+   {
+    "emoji": "1f48e",
+    "nome": "COLAR DE CRISTAL",
+    "ser": "sereia",
+    "simbolo": "1f4a7"
+   },
+   {
+    "emoji": "1f33f",
+    "nome": "PULSEIRA DE FOLHA",
+    "ser": "fada",
+    "simbolo": "1f340"
+   }
+  ],
+  "fala_r": "Anotou?",
+  "count": 8.0
+ },
+ {
+  "n": 15,
+  "fase": 2,
+  "fase_nome": "SEU ESTILO",
+  "tela": "ESCOLHA UMA BRINCADEIRA",
+  "fala_q": "Do que você mais gosta de brincar?",
+  "cartas": [
+   {
+    "emoji": "1f3ca-200d-2640",
+    "nome": "NADAR",
+    "ser": "sereia",
+    "simbolo": "1f4a7"
+   },
+   {
+    "emoji": "1f483",
+    "nome": "DANÇAR",
+    "ser": "princesa",
+    "simbolo": "2b50"
+   },
+   {
+    "emoji": "1f331",
+    "nome": "PLANTAR",
+    "ser": "fada",
+    "simbolo": "1f340"
+   },
+   {
+    "emoji": "1f3a8",
+    "nome": "PINTAR",
+    "ser": "unicornio",
+    "simbolo": "1f496"
+   }
+  ],
+  "fala_r": "Boa escolha!",
+  "count": 8.0
+ },
+ {
+  "n": 16,
+  "fase": 2,
+  "fase_nome": "SEU ESTILO",
+  "tela": "ESCOLHA UM PASSATEMPO",
+  "fala_q": "E um passatempo?",
+  "cartas": [
+   {
+    "emoji": "1f6fc",
+    "nome": "PATINS",
+    "ser": "unicornio",
+    "simbolo": "1f496"
+   },
+   {
+    "emoji": "1f4d6",
+    "nome": "LER HISTÓRIAS",
+    "ser": "fada",
+    "simbolo": "1f340"
+   },
+   {
+    "emoji": "1f3c4-200d-2640",
+    "nome": "SURFE",
+    "ser": "sereia",
+    "simbolo": "1f4a7"
+   },
+   {
+    "emoji": "1f3b9",
+    "nome": "PIANO",
+    "ser": "princesa",
+    "simbolo": "2b50"
+   }
+  ],
+  "fala_r": "Anota o símbolo da sua!",
+  "count": 8.0
+ },
+ {
+  "n": 17,
+  "fase": 2,
+  "fase_nome": "SEU ESTILO",
+  "tela": "ESCOLHA UM INSTRUMENTO",
+  "fala_q": "Último do estilo! Um instrumento!",
+  "cartas": [
+   {
+    "emoji": "1f3b8",
+    "nome": "VIOLÃO",
+    "ser": "sereia",
+    "simbolo": "1f4a7"
+   },
+   {
+    "emoji": "1f3bb",
+    "nome": "VIOLINO",
+    "ser": "princesa",
+    "simbolo": "2b50"
+   },
+   {
+    "emoji": "1f941",
+    "nome": "BATERIA",
+    "ser": "unicornio",
+    "simbolo": "1f496"
+   },
+   {
+    "emoji": "1fa88",
+    "nome": "FLAUTA",
+    "ser": "fada",
+    "simbolo": "1f340"
+   }
+  ],
+  "fala_r": "Já anotou?",
+  "count": 8.0
+ },
+ {
+  "n": 18,
+  "fase": 3,
+  "fase_nome": "BICHINHOS E NATUREZA",
+  "tela": "BICHINHO DE ESTIMAÇÃO",
+  "fala_q": "Agora os bichinhos! Qual você teria em casa?",
+  "cartas": [
+   {
+    "emoji": "1f430",
+    "nome": "COELHO",
+    "ser": "unicornio",
+    "simbolo": "1f496"
+   },
+   {
+    "emoji": "1f426",
+    "nome": "PASSARINHO",
+    "ser": "fada",
+    "simbolo": "1f340"
+   },
+   {
+    "emoji": "1f420",
+    "nome": "PEIXINHO",
+    "ser": "sereia",
+    "simbolo": "1f4a7"
+   },
+   {
+    "emoji": "1f431",
+    "nome": "GATINHO",
+    "ser": "princesa",
+    "simbolo": "2b50"
+   }
+  ],
+  "fala_r": "Hum, essa é boa!",
+  "count": 8.0
+ },
+ {
+  "n": 19,
+  "fase": 3,
+  "fase_nome": "BICHINHOS E NATUREZA",
+  "tela": "ESCOLHA UM ANIMAL",
+  "fala_q": "Escolha um animal!",
+  "cartas": [
+   {
+    "emoji": "1f98c",
+    "nome": "CERVO",
+    "ser": "fada",
+    "simbolo": "1f340"
+   },
+   {
+    "emoji": "1f9a9",
+    "nome": "FLAMINGO",
+    "ser": "unicornio",
+    "simbolo": "1f496"
+   },
+   {
+    "emoji": "1f9a2",
+    "nome": "CISNE",
+    "ser": "princesa",
+    "simbolo": "2b50"
+   },
+   {
+    "emoji": "1f42c",
+    "nome": "GOLFINHO",
+    "ser": "sereia",
+    "simbolo": "1f4a7"
+   }
+  ],
+  "fala_r": "Anotou o símbolo?",
+  "count": 8.0
+ },
+ {
+  "n": 20,
+  "fase": 3,
+  "fase_nome": "BICHINHOS E NATUREZA",
+  "tela": "O MAIS FOFO",
+  "fala_q": "Qual é o mais fofo?",
+  "cartas": [
+   {
+    "emoji": "1f99a",
+    "nome": "PAVÃO",
+    "ser": "princesa",
+    "simbolo": "2b50"
+   },
+   {
+    "emoji": "1f994",
+    "nome": "OURIÇO",
+    "ser": "fada",
+    "simbolo": "1f340"
+   },
+   {
+    "emoji": "1f9a6",
+    "nome": "LONTRA",
+    "ser": "sereia",
+    "simbolo": "1f4a7"
+   },
+   {
+    "emoji": "1f43c",
+    "nome": "PANDA",
+    "ser": "unicornio",
+    "simbolo": "1f496"
+   }
+  ],
+  "fala_r": "Anota aí!",
+  "count": 8.0
+ },
+ {
+  "n": 21,
+  "fase": 3,
+  "fase_nome": "BICHINHOS E NATUREZA",
+  "tela": "ESCOLHA UM BICHINHO",
+  "fala_q": "E dos pequenininhos?",
+  "cartas": [
+   {
+    "emoji": "1f98b",
+    "nome": "BORBOLETA",
+    "ser": "fada",
+    "simbolo": "1f340"
+   },
+   {
+    "emoji": "1f980",
+    "nome": "CARANGUEJO",
+    "ser": "sereia",
+    "simbolo": "1f4a7"
+   },
+   {
+    "emoji": "1f41e",
+    "nome": "JOANINHA",
+    "ser": "unicornio",
+    "simbolo": "1f496"
+   },
+   {
+    "emoji": "1f41d",
+    "nome": "ABELHA RAINHA",
+    "ser": "princesa",
+    "simbolo": "2b50"
+   }
+  ],
+  "fala_r": "Escolheu? Anota o símbolo!",
+  "count": 8.0
+ },
+ {
+  "n": 22,
+  "fase": 3,
+  "fase_nome": "BICHINHOS E NATUREZA",
+  "tela": "ESCOLHA UM PASSEIO",
+  "fala_q": "Em qual você daria uma volta?",
+  "cartas": [
+   {
+    "emoji": "1f3a0",
+    "nome": "CARROSSEL",
+    "ser": "unicornio",
+    "simbolo": "1f496"
+   },
+   {
+    "emoji": "1f40e",
+    "nome": "CAVALO",
+    "ser": "princesa",
+    "simbolo": "2b50"
+   },
+   {
+    "emoji": "1f6f6",
+    "nome": "CAIAQUE",
+    "ser": "sereia",
+    "simbolo": "1f4a7"
+   },
+   {
+    "emoji": "1f6b2",
+    "nome": "BICICLETA",
+    "ser": "fada",
+    "simbolo": "1f340"
+   }
+  ],
+  "fala_r": "Essa foi difícil, hein?",
+  "count": 8.0
+ },
+ {
+  "n": 23,
+  "fase": 3,
+  "fase_nome": "BICHINHOS E NATUREZA",
+  "tela": "ESCOLHA UMA FLOR",
+  "fala_q": "Escolha uma flor!",
+  "cartas": [
+   {
+    "emoji": "1f339",
+    "nome": "ROSA",
+    "ser": "princesa",
+    "simbolo": "2b50"
+   },
+   {
+    "emoji": "1f337",
+    "nome": "TULIPA",
+    "ser": "unicornio",
+    "simbolo": "1f496"
+   },
+   {
+    "emoji": "1f33b",
+    "nome": "GIRASSOL",
+    "ser": "fada",
+    "simbolo": "1f340"
+   },
+   {
+    "emoji": "1fab7",
+    "nome": "FLOR DE LÓTUS",
+    "ser": "sereia",
+    "simbolo": "1f4a7"
+   }
+  ],
+  "fala_r": "Anotou?",
+  "count": 8.0
+ },
+ {
+  "n": 24,
+  "fase": 3,
+  "fase_nome": "BICHINHOS E NATUREZA",
+  "tela": "ESCOLHA UMA PLANTA",
+  "fala_q": "E uma plantinha?",
+  "cartas": [
+   {
+    "emoji": "1f33a",
+    "nome": "HIBISCO",
+    "ser": "unicornio",
+    "simbolo": "1f496"
+   },
+   {
+    "emoji": "1fab8",
+    "nome": "CORAL",
+    "ser": "sereia",
+    "simbolo": "1f4a7"
+   },
+   {
+    "emoji": "1fab4",
+    "nome": "PLANTA NO VASO",
+    "ser": "princesa",
+    "simbolo": "2b50"
+   },
+   {
+    "emoji": "1f344",
+    "nome": "COGUMELO",
+    "ser": "fada",
+    "simbolo": "1f340"
+   }
+  ],
+  "fala_r": "Boa escolha!",
+  "count": 8.0
+ },
+ {
+  "n": 25,
+  "fase": 3,
+  "fase_nome": "BICHINHOS E NATUREZA",
+  "tela": "ESCOLHA UM CLIMA",
+  "fala_q": "Qual clima você ama?",
+  "cartas": [
+   {
+    "emoji": "1f327",
+    "nome": "CHUVINHA",
+    "ser": "sereia",
+    "simbolo": "1f4a7"
+   },
+   {
+    "emoji": "1f308",
+    "nome": "ARCO-ÍRIS",
+    "ser": "unicornio",
+    "simbolo": "1f496"
+   },
+   {
+    "emoji": "2600",
+    "nome": "SOL",
+    "ser": "fada",
+    "simbolo": "1f340"
+   },
+   {
+    "emoji": "2744",
+    "nome": "NEVE",
+    "ser": "princesa",
+    "simbolo": "2b50"
+   }
+  ],
+  "fala_r": "Anota o símbolo da sua!",
+  "count": 8.0
+ },
+ {
+  "n": 26,
+  "fase": 3,
+  "fase_nome": "BICHINHOS E NATUREZA",
+  "tela": "HORA FAVORITA DO DIA",
+  "fala_q": "Última da natureza: sua hora favorita!",
+  "cartas": [
+   {
+    "emoji": "1f389",
+    "nome": "HORA DA FESTA",
+    "ser": "unicornio",
+    "simbolo": "1f496"
+   },
+   {
+    "emoji": "1f303",
+    "nome": "NOITE NA CIDADE",
+    "ser": "princesa",
+    "simbolo": "2b50"
+   },
+   {
+    "emoji": "1f319",
+    "nome": "NOITE DE LUA",
+    "ser": "sereia",
+    "simbolo": "1f4a7"
+   },
+   {
+    "emoji": "1f304",
+    "nome": "AMANHECER",
+    "ser": "fada",
+    "simbolo": "1f340"
+   }
+  ],
+  "fala_r": "Já anotou?",
+  "count": 8.0
+ },
+ {
+  "n": 27,
+  "fase": 4,
+  "fase_nome": "LUGARES E MAGIA",
+  "tela": "ESCOLHA UM PASSEIO",
+  "fala_q": "Agora lugares e magia! Escolha um passeio!",
+  "cartas": [
+   {
+    "emoji": "1f3d6",
+    "nome": "PRAIA",
+    "ser": "sereia",
+    "simbolo": "1f4a7"
+   },
+   {
+    "emoji": "1f3d5",
+    "nome": "ACAMPAMENTO",
+    "ser": "fada",
+    "simbolo": "1f340"
+   },
+   {
+    "emoji": "1f3ad",
+    "nome": "TEATRO",
+    "ser": "princesa",
+    "simbolo": "2b50"
+   },
+   {
+    "emoji": "1f3a1",
+    "nome": "PARQUE DE DIVERSÕES",
+    "ser": "unicornio",
+    "simbolo": "1f496"
+   }
+  ],
+  "fala_r": "Hum, essa é boa!",
+  "count": 8.0
+ },
+ {
+  "n": 28,
+  "fase": 4,
+  "fase_nome": "LUGARES E MAGIA",
+  "tela": "SUA CASA DOS SONHOS",
+  "fala_q": "Sua casa dos sonhos!",
+  "cartas": [
+   {
+    "emoji": "1f36d",
+    "nome": "CASA DE DOCES",
+    "ser": "unicornio",
+    "simbolo": "1f496"
+   },
+   {
+    "emoji": "1f3dd",
+    "nome": "ILHA",
+    "ser": "sereia",
+    "simbolo": "1f4a7"
+   },
+   {
+    "emoji": "1f333",
+    "nome": "CASA NA ÁRVORE",
+    "ser": "fada",
+    "simbolo": "1f340"
+   },
+   {
+    "emoji": "1f3f0",
+    "nome": "CASTELO",
+    "ser": "princesa",
+    "simbolo": "2b50"
+   }
+  ],
+  "fala_r": "Anotou o símbolo?",
+  "count": 8.0
+ },
+ {
+  "n": 29,
+  "fase": 4,
+  "fase_nome": "LUGARES E MAGIA",
+  "tela": "ESCOLHA UMA FESTA",
+  "fala_q": "Qual festa?",
+  "cartas": [
+   {
+    "emoji": "1f386",
+    "nome": "ANO NOVO NA PRAIA",
+    "ser": "sereia",
+    "simbolo": "1f4a7"
+   },
+   {
+    "emoji": "1f384",
+    "nome": "NATAL",
+    "ser": "fada",
+    "simbolo": "1f340"
+   },
+   {
+    "emoji": "1faa9",
+    "nome": "BAILE",
+    "ser": "princesa",
+    "simbolo": "2b50"
+   },
+   {
+    "emoji": "1f382",
+    "nome": "ANIVERSÁRIO",
+    "ser": "unicornio",
+    "simbolo": "1f496"
+   }
+  ],
+  "fala_r": "Anota aí!",
+  "count": 8.0
+ },
+ {
+  "n": 30,
+  "fase": 4,
+  "fase_nome": "LUGARES E MAGIA",
+  "tela": "COMO VOCÊ VIAJA?",
+  "fala_q": "Como você viajaria?",
+  "cartas": [
+   {
+    "emoji": "1f6e9",
+    "nome": "JATINHO",
+    "ser": "princesa",
+    "simbolo": "2b50"
+   },
+   {
+    "emoji": "1f388",
+    "nome": "BALÃO",
+    "ser": "unicornio",
+    "simbolo": "1f496"
+   },
+   {
+    "emoji": "26f5",
+    "nome": "VELEIRO",
+    "ser": "sereia",
+    "simbolo": "1f4a7"
+   },
+   {
+    "emoji": "1f682",
+    "nome": "TREM",
+    "ser": "fada",
+    "simbolo": "1f340"
+   }
+  ],
+  "fala_r": "Escolheu? Anota o símbolo!",
+  "count": 8.0
+ },
+ {
+  "n": 31,
+  "fase": 4,
+  "fase_nome": "LUGARES E MAGIA",
+  "tela": "ESCOLHA UM DESTINO",
+  "fala_q": "Pra onde você iria?",
+  "cartas": [
+   {
+    "emoji": "1f3a2",
+    "nome": "PARQUE TEMÁTICO",
+    "ser": "unicornio",
+    "simbolo": "1f496"
+   },
+   {
+    "emoji": "1f5fc",
+    "nome": "JAPÃO",
+    "ser": "princesa",
+    "simbolo": "2b50"
+   },
+   {
+    "emoji": "26f0",
+    "nome": "MONTANHA",
+    "ser": "fada",
+    "simbolo": "1f340"
+   },
+   {
+    "emoji": "1f420",
+    "nome": "FUNDO DO MAR",
+    "ser": "sereia",
+    "simbolo": "1f4a7"
+   }
+  ],
+  "fala_r": "Essa foi difícil, hein?",
+  "count": 8.0
+ },
+ {
+  "n": 32,
+  "fase": 4,
+  "fase_nome": "LUGARES E MAGIA",
+  "tela": "ESCOLHA UM PODER",
+  "fala_q": "Escolha um superpoder!",
+  "cartas": [
+   {
+    "emoji": "1f331",
+    "nome": "FAZER FLORES NASCER",
+    "ser": "fada",
+    "simbolo": "1f340"
+   },
+   {
+    "emoji": "2728",
+    "nome": "BRILHAR NO ESCURO",
+    "ser": "unicornio",
+    "simbolo": "1f496"
+   },
+   {
+    "emoji": "1f30a",
+    "nome": "RESPIRAR NA ÁGUA",
+    "ser": "sereia",
+    "simbolo": "1f4a7"
+   },
+   {
+    "emoji": "1fa84",
+    "nome": "VARINHA MÁGICA",
+    "ser": "princesa",
+    "simbolo": "2b50"
+   }
+  ],
+  "fala_r": "Anotou?",
+  "count": 8.0
+ },
+ {
+  "n": 33,
+  "fase": 4,
+  "fase_nome": "LUGARES E MAGIA",
+  "tela": "UM OBJETO MÁGICO",
+  "fala_q": "Um objeto mágico!",
+  "cartas": [
+   {
+    "emoji": "1f41a",
+    "nome": "CONCHA MÁGICA",
+    "ser": "sereia",
+    "simbolo": "1f4a7"
+   },
+   {
+    "emoji": "1fa9e",
+    "nome": "ESPELHO MÁGICO",
+    "ser": "princesa",
+    "simbolo": "2b50"
+   },
+   {
+    "emoji": "1f9ea",
+    "nome": "POÇÃO",
+    "ser": "fada",
+    "simbolo": "1f340"
+   },
+   {
+    "emoji": "1f52e",
+    "nome": "BOLA DE CRISTAL",
+    "ser": "unicornio",
+    "simbolo": "1f496"
+   }
+  ],
+  "fala_r": "Boa escolha!",
+  "count": 8.0
+ },
+ {
+  "n": 34,
+  "fase": 4,
+  "fase_nome": "LUGARES E MAGIA",
+  "tela": "UM AMIGO MÁGICO",
+  "fala_q": "Escolha um amigo mágico!",
+  "cartas": [
+   {
+    "emoji": "1f438",
+    "nome": "SAPINHO",
+    "ser": "fada",
+    "simbolo": "1f340"
+   },
+   {
+    "emoji": "1f432",
+    "nome": "DRAGÃOZINHO",
+    "ser": "unicornio",
+    "simbolo": "1f496"
+   },
+   {
+    "emoji": "1f419",
+    "nome": "POLVO",
+    "ser": "sereia",
+    "simbolo": "1f4a7"
+   },
+   {
+    "emoji": "1f9a2",
+    "nome": "CISNE",
+    "ser": "princesa",
+    "simbolo": "2b50"
+   }
+  ],
+  "fala_r": "Anota o símbolo da sua!",
+  "count": 8.0
+ },
+ {
+  "n": 35,
+  "fase": 4,
+  "fase_nome": "LUGARES E MAGIA",
+  "tela": "QUANDO CRESCER...",
+  "fala_q": "Quando crescer, você quer...",
+  "cartas": [
+   {
+    "emoji": "1f457",
+    "nome": "SER ESTILISTA",
+    "ser": "princesa",
+    "simbolo": "2b50"
+   },
+   {
+    "emoji": "1f42c",
+    "nome": "CUIDAR DE GOLFINHOS",
+    "ser": "sereia",
+    "simbolo": "1f4a7"
+   },
+   {
+    "emoji": "1f33f",
+    "nome": "CUIDAR DA NATUREZA",
+    "ser": "fada",
+    "simbolo": "1f340"
+   },
+   {
+    "emoji": "1f3a4",
+    "nome": "SER CANTORA",
+    "ser": "unicornio",
+    "simbolo": "1f496"
+   }
+  ],
+  "fala_r": "Já anotou?",
+  "count": 8.0
+ },
+ {
+  "n": 36,
+  "fase": 4,
+  "fase_nome": "LUGARES E MAGIA",
+  "tela": "ESCOLHA UM PRESENTE",
+  "fala_q": "Última! Escolha um presente!",
+  "cartas": [
+   {
+    "emoji": "1f420",
+    "nome": "AQUÁRIO",
+    "ser": "sereia",
+    "simbolo": "1f4a7"
+   },
+   {
+    "emoji": "1f381",
+    "nome": "CAIXINHA DE JOIAS",
+    "ser": "princesa",
+    "simbolo": "2b50"
+   },
+   {
+    "emoji": "1f9f8",
+    "nome": "URSINHO",
+    "ser": "unicornio",
+    "simbolo": "1f496"
+   },
+   {
+    "emoji": "1f331",
+    "nome": "KIT DE JARDIM",
+    "ser": "fada",
+    "simbolo": "1f340"
+   }
+  ],
+  "fala_r": "Hum, essa é boa!",
+  "count": 8.0,
+  "final": true
+ }
+]
