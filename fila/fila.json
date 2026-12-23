@@ -1072,12 +1072,19 @@
       "id": "2026-12-20-ser-magico",
       "referencia": "",
       "tema": "QUAL SER MÁGICO VOCÊ É? (jogo de personalidade para as meninas; Patrick 20/12: 'faz algo pra menina, só um vídeo')",
-      "status": "pronto",
+      "status": "publicado",
       "prioridade": 1,
       "obs": "FEITO (2026-12-20): vídeo 67, 36 rodadas em 4 partes (doces, estilo, bichinhos, lugares e magia), 4 cartinhas com símbolo (💖 unicórnio, 💧 sereia, 🍀 fada, ⭐ princesa), anota o símbolo e no fim descobre o ser mágico. ~9,6 min, música Carefree, voz nova. Short ser-magico-1 (4 rodadas + tela do resultado, 43 s, chamada DESCUBRA QUEM VOCÊ É!). Miniatura do Flow pendente (youtube/prompt-flow.txt); reserva por código. Só 1 vídeo de menina (pedido do Patrick).",
       "video": "videos/67-ser-magico",
       "short": "shorts/ser-magico-1",
-      "titulo": "QUAL SER MÁGICO VOCÊ É? 🦄🧜‍♀️ Unicórnio, sereia, fada ou princesa: escolha e descubra! | Quiz Palito"
+      "titulo": "QUAL SER MÁGICO VOCÊ É? 🦄🧜‍♀️ Unicórnio, sereia, fada ou princesa: escolha e descubra! | Quiz Palito",
+      "publicado_em": "2026-12-23",
+      "no_ar_em": "2026-12-23T21:00:00Z",
+      "no_ar_brasilia": "23/12 18h00",
+      "links": {
+        "video": "https://youtu.be/oLTsuEAsAf8",
+        "short": "https://youtu.be/iZx1J3QVrD4"
+      }
     },
     {
       "id": "2026-12-21-verdade-ou-mentira",
