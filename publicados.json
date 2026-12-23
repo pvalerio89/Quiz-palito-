@@ -1962,7 +1962,10 @@
         "no_ar_em": "2026-12-23T23:30:00Z"
       },
       "tiktok": {
-        "status": "pendente"
+        "status": "rascunho",
+        "id": "v_inbox_file~v2.7722446989635454984",
+        "data": "2026-12-23",
+        "origem": "github-actions"
       }
     }
   }
