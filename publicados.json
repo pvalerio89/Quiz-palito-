@@ -1935,6 +1935,20 @@
         "data": "2026-12-20",
         "origem": "github-actions"
       }
+    },
+    "videos/67-ser-magico": {
+      "youtube": {
+        "status": "publicado",
+        "id": "oLTsuEAsAf8",
+        "url": "https://youtu.be/oLTsuEAsAf8",
+        "data": "2026-12-23",
+        "origem": "github-actions",
+        "sha256": "fab80621782234acd1bc855cc1cc7b9276feefcc41ee2a577e8480ea0b1d5bda",
+        "no_ar_em": "2026-12-23T21:00:00Z"
+      },
+      "tiktok": {
+        "status": "pendente"
+      }
     }
   }
 }
