@@ -1096,6 +1096,17 @@
       "video": "videos/68-verdade-ou-mentira",
       "short": "shorts/verdade-1",
       "titulo": "VERDADE OU MENTIRA? ✅❌ 40 frases que parecem mentira: quantas você acerta? | Quiz Palito"
+    },
+    {
+      "id": "2026-12-23-qual-e-maior",
+      "referencia": "",
+      "tema": "QUAL É MAIOR? DUELO (tema próprio: fila vazia, Patrick 20/12 pediu temas que bombem, dificuldade média)",
+      "status": "pronto",
+      "prioridade": 1,
+      "obs": "FEITO (2026-12-23): vídeo 69, 40 duelos em 4 partes (animais, Brasil e mundo, comida e casa, espaço e história), estilo DUELO novo (2 cartões emoji+nome lado a lado com VS; na resposta o certo brilha, o outro fica cinza e os números aparecem em pílulas EMBAIXO dos cartões; nada por cima). Lado certo 20/20. Música Sneaky Snitch, voz nova. Short duelo-1 (4 duelos do longo, 47 s, chamada A 3ª ENGANA TODO MUNDO!). Miniatura do Flow pendente (youtube/prompt-flow.txt); reserva por código.",
+      "video": "videos/69-qual-e-maior",
+      "short": "shorts/duelo-1",
+      "titulo": "QUAL É MAIOR? 🆚 40 DUELOS que enganam até adulto: quantos você acerta? | Quiz Palito"
     }
   ]
 }
