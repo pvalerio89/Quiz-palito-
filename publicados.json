@@ -1949,6 +1949,21 @@
       "tiktok": {
         "status": "pendente"
       }
+    },
+    "shorts/ser-magico-1": {
+      "titulo": "QUAL SER MÁGICO VOCÊ É? 🦄🧜‍♀️ Descubra quem você é! #shorts",
+      "youtube": {
+        "status": "publicado",
+        "id": "iZx1J3QVrD4",
+        "url": "https://youtu.be/iZx1J3QVrD4",
+        "data": "2026-12-23",
+        "origem": "github-actions",
+        "sha256": "ac7799f9acb694d0fca789cf3334dad389ce32853e60af3b6de1df2780c9c492",
+        "no_ar_em": "2026-12-23T23:30:00Z"
+      },
+      "tiktok": {
+        "status": "pendente"
+      }
     }
   }
 }
