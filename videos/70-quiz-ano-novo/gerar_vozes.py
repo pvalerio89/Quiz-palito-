@@ -12,8 +12,8 @@ from voz import falar
 
 INTRO = "Contagem regressiva ligada: chegou o Quiz de Ano Novo!"
 Q1 = "São quarenta perguntas, e as últimas são as mais difíceis! Conta seus pontos! "
-CURTIR = "Ei, antes da próxima... se inscreva no canal e deixe seu like!"
-ESPERO = "Tô esperando, hein!"
+CURTIR = "Antes da próxima, ajuda o Palito: se inscreva no canal e deixe seu like!"
+ESPERO = "Valeu! E vamos que a virada tá chegando!"  # agradecimento (Patrick 25/12 tirou o "vai lá, eu espero")
 PARTE = {2: "Parte dois: calendário! Agora tem conta!", 3: "Parte três: fogos e festa!",
          4: "Parte quatro: o mundo na virada! Essa é pra gênio!"}
 SUSPENSE = "E a resposta é..."

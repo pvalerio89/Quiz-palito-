@@ -18,7 +18,7 @@ import build as b
 # Textos da tela (padrão em português). Vídeo em outra língua troca no build: eg.TXT.update({...}) (2026-11-27).
 TXT = {"pergunta": "PERGUNTA", "de": "DE", "pontos": "CONTA SEUS PONTOS!", "mais1": "+1 SE ACERTOU!",
        "sabia": "VOCÊ SABIA?", "ultima": ("ÚLTIMA", "PERGUNTA", "A MAIS DIFÍCIL!"),
-       "curtir": ("SE INSCREVA", "E DEIXE SEU LIKE!", "INSCREVA-SE", "INSCRITO ✓", "VAI LÁ, EU ESPERO!"),
+       "curtir": ("SE INSCREVA", "E DEIXE SEU LIKE!", "INSCREVER-SE", "INSCRITO ✓", "VALEU!"),
        "fim": ("GOSTOU?", "INSCREVA-SE", "NO CANAL")}
 
 _cache = {}

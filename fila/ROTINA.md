@@ -128,9 +128,11 @@ copiar" (https://claude.ai/artifact/HpiLhDUBrcT8wjDEp8iUGJ). Regras:
        **AVISO** na faixa do topo (`q["aviso"] = "TEM PEGADINHA!"`) quando a pergunta for pegadinha/difícil;
        **SUSPENSE** antes de revelar (`q["suspense"] = voz "A resposta é..."`) nas mais difíceis;
        **"VOCÊ SABIA?"** de 1 frase curta (`q["sabia"]`, a fala da resposta conta a mesma curiosidade).
-     - **PEDIDO DE CURTIDA** uma vez, depois da 2ª ou 3ª resposta: `hu.curtir(tl, sfx, voz_pede, voz_espero)`.
-       O narrador pede o coraçãozinho/curtida, tem uma pausa curta e fala "Eu espero!" (variar as duas frases, ex.:
-       "Ei, antes da próxima... deixa o coraçãozinho e curte o vídeo aí!" / "Eu espero!" ou "Tô esperando, hein!").
+     - **PEDIDO DE INSCRIÇÃO + LIKE ANIMADO** uma vez, depois da 2ª ou 3ª resposta: `hu.curtir(tl, sfx, voz_pede,
+       voz_agradece)` (Patrick 2026-12-25): cartão do canal, a seta do mouse clica em INSCREVER-SE e no LIKE junto
+       com a fala, joinhas explodem, "VALEU!". Fala pede terminando no "like" ("Tá curtindo o quiz? Então se inscreva
+       no canal e deixe seu like!") + agradecimento curto ("Valeu demais! Agora, bora pra próxima!"); variar com
+       `hu.frase_curtir()`. NUNCA "Vai lá, eu espero!"/"Tô esperando" (Patrick achou estranho) nem "coraçãozinho".
      - **ÚLTIMA PERGUNTA:** antes dela, `hu.ultima(tl, sfx, voz)` (tela vermelha + coração) com a fala
        "Atenção... essa é a última pergunta! E é a mais difícil!" (variar); a pergunta tem `q["final"] = True`.
      - **FIM só com "se inscreva no canal":** `hu.inscreva(tl, sfx, voz)` com fala curta ("Gostou do quiz? Então se
