@@ -1962,7 +1962,43 @@
         "no_ar_em": "2026-12-23T23:30:00Z"
       },
       "tiktok": {
+        "status": "rascunho",
+        "id": "v_inbox_file~v2.7722446989635454984",
+        "data": "2026-12-23",
+        "origem": "github-actions"
+      }
+    },
+    "videos/68-verdade-ou-mentira": {
+      "titulo": "VERDADE OU MENTIRA? ✅❌ 40 frases que parecem mentira: quantas você acerta? | Quiz Palito",
+      "youtube": {
+        "status": "publicado",
+        "id": "V6yILw8XzU4",
+        "url": "https://youtu.be/V6yILw8XzU4",
+        "data": "2026-12-25",
+        "origem": "github-actions",
+        "sha256": "6dd2827d838f5338f9d61747da707f873957a0c806e2f45205d5399f64c53377",
+        "no_ar_em": "2026-12-25T21:00:00Z"
+      },
+      "tiktok": {
         "status": "pendente"
+      }
+    },
+    "shorts/verdade-1": {
+      "titulo": "VERDADE OU MENTIRA? ✅❌ Aposto que você erra uma! #shorts",
+      "youtube": {
+        "status": "publicado",
+        "id": "Q-wY-E3A4DA",
+        "url": "https://youtu.be/Q-wY-E3A4DA",
+        "data": "2026-12-25",
+        "origem": "github-actions",
+        "sha256": "d12b9d69903af3f5c1f0c5f53deb8e148dbbeaa81300d4f6e16d273eddb60ab8",
+        "no_ar_em": "2026-12-25T23:30:00Z"
+      },
+      "tiktok": {
+        "status": "rascunho",
+        "id": "v_inbox_file~v2.7723032846083835924",
+        "data": "2026-12-25",
+        "origem": "github-actions"
       }
     },
     "videos/49-grammar-travel": {

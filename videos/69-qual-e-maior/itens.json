@@ -1,0 +1,895 @@
+[
+ {
+  "n": 1,
+  "parte": 1,
+  "parte_nome": "ANIMAIS",
+  "pergunta": "QUAL É MAIS RÁPIDO?",
+  "lados": [
+   {
+    "emoji": "1f406",
+    "nome": "GUEPARDO",
+    "valor": "até 110 km/h"
+   },
+   {
+    "emoji": "1f40e",
+    "nome": "CAVALO",
+    "valor": "até 88 km/h"
+   }
+  ],
+  "certo": 0,
+  "fala_q": "Pra começar: quem corre mais, o guepardo ou o cavalo?",
+  "fala_r": "O guepardo! Ele passa dos cem quilômetros por hora. Começou bem?",
+  "count": 5.0
+ },
+ {
+  "n": 2,
+  "parte": 1,
+  "parte_nome": "ANIMAIS",
+  "pergunta": "QUAL VIVE MAIS?",
+  "lados": [
+   {
+    "emoji": "1f418",
+    "nome": "ELEFANTE",
+    "valor": "uns 70 anos"
+   },
+   {
+    "emoji": "1f422",
+    "nome": "TARTARUGA-GIGANTE",
+    "valor": "mais de 150 anos"
+   }
+  ],
+  "certo": 1,
+  "fala_q": "Quem vive mais: o elefante ou a tartaruga-gigante?",
+  "fala_r": "A tartaruga-gigante! Ela passa dos cento e cinquenta anos.",
+  "count": 5.0
+ },
+ {
+  "n": 3,
+  "parte": 1,
+  "parte_nome": "ANIMAIS",
+  "pergunta": "QUAL É MAIS PESADO?",
+  "lados": [
+   {
+    "emoji": "1f43b-200d-2744",
+    "nome": "URSO-POLAR",
+    "valor": "até 700 kg"
+   },
+   {
+    "emoji": "1f981",
+    "nome": "LEÃO",
+    "valor": "até 250 kg"
+   }
+  ],
+  "certo": 0,
+  "fala_q": "Quem pesa mais: o leão ou o urso-polar?",
+  "fala_r": "O urso-polar! Ele pode pesar quase três leões.",
+  "count": 5.0
+ },
+ {
+  "n": 4,
+  "parte": 1,
+  "parte_nome": "ANIMAIS",
+  "pergunta": "QUAL TEM MAIS PERNAS?",
+  "lados": [
+   {
+    "emoji": "1f577",
+    "nome": "ARANHA",
+    "valor": "8 pernas"
+   },
+   {
+    "emoji": "1f41d",
+    "nome": "ABELHA",
+    "valor": "6 pernas"
+   }
+  ],
+  "certo": 0,
+  "fala_q": "Quem tem mais pernas: a aranha ou a abelha?",
+  "fala_r": "A aranha! Oito pernas, e a abelha tem seis.",
+  "count": 7.0
+ },
+ {
+  "n": 5,
+  "parte": 1,
+  "parte_nome": "ANIMAIS",
+  "pergunta": "QUAL É MAIS PESADO?",
+  "lados": [
+   {
+    "emoji": "1f995",
+    "nome": "BRAQUIOSSAURO",
+    "valor": "uns 50 toneladas"
+   },
+   {
+    "emoji": "1f40b",
+    "nome": "BALEIA-AZUL",
+    "valor": "até 150 toneladas"
+   }
+  ],
+  "certo": 1,
+  "fala_q": "Agora um duelo gigante: quem é mais pesado, o dinossauro braquiossauro ou a baleia-azul?",
+  "fala_r": "A baleia-azul! Ela é o animal mais pesado que já existiu, mais até que os dinossauros. Essa engana!",
+  "count": 7.0
+ },
+ {
+  "n": 6,
+  "parte": 1,
+  "parte_nome": "ANIMAIS",
+  "pergunta": "QUAL DORME MAIS?",
+  "lados": [
+   {
+    "emoji": "1f428",
+    "nome": "COALA",
+    "valor": "18 a 22 horas"
+   },
+   {
+    "emoji": "1f408",
+    "nome": "GATO",
+    "valor": "12 a 16 horas"
+   }
+  ],
+  "certo": 0,
+  "fala_q": "Quem dorme mais por dia: o gato ou o coala?",
+  "fala_r": "O coala! Ele dorme quase o dia inteiro.",
+  "count": 7.0
+ },
+ {
+  "n": 7,
+  "parte": 1,
+  "parte_nome": "ANIMAIS",
+  "pergunta": "QUAL VIVE MAIS?",
+  "lados": [
+   {
+    "emoji": "1f99c",
+    "nome": "PAPAGAIO",
+    "valor": "50 a 80 anos"
+   },
+   {
+    "emoji": "1f415",
+    "nome": "CACHORRO",
+    "valor": "10 a 15 anos"
+   }
+  ],
+  "certo": 0,
+  "fala_q": "Quem vive mais: o papagaio ou o cachorro?",
+  "fala_r": "O papagaio! Tem papagaio que vive mais que o dono.",
+  "count": 7.0,
+  "aviso": "ESSA ENGANA!"
+ },
+ {
+  "n": 8,
+  "parte": 1,
+  "parte_nome": "ANIMAIS",
+  "pergunta": "QUAL É MAIS RÁPIDO?",
+  "lados": [
+   {
+    "emoji": "1f3ce",
+    "nome": "CARRO DE FÓRMULA 1",
+    "valor": "uns 370 km/h"
+   },
+   {
+    "emoji": "1f985",
+    "nome": "FALCÃO-PEREGRINO",
+    "valor": "uns 390 km/h"
+   }
+  ],
+  "certo": 1,
+  "fala_q": "Cuidado com essa: quem é mais rápido, um carro de Fórmula 1 ou o falcão-peregrino mergulhando?",
+  "fala_r": "O falcão-peregrino! No mergulho ele passa um carro de Fórmula 1. Caiu?",
+  "count": 7.0,
+  "aviso": "TEM PEGADINHA!"
+ },
+ {
+  "n": 9,
+  "parte": 1,
+  "parte_nome": "ANIMAIS",
+  "pergunta": "QUAL VIVE MAIS?",
+  "lados": [
+   {
+    "emoji": "1f439",
+    "nome": "HAMSTER",
+    "valor": "2 a 3 anos"
+   },
+   {
+    "emoji": "1f41c",
+    "nome": "FORMIGA-RAINHA",
+    "valor": "até 28 anos"
+   }
+  ],
+  "certo": 1,
+  "fala_q": "Quem vive mais: o hamster ou a formiga-rainha?",
+  "fala_r": "A formiga-rainha! Ela pode viver quase trinta anos.",
+  "count": 7.0
+ },
+ {
+  "n": 10,
+  "parte": 1,
+  "parte_nome": "ANIMAIS",
+  "pergunta": "QUAL APARECEU PRIMEIRO NA TERRA?",
+  "lados": [
+   {
+    "emoji": "1f333",
+    "nome": "ÁRVORES",
+    "valor": "uns 385 milhões de anos"
+   },
+   {
+    "emoji": "1f988",
+    "nome": "TUBARÕES",
+    "valor": "uns 450 milhões de anos"
+   }
+  ],
+  "certo": 1,
+  "fala_q": "Última dos animais, e é difícil: o que apareceu primeiro na Terra, as árvores ou os tubarões?",
+  "fala_r": "Os tubarões! Eles já nadavam no mar antes de existir árvore.",
+  "count": 7.0,
+  "suspense": true
+ },
+ {
+  "n": 11,
+  "parte": 2,
+  "parte_nome": "BRASIL E MUNDO",
+  "pergunta": "QUAL PAÍS É MAIOR?",
+  "lados": [
+   {
+    "emoji": "1f1e7-1f1f7",
+    "nome": "BRASIL",
+    "valor": "8,5 milhões de km²"
+   },
+   {
+    "emoji": "1f1fa-1f1f8",
+    "nome": "ESTADOS UNIDOS",
+    "valor": "9,8 milhões de km²"
+   }
+  ],
+  "certo": 1,
+  "fala_q": "Qual país é maior: o Brasil ou os Estados Unidos?",
+  "fala_r": "Os Estados Unidos! Mas o Brasil não fica muito atrás.",
+  "count": 7.0
+ },
+ {
+  "n": 12,
+  "parte": 2,
+  "parte_nome": "BRASIL E MUNDO",
+  "pergunta": "QUAL ESTADO É MAIOR?",
+  "lados": [
+   {
+    "emoji": "1f6f6",
+    "nome": "AMAZONAS",
+    "valor": "1,56 milhão de km²"
+   },
+   {
+    "emoji": "1fad0",
+    "nome": "PARÁ",
+    "valor": "1,25 milhão de km²"
+   }
+  ],
+  "certo": 0,
+  "fala_q": "Qual estado é maior: o Amazonas ou o Pará?",
+  "fala_r": "O Amazonas! É o maior estado do Brasil.",
+  "count": 7.0
+ },
+ {
+  "n": 13,
+  "parte": 2,
+  "parte_nome": "BRASIL E MUNDO",
+  "pergunta": "QUAL TEM MAIS GENTE?",
+  "lados": [
+   {
+    "emoji": "1f1e8-1f1f3",
+    "nome": "CHINA",
+    "valor": "1,41 bilhão"
+   },
+   {
+    "emoji": "1f1ee-1f1f3",
+    "nome": "ÍNDIA",
+    "valor": "1,43 bilhão"
+   }
+  ],
+  "certo": 1,
+  "fala_q": "Qual país tem mais gente: a China ou a Índia?",
+  "fala_r": "A Índia! Ela passou a China em dois mil e vinte e três.",
+  "count": 7.0,
+  "aviso": "ESSA MUDOU!"
+ },
+ {
+  "n": 14,
+  "parte": 2,
+  "parte_nome": "BRASIL E MUNDO",
+  "pergunta": "QUAL TEM MAIS ILHAS?",
+  "lados": [
+   {
+    "emoji": "1f1f5-1f1ed",
+    "nome": "FILIPINAS",
+    "valor": "uns 7 mil"
+   },
+   {
+    "emoji": "1f1f8-1f1ea",
+    "nome": "SUÉCIA",
+    "valor": "mais de 260 mil"
+   }
+  ],
+  "certo": 1,
+  "fala_q": "Qual país tem mais ilhas: as Filipinas ou a Suécia?",
+  "fala_r": "A Suécia! São mais de duzentas e sessenta mil ilhas. Caiu nessa?",
+  "count": 7.0
+ },
+ {
+  "n": 15,
+  "parte": 2,
+  "parte_nome": "BRASIL E MUNDO",
+  "pergunta": "QUAL É MAIOR?",
+  "lados": [
+   {
+    "emoji": "1f992",
+    "nome": "ÁFRICA",
+    "valor": "30 milhões de km²"
+   },
+   {
+    "emoji": "1f1ec-1f1f1",
+    "nome": "GROENLÂNDIA",
+    "valor": "2,2 milhões de km²"
+   }
+  ],
+  "certo": 0,
+  "fala_q": "No mapa parece igual, mas qual é maior: a Groenlândia ou a África?",
+  "fala_r": "A África! O mapa engana: ela é catorze vezes maior.",
+  "count": 7.0
+ },
+ {
+  "n": 16,
+  "parte": 2,
+  "parte_nome": "BRASIL E MUNDO",
+  "pergunta": "QUAL FICA MAIS AO NORTE?",
+  "lados": [
+   {
+    "emoji": "1f1f5-1f1f9",
+    "nome": "LISBOA",
+    "valor": "38° norte"
+   },
+   {
+    "emoji": "1f5fd",
+    "nome": "NOVA YORK",
+    "valor": "40° norte"
+   }
+  ],
+  "certo": 1,
+  "fala_q": "Qual cidade fica mais ao norte: Lisboa ou Nova York?",
+  "fala_r": "Nova York! Fica um pouquinho mais pra cima que Lisboa.",
+  "count": 7.0,
+  "aviso": "TEM PEGADINHA!"
+ },
+ {
+  "n": 17,
+  "parte": 2,
+  "parte_nome": "BRASIL E MUNDO",
+  "pergunta": "QUAL É MAIS ALTO?",
+  "lados": [
+   {
+    "emoji": "1f3d9",
+    "nome": "BURJ KHALIFA",
+    "valor": "828 metros"
+   },
+   {
+    "emoji": "1f6a0",
+    "nome": "PÃO DE AÇÚCAR",
+    "valor": "396 metros"
+   }
+  ],
+  "certo": 0,
+  "fala_q": "Qual é mais alto: o morro do Pão de Açúcar ou o prédio Burj Khalifa?",
+  "fala_r": "O Burj Khalifa! O prédio tem mais que o dobro da altura do morro.",
+  "count": 7.0
+ },
+ {
+  "n": 18,
+  "parte": 2,
+  "parte_nome": "BRASIL E MUNDO",
+  "pergunta": "QUAL TEM MAIS GENTE?",
+  "lados": [
+   {
+    "emoji": "1f9c0",
+    "nome": "MINAS GERAIS",
+    "valor": "20,5 milhões"
+   },
+   {
+    "emoji": "1f3d6",
+    "nome": "RIO DE JANEIRO",
+    "valor": "16 milhões"
+   }
+  ],
+  "certo": 0,
+  "fala_q": "Qual estado tem mais gente: Minas Gerais ou o Rio de Janeiro?",
+  "fala_r": "Minas Gerais! É o segundo estado com mais gente no Brasil.",
+  "count": 7.0
+ },
+ {
+  "n": 19,
+  "parte": 2,
+  "parte_nome": "BRASIL E MUNDO",
+  "pergunta": "QUAL TEM MAIS PAÍSES?",
+  "lados": [
+   {
+    "emoji": "1f30d",
+    "nome": "ÁFRICA",
+    "valor": "54 países"
+   },
+   {
+    "emoji": "1f1ea-1f1fa",
+    "nome": "EUROPA",
+    "valor": "uns 44 países"
+   }
+  ],
+  "certo": 0,
+  "fala_q": "Qual continente tem mais países: a África ou a Europa?",
+  "fala_r": "A África! São cinquenta e quatro países.",
+  "count": 7.0
+ },
+ {
+  "n": 20,
+  "parte": 2,
+  "parte_nome": "BRASIL E MUNDO",
+  "pergunta": "QUAL É MAIS LARGA?",
+  "lados": [
+   {
+    "emoji": "1f315",
+    "nome": "LUA",
+    "valor": "3.474 km"
+   },
+   {
+    "emoji": "1f1e6-1f1fa",
+    "nome": "AUSTRÁLIA",
+    "valor": "uns 4.000 km"
+   }
+  ],
+  "certo": 1,
+  "fala_q": "Última do mundo: o que é mais largo, a Lua inteira ou a Austrália?",
+  "fala_r": "A Austrália! De um lado ao outro ela é mais larga que a Lua. Se acertou, é fera!",
+  "count": 7.0,
+  "suspense": true
+ },
+ {
+  "n": 21,
+  "parte": 3,
+  "parte_nome": "COMIDA E CASA",
+  "pergunta": "QUAL TEM MAIS VITAMINA C?",
+  "lados": [
+   {
+    "emoji": "1f95d",
+    "nome": "KIWI",
+    "valor": "93 mg em 100 g"
+   },
+   {
+    "emoji": "1f34a",
+    "nome": "LARANJA",
+    "valor": "53 mg em 100 g"
+   }
+  ],
+  "certo": 0,
+  "fala_q": "Qual tem mais vitamina C: a laranja ou o kiwi?",
+  "fala_r": "O kiwi! Tem quase o dobro da laranja.",
+  "count": 7.0
+ },
+ {
+  "n": 22,
+  "parte": 3,
+  "parte_nome": "COMIDA E CASA",
+  "pergunta": "QUAL TEM MAIS AÇÚCAR?",
+  "lados": [
+   {
+    "emoji": "1f34e",
+    "nome": "1 MAÇÃ",
+    "valor": "uns 19 g"
+   },
+   {
+    "emoji": "1f964",
+    "nome": "1 LATA DE REFRI",
+    "valor": "uns 35 g"
+   }
+  ],
+  "certo": 1,
+  "fala_q": "Qual tem mais açúcar: uma maçã ou uma lata de refrigerante?",
+  "fala_r": "A lata de refrigerante! Quase o dobro da maçã.",
+  "count": 7.0
+ },
+ {
+  "n": 23,
+  "parte": 3,
+  "parte_nome": "COMIDA E CASA",
+  "pergunta": "QUAL TEM MAIS CAFEÍNA?",
+  "lados": [
+   {
+    "emoji": "2615",
+    "nome": "XÍCARA DE CAFÉ",
+    "valor": "uns 95 mg"
+   },
+   {
+    "emoji": "1f375",
+    "nome": "XÍCARA DE CHÁ PRETO",
+    "valor": "uns 47 mg"
+   }
+  ],
+  "certo": 0,
+  "fala_q": "Qual tem mais cafeína: uma xícara de café ou uma de chá preto?",
+  "fala_r": "O café! Tem o dobro do chá preto.",
+  "count": 7.0
+ },
+ {
+  "n": 24,
+  "parte": 3,
+  "parte_nome": "COMIDA E CASA",
+  "pergunta": "QUAL TEM MAIS ÁGUA?",
+  "lados": [
+   {
+    "emoji": "1f349",
+    "nome": "MELANCIA",
+    "valor": "92% de água"
+   },
+   {
+    "emoji": "1f952",
+    "nome": "PEPINO",
+    "valor": "96% de água"
+   }
+  ],
+  "certo": 1,
+  "fala_q": "Qual tem mais água: a melancia ou o pepino?",
+  "fala_r": "O pepino! Ele é quase só água. Muita gente erra!",
+  "count": 7.0,
+  "aviso": "TEM PEGADINHA!"
+ },
+ {
+  "n": 25,
+  "parte": 3,
+  "parte_nome": "COMIDA E CASA",
+  "pergunta": "QUAL TEM MAIS CALORIAS?",
+  "lados": [
+   {
+    "emoji": "1f951",
+    "nome": "ABACATE",
+    "valor": "160 kcal em 100 g"
+   },
+   {
+    "emoji": "1f34c",
+    "nome": "BANANA",
+    "valor": "89 kcal em 100 g"
+   }
+  ],
+  "certo": 0,
+  "fala_q": "Qual tem mais calorias: o abacate ou a banana?",
+  "fala_r": "O abacate! Ele tem muita gordura boa.",
+  "count": 7.0
+ },
+ {
+  "n": 26,
+  "parte": 3,
+  "parte_nome": "COMIDA E CASA",
+  "pergunta": "QUAL É MAIS PESADO?",
+  "lados": [
+   {
+    "emoji": "1f4a7",
+    "nome": "1 LITRO DE ÁGUA",
+    "valor": "1 kg"
+   },
+   {
+    "emoji": "1fad2",
+    "nome": "1 LITRO DE ÓLEO",
+    "valor": "uns 920 g"
+   }
+  ],
+  "certo": 0,
+  "fala_q": "Qual pesa mais: um litro de água ou um litro de óleo?",
+  "fala_r": "A água! Por isso o óleo fica boiando em cima dela.",
+  "count": 7.0
+ },
+ {
+  "n": 27,
+  "parte": 3,
+  "parte_nome": "COMIDA E CASA",
+  "pergunta": "QUAL CONGELA PRIMEIRO?",
+  "lados": [
+   {
+    "emoji": "1f30a",
+    "nome": "ÁGUA DO MAR",
+    "valor": "abaixo de 0 °C"
+   },
+   {
+    "emoji": "1f6b0",
+    "nome": "ÁGUA DA TORNEIRA",
+    "valor": "a 0 °C"
+   }
+  ],
+  "certo": 1,
+  "fala_q": "No freezer, qual congela primeiro: a água do mar ou a água da torneira?",
+  "fala_r": "A da torneira! O sal faz a água do mar demorar mais pra congelar.",
+  "count": 7.0
+ },
+ {
+  "n": 28,
+  "parte": 3,
+  "parte_nome": "COMIDA E CASA",
+  "pergunta": "QUAL GASTA MAIS LUZ?",
+  "lados": [
+   {
+    "emoji": "1f9ca",
+    "nome": "GELADEIRA",
+    "valor": "uns 150 watts"
+   },
+   {
+    "emoji": "1f6bf",
+    "nome": "CHUVEIRO ELÉTRICO",
+    "valor": "uns 5.500 watts"
+   }
+  ],
+  "certo": 1,
+  "fala_q": "Ligados ao mesmo tempo, qual gasta mais luz: a geladeira ou o chuveiro elétrico?",
+  "fala_r": "O chuveiro! Ligado, ele gasta como umas trinta geladeiras.",
+  "count": 7.0
+ },
+ {
+  "n": 29,
+  "parte": 3,
+  "parte_nome": "COMIDA E CASA",
+  "pergunta": "QUAL BOLA É MAIS PESADA?",
+  "lados": [
+   {
+    "emoji": "1f3c0",
+    "nome": "BASQUETE",
+    "valor": "uns 600 g"
+   },
+   {
+    "emoji": "26bd",
+    "nome": "FUTEBOL",
+    "valor": "uns 430 g"
+   }
+  ],
+  "certo": 0,
+  "fala_q": "Qual bola é mais pesada: a de basquete ou a de futebol?",
+  "fala_r": "A de basquete! Pesa quase duzentos gramas a mais.",
+  "count": 7.0
+ },
+ {
+  "n": 30,
+  "parte": 3,
+  "parte_nome": "COMIDA E CASA",
+  "pergunta": "QUEM TEM MAIS OSSOS?",
+  "lados": [
+   {
+    "emoji": "1f9d1",
+    "nome": "ADULTO",
+    "valor": "206 ossos"
+   },
+   {
+    "emoji": "1f476",
+    "nome": "BEBÊ",
+    "valor": "uns 300 ossos"
+   }
+  ],
+  "certo": 1,
+  "fala_q": "Última de casa: quem tem mais ossos, um adulto ou um bebê?",
+  "fala_r": "O bebê! Ele tem uns trezentos, e muitos se juntam quando ele cresce.",
+  "count": 7.0,
+  "suspense": true
+ },
+ {
+  "n": 31,
+  "parte": 4,
+  "parte_nome": "ESPAÇO E HISTÓRIA",
+  "pergunta": "QUAL É MAIS QUENTE?",
+  "lados": [
+   {
+    "emoji": "1faa8",
+    "nome": "MERCÚRIO",
+    "valor": "até 430 °C"
+   },
+   {
+    "emoji": "1f30b",
+    "nome": "VÊNUS",
+    "valor": "uns 465 °C"
+   }
+  ],
+  "certo": 1,
+  "fala_q": "Qual planeta é mais quente: Mercúrio, que é o mais perto do Sol, ou Vênus?",
+  "fala_r": "Vênus! O ar grosso dele prende o calor como uma estufa.",
+  "count": 7.0,
+  "aviso": "TEM PEGADINHA!"
+ },
+ {
+  "n": 32,
+  "parte": 4,
+  "parte_nome": "ESPAÇO E HISTÓRIA",
+  "pergunta": "QUAL É MAIOR?",
+  "lados": [
+   {
+    "emoji": "1f319",
+    "nome": "LUA",
+    "valor": "3.474 km"
+   },
+   {
+    "emoji": "2744",
+    "nome": "PLUTÃO",
+    "valor": "2.377 km"
+   }
+  ],
+  "certo": 0,
+  "fala_q": "Qual é maior: a nossa Lua ou Plutão?",
+  "fala_r": "A Lua! Plutão é menor que a nossa Lua.",
+  "count": 7.0
+ },
+ {
+  "n": 33,
+  "parte": 4,
+  "parte_nome": "ESPAÇO E HISTÓRIA",
+  "pergunta": "QUEM FOI AO ESPAÇO PRIMEIRO?",
+  "lados": [
+   {
+    "emoji": "1f436",
+    "nome": "CACHORRO",
+    "valor": "1957"
+   },
+   {
+    "emoji": "1f412",
+    "nome": "MACACO",
+    "valor": "1949"
+   }
+  ],
+  "certo": 1,
+  "fala_q": "Quem foi ao espaço primeiro: um cachorro ou um macaco?",
+  "fala_r": "O macaco! Em mil novecentos e quarenta e nove, antes da cachorrinha Laika. Caiu?",
+  "count": 7.0
+ },
+ {
+  "n": 34,
+  "parte": 4,
+  "parte_nome": "ESPAÇO E HISTÓRIA",
+  "pergunta": "QUAL TEM MAIS LUAS?",
+  "lados": [
+   {
+    "emoji": "1fa90",
+    "nome": "SATURNO",
+    "valor": "mais de 270"
+   },
+   {
+    "emoji": "1f7e0",
+    "nome": "JÚPITER",
+    "valor": "uns 95"
+   }
+  ],
+  "certo": 0,
+  "fala_q": "Qual planeta tem mais luas: Júpiter ou Saturno?",
+  "fala_r": "Saturno! Já acharam mais de duzentas e setenta.",
+  "count": 7.0
+ },
+ {
+  "n": 35,
+  "parte": 4,
+  "parte_nome": "ESPAÇO E HISTÓRIA",
+  "pergunta": "QUAL VEIO PRIMEIRO?",
+  "lados": [
+   {
+    "emoji": "260e",
+    "nome": "TELEFONE",
+    "valor": "1876"
+   },
+   {
+    "emoji": "1f4a1",
+    "nome": "LÂMPADA",
+    "valor": "1879"
+   }
+  ],
+  "certo": 0,
+  "fala_q": "O que foi inventado primeiro: o telefone ou a lâmpada?",
+  "fala_r": "O telefone! Três anos antes da lâmpada.",
+  "count": 7.0
+ },
+ {
+  "n": 36,
+  "parte": 4,
+  "parte_nome": "ESPAÇO E HISTÓRIA",
+  "pergunta": "QUAL ESTRELA ESTÁ MAIS PERTO?",
+  "lados": [
+   {
+    "emoji": "2b50",
+    "nome": "ALFA CENTAURI",
+    "valor": "4 anos-luz"
+   },
+   {
+    "emoji": "2600",
+    "nome": "SOL",
+    "valor": "8 minutos-luz"
+   }
+  ],
+  "certo": 1,
+  "fala_q": "Qual estrela está mais perto da Terra: Alfa Centauri ou o Sol?",
+  "fala_r": "O Sol! Ele também é uma estrela, e é a mais perto de nós.",
+  "count": 7.0,
+  "aviso": "TEM PEGADINHA!"
+ },
+ {
+  "n": 37,
+  "parte": 4,
+  "parte_nome": "ESPAÇO E HISTÓRIA",
+  "pergunta": "QUAL É MAIS ANTIGA?",
+  "lados": [
+   {
+    "emoji": "1f393",
+    "nome": "UNIVERSIDADE DE OXFORD",
+    "valor": "aulas desde 1096"
+   },
+   {
+    "emoji": "1f3fa",
+    "nome": "CAPITAL DOS ASTECAS",
+    "valor": "fundada em 1325"
+   }
+  ],
+  "certo": 0,
+  "fala_q": "Qual é mais antiga: a Universidade de Oxford ou a capital dos astecas?",
+  "fala_r": "Oxford! Já tinha aula lá mais de duzentos anos antes.",
+  "count": 7.0
+ },
+ {
+  "n": 38,
+  "parte": 4,
+  "parte_nome": "ESPAÇO E HISTÓRIA",
+  "pergunta": "QUAL VEIO PRIMEIRO?",
+  "lados": [
+   {
+    "emoji": "1f1e7-1f1f7",
+    "nome": "INDEPENDÊNCIA DO BRASIL",
+    "valor": "1822"
+   },
+   {
+    "emoji": "1f1fa-1f1f8",
+    "nome": "INDEPENDÊNCIA DOS EUA",
+    "valor": "1776"
+   }
+  ],
+  "certo": 1,
+  "fala_q": "Qual independência veio primeiro: a do Brasil ou a dos Estados Unidos?",
+  "fala_r": "A dos Estados Unidos! Em mil setecentos e setenta e seis.",
+  "count": 7.0
+ },
+ {
+  "n": 39,
+  "parte": 4,
+  "parte_nome": "ESPAÇO E HISTÓRIA",
+  "pergunta": "QUAL É MAIS PESADO?",
+  "lados": [
+   {
+    "emoji": "2601",
+    "nome": "1 NUVEM BRANCA",
+    "valor": "uns 500 toneladas"
+   },
+   {
+    "emoji": "2708",
+    "nome": "1 AVIÃO JUMBO",
+    "valor": "uns 400 toneladas"
+   }
+  ],
+  "certo": 0,
+  "fala_q": "Qual pesa mais: uma nuvem branca comum ou um avião jumbo cheio?",
+  "fala_r": "A nuvem! A água dela pesa umas quinhentas toneladas.",
+  "count": 7.0,
+  "suspense": true
+ },
+ {
+  "n": 40,
+  "parte": 4,
+  "parte_nome": "ESPAÇO E HISTÓRIA",
+  "pergunta": "CLEÓPATRA VIVEU MAIS PERTO DE...",
+  "lados": [
+   {
+    "emoji": "1f53a",
+    "nome": "CONSTRUÇÃO DA PIRÂMIDE",
+    "valor": "2.500 anos antes"
+   },
+   {
+    "emoji": "1f680",
+    "nome": "HOMEM NA LUA",
+    "valor": "2.000 anos depois"
+   }
+  ],
+  "certo": 1,
+  "fala_q": "A última! A rainha Cleópatra viveu mais perto de quê: da construção da Grande Pirâmide ou do homem pisando na Lua?",
+  "fala_r": "Do homem na Lua! A pirâmide já era antiga pra Cleópatra.",
+  "count": 9.0,
+  "suspense": true,
+  "final": true
+ }
+]

@@ -1087,23 +1087,48 @@
       "id": "2026-12-20-ser-magico",
       "referencia": "",
       "tema": "QUAL SER MÁGICO VOCÊ É? (jogo de personalidade para as meninas; Patrick 20/12: 'faz algo pra menina, só um vídeo')",
-      "status": "pronto",
+      "status": "publicado",
       "prioridade": 1,
       "obs": "FEITO (2026-12-20): vídeo 67, 36 rodadas em 4 partes (doces, estilo, bichinhos, lugares e magia), 4 cartinhas com símbolo (💖 unicórnio, 💧 sereia, 🍀 fada, ⭐ princesa), anota o símbolo e no fim descobre o ser mágico. ~9,6 min, música Carefree, voz nova. Short ser-magico-1 (4 rodadas + tela do resultado, 43 s, chamada DESCUBRA QUEM VOCÊ É!). Miniatura do Flow pendente (youtube/prompt-flow.txt); reserva por código. Só 1 vídeo de menina (pedido do Patrick).",
       "video": "videos/67-ser-magico",
       "short": "shorts/ser-magico-1",
-      "titulo": "QUAL SER MÁGICO VOCÊ É? 🦄🧜‍♀️ Unicórnio, sereia, fada ou princesa: escolha e descubra! | Quiz Palito"
+      "titulo": "QUAL SER MÁGICO VOCÊ É? 🦄🧜‍♀️ Unicórnio, sereia, fada ou princesa: escolha e descubra! | Quiz Palito",
+      "publicado_em": "2026-12-23",
+      "no_ar_em": "2026-12-23T21:00:00Z",
+      "no_ar_brasilia": "23/12 18h00",
+      "links": {
+        "video": "https://youtu.be/oLTsuEAsAf8",
+        "short": "https://youtu.be/iZx1J3QVrD4"
+      }
     },
     {
       "id": "2026-12-21-verdade-ou-mentira",
       "referencia": "",
       "tema": "VERDADE OU MENTIRA? (tema próprio: fila vazia, Patrick 20/12 pediu temas que bombem, dificuldade média)",
-      "status": "pronto",
+      "status": "publicado",
       "prioridade": 1,
       "obs": "FEITO (2026-12-21): vídeo 68, 40 frases em 4 partes (animais, corpo humano, mundo e Brasil, espaço e ciência), estilo CADERNO novo (folha pautada + emoji, botões VERDADE/MENTIRA ao lado, explicação de caneta vermelha embaixo da frase; nada por cima da folha). 21 verdades e 19 mentiras, mitos famosos e verdades que parecem mentira. ~12:50, música Fluffing a Duck, voz nova. Short verdade-1 (4 frases do longo, ~52 s, chamada APOSTO QUE VOCÊ ERRA UMA!). Miniatura do Flow pendente (youtube/prompt-flow.txt); reserva por código.",
       "video": "videos/68-verdade-ou-mentira",
       "short": "shorts/verdade-1",
-      "titulo": "VERDADE OU MENTIRA? ✅❌ 40 frases que parecem mentira: quantas você acerta? | Quiz Palito"
+      "titulo": "VERDADE OU MENTIRA? ✅❌ 40 frases que parecem mentira: quantas você acerta? | Quiz Palito",
+      "publicado_em": "2026-12-25",
+      "no_ar_em": "2026-12-25T21:00:00Z",
+      "no_ar_brasilia": "25/12 18h00",
+      "links": {
+        "video": "https://youtu.be/V6yILw8XzU4",
+        "short": "https://youtu.be/Q-wY-E3A4DA"
+      }
+    },
+    {
+      "id": "2026-12-23-qual-e-maior",
+      "referencia": "",
+      "tema": "QUAL É MAIOR? DUELO (tema próprio: fila vazia, Patrick 20/12 pediu temas que bombem, dificuldade média)",
+      "status": "pronto",
+      "prioridade": 1,
+      "obs": "FEITO (2026-12-23): vídeo 69, 40 duelos em 4 partes (animais, Brasil e mundo, comida e casa, espaço e história), estilo DUELO novo (2 cartões emoji+nome lado a lado com VS; na resposta o certo brilha, o outro fica cinza e os números aparecem em pílulas EMBAIXO dos cartões; nada por cima). Lado certo 20/20. Música Sneaky Snitch, voz nova. Short duelo-1 (4 duelos do longo, 47 s, chamada A 3ª ENGANA TODO MUNDO!). Miniatura do Flow pendente (youtube/prompt-flow.txt); reserva por código.",
+      "video": "videos/69-qual-e-maior",
+      "short": "shorts/duelo-1",
+      "titulo": "QUAL É MAIOR? 🆚 40 DUELOS que enganam até adulto: quantos você acerta? | Quiz Palito"
     }
   ]
 }
