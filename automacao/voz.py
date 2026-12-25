@@ -45,6 +45,7 @@ def extenso(n):
 
 
 def corrigir(txt):
+    txt = re.sub(r"(?<=\d)\.(?=\d{3}\b)", "", txt)   # 8.760 -> 8760 (ponto de milhar)
     txt = re.sub(r"\b(\d{1,2})º", lambda m: _ORD.get(int(m.group(1)), m.group(1)), txt)
     txt = re.sub(r"\b(\d{1,2})ª", lambda m: _ORD.get(int(m.group(1)), m.group(1))[:-1] + "a", txt)
     txt = re.sub(r"(\d+)%", lambda m: extenso(int(m.group(1))) + " por cento", txt)
