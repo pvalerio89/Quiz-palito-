@@ -1982,6 +1982,21 @@
       "tiktok": {
         "status": "pendente"
       }
+    },
+    "shorts/verdade-1": {
+      "titulo": "VERDADE OU MENTIRA? ✅❌ Aposto que você erra uma! #shorts",
+      "youtube": {
+        "status": "publicado",
+        "id": "Q-wY-E3A4DA",
+        "url": "https://youtu.be/Q-wY-E3A4DA",
+        "data": "2026-12-25",
+        "origem": "github-actions",
+        "sha256": "d12b9d69903af3f5c1f0c5f53deb8e148dbbeaa81300d4f6e16d273eddb60ab8",
+        "no_ar_em": "2026-12-25T23:30:00Z"
+      },
+      "tiktok": {
+        "status": "pendente"
+      }
     }
   }
 }
