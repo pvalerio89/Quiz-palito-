@@ -12,8 +12,8 @@ from voz import falar
 
 INTRO = "Hoje é dia de duelo: qual é maior?"
 Q1 = "São quarenta duelos, e no fim fica difícil! Conta seus pontos! "
-CURTIR = "Opa, antes do próximo duelo... se inscreva no canal e deixe seu like!"
-ESPERO = "Vai lá, eu espero!"
+CURTIR = "Tá curtindo os duelos? Então se inscreva no canal e deixe seu like!"
+ESPERO = "Valeu demais! Agora, bora pro próximo duelo!"  # agradecimento (Patrick 25/12 tirou o "vai lá, eu espero")
 PARTE = {2: "Parte dois: Brasil e mundo! O mapa engana!", 3: "Parte três: comida e coisas de casa!",
          4: "Parte quatro: espaço e história! Agora é pra gênio!"}
 SUSPENSE = "E a resposta é..."
