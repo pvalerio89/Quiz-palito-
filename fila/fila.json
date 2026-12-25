@@ -1090,12 +1090,19 @@
       "id": "2026-12-21-verdade-ou-mentira",
       "referencia": "",
       "tema": "VERDADE OU MENTIRA? (tema próprio: fila vazia, Patrick 20/12 pediu temas que bombem, dificuldade média)",
-      "status": "pronto",
+      "status": "publicado",
       "prioridade": 1,
       "obs": "FEITO (2026-12-21): vídeo 68, 40 frases em 4 partes (animais, corpo humano, mundo e Brasil, espaço e ciência), estilo CADERNO novo (folha pautada + emoji, botões VERDADE/MENTIRA ao lado, explicação de caneta vermelha embaixo da frase; nada por cima da folha). 21 verdades e 19 mentiras, mitos famosos e verdades que parecem mentira. ~12:50, música Fluffing a Duck, voz nova. Short verdade-1 (4 frases do longo, ~52 s, chamada APOSTO QUE VOCÊ ERRA UMA!). Miniatura do Flow pendente (youtube/prompt-flow.txt); reserva por código.",
       "video": "videos/68-verdade-ou-mentira",
       "short": "shorts/verdade-1",
-      "titulo": "VERDADE OU MENTIRA? ✅❌ 40 frases que parecem mentira: quantas você acerta? | Quiz Palito"
+      "titulo": "VERDADE OU MENTIRA? ✅❌ 40 frases que parecem mentira: quantas você acerta? | Quiz Palito",
+      "publicado_em": "2026-12-25",
+      "no_ar_em": "2026-12-25T21:00:00Z",
+      "no_ar_brasilia": "25/12 18h00",
+      "links": {
+        "video": "https://youtu.be/V6yILw8XzU4",
+        "short": "https://youtu.be/Q-wY-E3A4DA"
+      }
     },
     {
       "id": "2026-12-23-qual-e-maior",
