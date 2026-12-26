@@ -1108,12 +1108,19 @@
       "id": "2026-12-23-qual-e-maior",
       "referencia": "",
       "tema": "QUAL É MAIOR? DUELO (tema próprio: fila vazia, Patrick 20/12 pediu temas que bombem, dificuldade média)",
-      "status": "pronto",
+      "status": "publicado",
       "prioridade": 1,
       "obs": "FEITO (2026-12-23): vídeo 69, 40 duelos em 4 partes (animais, Brasil e mundo, comida e casa, espaço e história), estilo DUELO novo (2 cartões emoji+nome lado a lado com VS; na resposta o certo brilha, o outro fica cinza e os números aparecem em pílulas EMBAIXO dos cartões; nada por cima). Lado certo 20/20. Música Sneaky Snitch, voz nova. Short duelo-1 (4 duelos do longo, 47 s, chamada A 3ª ENGANA TODO MUNDO!). Miniatura do Flow pendente (youtube/prompt-flow.txt); reserva por código.",
       "video": "videos/69-qual-e-maior",
       "short": "shorts/duelo-1",
-      "titulo": "QUAL É MAIOR? 🆚 40 DUELOS que enganam até adulto: quantos você acerta? | Quiz Palito"
+      "titulo": "QUAL É MAIOR? 🆚 40 DUELOS que enganam até adulto: quantos você acerta? | Quiz Palito",
+      "publicado_em": "2026-12-26",
+      "no_ar_em": "2026-12-27T21:00:00Z",
+      "no_ar_brasilia": "27/12 18h00",
+      "links": {
+        "video": "https://youtu.be/YFCU9BS-hzw",
+        "short": "https://youtu.be/yrllZ3bhwmg"
+      }
     },
     {
       "id": "2026-12-25-quiz-ano-novo",
