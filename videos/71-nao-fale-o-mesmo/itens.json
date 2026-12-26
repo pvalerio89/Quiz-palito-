@@ -1,0 +1,971 @@
+[
+ {
+  "n": 1,
+  "parte": 1,
+  "parte_nome": "AQUECIMENTO",
+  "emoji": "1f34e",
+  "fale": "FALE UMA",
+  "tema": "FRUTA",
+  "palavras": [
+   {
+    "emoji": "1f34c",
+    "txt": "BANANA"
+   }
+  ],
+  "fala_q": "Fale uma fruta!",
+  "fala_r": "O Palito falou... banana! Ih, aposto que você falou igual!",
+  "count": 5.0
+ },
+ {
+  "n": 2,
+  "parte": 1,
+  "parte_nome": "AQUECIMENTO",
+  "emoji": "1f3a8",
+  "fale": "FALE UMA",
+  "tema": "COR",
+  "palavras": [
+   {
+    "emoji": "1f535",
+    "txt": "AZUL"
+   }
+  ],
+  "fala_q": "Fale uma cor!",
+  "fala_r": "O Palito falou... azul! Escapou? Ponto pra você!",
+  "count": 5.0
+ },
+ {
+  "n": 3,
+  "parte": 1,
+  "parte_nome": "AQUECIMENTO",
+  "emoji": "1f43e",
+  "fale": "FALE UM",
+  "tema": "ANIMAL",
+  "palavras": [
+   {
+    "emoji": "1f436",
+    "txt": "CACHORRO"
+   }
+  ],
+  "fala_q": "Agora um animal!",
+  "fala_r": "O Palito falou... cachorro! Se escapou, tá indo bem!",
+  "count": 5.0
+ },
+ {
+  "n": 4,
+  "parte": 1,
+  "parte_nome": "AQUECIMENTO",
+  "emoji": "1f522",
+  "fale": "FALE UM",
+  "tema": "NÚMERO DE 1 A 10",
+  "palavras": [
+   {
+    "emoji": "37-20e3",
+    "txt": "SETE"
+   }
+  ],
+  "fala_q": "Um número de um a dez!",
+  "fala_r": "O Palito falou... sete! Falou outra coisa? Boa!",
+  "count": 5.0
+ },
+ {
+  "n": 5,
+  "parte": 1,
+  "parte_nome": "AQUECIMENTO",
+  "emoji": "1f964",
+  "fale": "FALE UMA",
+  "tema": "BEBIDA",
+  "palavras": [
+   {
+    "emoji": "1f4a7",
+    "txt": "ÁGUA"
+   }
+  ],
+  "fala_q": "Fale uma bebida!",
+  "fala_r": "O Palito falou... água! Caiu nessa?",
+  "count": 5.0
+ },
+ {
+  "n": 6,
+  "parte": 1,
+  "parte_nome": "AQUECIMENTO",
+  "emoji": "1f30e",
+  "fale": "FALE UM",
+  "tema": "PAÍS",
+  "palavras": [
+   {
+    "emoji": "1f1e7-1f1f7",
+    "txt": "BRASIL"
+   }
+  ],
+  "fala_q": "Um país!",
+  "fala_r": "O Palito falou... brasil! Essa era fácil de cair!",
+  "count": 5.0
+ },
+ {
+  "n": 7,
+  "parte": 1,
+  "parte_nome": "AQUECIMENTO",
+  "emoji": "1f36c",
+  "fale": "FALE UM",
+  "tema": "DOCE",
+  "palavras": [
+   {
+    "emoji": "1f36b",
+    "txt": "CHOCOLATE"
+   }
+  ],
+  "fala_q": "Fale um doce!",
+  "fala_r": "O Palito falou... chocolate! Essa pegou muita gente!",
+  "count": 5.0
+ },
+ {
+  "n": 8,
+  "parte": 1,
+  "parte_nome": "AQUECIMENTO",
+  "emoji": "1f3c5",
+  "fale": "FALE UM",
+  "tema": "ESPORTE",
+  "palavras": [
+   {
+    "emoji": "26bd",
+    "txt": "FUTEBOL"
+   }
+  ],
+  "fala_q": "Um esporte!",
+  "fala_r": "O Palito falou... futebol! Se falou diferente, mais um ponto!",
+  "count": 5.0
+ },
+ {
+  "n": 9,
+  "parte": 1,
+  "parte_nome": "AQUECIMENTO",
+  "emoji": "1f9cd",
+  "fale": "FALE UMA",
+  "tema": "PARTE DO CORPO",
+  "palavras": [
+   {
+    "emoji": "270b",
+    "txt": "MÃO"
+   }
+  ],
+  "fala_q": "Uma parte do corpo!",
+  "fala_r": "O Palito falou... mão! Ponto pra quem fugiu!",
+  "count": 5.0
+ },
+ {
+  "n": 10,
+  "parte": 1,
+  "parte_nome": "AQUECIMENTO",
+  "emoji": "1f3b5",
+  "fale": "FALE UM",
+  "tema": "INSTRUMENTO MUSICAL",
+  "palavras": [
+   {
+    "emoji": "1f3b8",
+    "txt": "VIOLÃO"
+   }
+  ],
+  "fala_q": "Fale um instrumento musical!",
+  "fala_r": "O Palito falou... violão! Quem falou igual, perdeu essa!",
+  "count": 5.0
+ },
+ {
+  "n": 11,
+  "parte": 1,
+  "parte_nome": "AQUECIMENTO",
+  "emoji": "1f60b",
+  "fale": "FALE UMA",
+  "tema": "COMIDA",
+  "palavras": [
+   {
+    "emoji": "1f355",
+    "txt": "PIZZA"
+   }
+  ],
+  "fala_q": "Última do aquecimento: uma comida!",
+  "fala_r": "O Palito falou... pizza! Falou igual? Então não ganha ponto!",
+  "count": 5.0
+ },
+ {
+  "n": 12,
+  "parte": 2,
+  "parte_nome": "DUAS PALAVRAS",
+  "emoji": "1f69c",
+  "fale": "FALE UM",
+  "tema": "ANIMAL DA FAZENDA",
+  "palavras": [
+   {
+    "emoji": "1f404",
+    "txt": "VACA"
+   },
+   {
+    "emoji": "1f414",
+    "txt": "GALINHA"
+   }
+  ],
+  "fala_q": "Um animal da fazenda!",
+  "fala_r": "O Palito falou: vaca e galinha! Ih, aposto que você falou igual!",
+  "count": 5.0
+ },
+ {
+  "n": 13,
+  "parte": 2,
+  "parte_nome": "DUAS PALAVRAS",
+  "emoji": "1fa90",
+  "fale": "FALE UM",
+  "tema": "PLANETA",
+  "palavras": [
+   {
+    "emoji": "1f30d",
+    "txt": "TERRA"
+   },
+   {
+    "emoji": "1f534",
+    "txt": "MARTE"
+   }
+  ],
+  "fala_q": "Fale um planeta!",
+  "fala_r": "O Palito falou: terra e marte! Escapou? Ponto pra você!",
+  "count": 5.0
+ },
+ {
+  "n": 14,
+  "parte": 2,
+  "parte_nome": "DUAS PALAVRAS",
+  "emoji": "1f4c5",
+  "fale": "FALE UM",
+  "tema": "MÊS DO ANO",
+  "palavras": [
+   {
+    "emoji": "1f384",
+    "txt": "DEZEMBRO"
+   },
+   {
+    "emoji": "1f386",
+    "txt": "JANEIRO"
+   }
+  ],
+  "fala_q": "Um mês do ano!",
+  "fala_r": "O Palito falou: dezembro e janeiro! Se escapou, tá indo bem!",
+  "count": 5.0
+ },
+ {
+  "n": 15,
+  "parte": 2,
+  "parte_nome": "DUAS PALAVRAS",
+  "emoji": "1f477",
+  "fale": "FALE UMA",
+  "tema": "PROFISSÃO",
+  "palavras": [
+   {
+    "emoji": "1f9d1-200d-2695",
+    "txt": "MÉDICO"
+   },
+   {
+    "emoji": "1f9d1-200d-1f3eb",
+    "txt": "PROFESSOR"
+   }
+  ],
+  "fala_q": "Fale uma profissão!",
+  "fala_r": "O Palito falou: médico e professor! Falou outra coisa? Boa!",
+  "count": 5.0
+ },
+ {
+  "n": 16,
+  "parte": 2,
+  "parte_nome": "DUAS PALAVRAS",
+  "emoji": "1f6a6",
+  "fale": "FALE UM",
+  "tema": "MEIO DE TRANSPORTE",
+  "palavras": [
+   {
+    "emoji": "1f697",
+    "txt": "CARRO"
+   },
+   {
+    "emoji": "2708",
+    "txt": "AVIÃO"
+   }
+  ],
+  "fala_q": "Um meio de transporte!",
+  "fala_r": "O Palito falou: carro e avião! Caiu nessa?",
+  "count": 5.0
+ },
+ {
+  "n": 17,
+  "parte": 2,
+  "parte_nome": "DUAS PALAVRAS",
+  "emoji": "1f352",
+  "fale": "FALE UMA",
+  "tema": "FRUTA VERMELHA",
+  "palavras": [
+   {
+    "emoji": "1f353",
+    "txt": "MORANGO"
+   },
+   {
+    "emoji": "1f34e",
+    "txt": "MAÇÃ"
+   }
+  ],
+  "fala_q": "Uma fruta vermelha!",
+  "fala_r": "O Palito falou: morango e maçã! Essa era fácil de cair!",
+  "count": 5.0
+ },
+ {
+  "n": 18,
+  "parte": 2,
+  "parte_nome": "DUAS PALAVRAS",
+  "emoji": "1f30a",
+  "fale": "FALE UM",
+  "tema": "ANIMAL DO MAR",
+  "palavras": [
+   {
+    "emoji": "1f988",
+    "txt": "TUBARÃO"
+   },
+   {
+    "emoji": "1f433",
+    "txt": "BALEIA"
+   }
+  ],
+  "fala_q": "Fale um animal do mar!",
+  "fala_r": "O Palito falou: tubarão e baleia! Essa pegou muita gente!",
+  "count": 5.0
+ },
+ {
+  "n": 19,
+  "parte": 2,
+  "parte_nome": "DUAS PALAVRAS",
+  "emoji": "1f490",
+  "fale": "FALE UMA",
+  "tema": "FLOR",
+  "palavras": [
+   {
+    "emoji": "1f339",
+    "txt": "ROSA"
+   },
+   {
+    "emoji": "1f33b",
+    "txt": "GIRASSOL"
+   }
+  ],
+  "fala_q": "Uma flor!",
+  "fala_r": "O Palito falou: rosa e girassol! Se falou diferente, mais um ponto!",
+  "count": 5.0
+ },
+ {
+  "n": 20,
+  "parte": 2,
+  "parte_nome": "DUAS PALAVRAS",
+  "emoji": "1f9f8",
+  "fale": "FALE UM",
+  "tema": "BRINQUEDO",
+  "palavras": [
+   {
+    "emoji": "26bd",
+    "txt": "BOLA"
+   },
+   {
+    "emoji": "1fa81",
+    "txt": "PIPA"
+   }
+  ],
+  "fala_q": "Fale um brinquedo!",
+  "fala_r": "O Palito falou: bola e pipa! Ponto pra quem fugiu!",
+  "count": 5.0
+ },
+ {
+  "n": 21,
+  "parte": 2,
+  "parte_nome": "DUAS PALAVRAS",
+  "emoji": "1f37d",
+  "fale": "FALE UM",
+  "tema": "TALHER",
+  "palavras": [
+   {
+    "emoji": "1f374",
+    "txt": "GARFO"
+   },
+   {
+    "emoji": "1f944",
+    "txt": "COLHER"
+   }
+  ],
+  "fala_q": "Um talher, aquilo de comer!",
+  "fala_r": "O Palito falou: garfo e colher! Quem falou igual, perdeu essa!",
+  "count": 5.0
+ },
+ {
+  "n": 22,
+  "parte": 2,
+  "parte_nome": "DUAS PALAVRAS",
+  "emoji": "1f382",
+  "fale": "FALE UM",
+  "tema": "DOCINHO DE FESTA",
+  "palavras": [
+   {
+    "emoji": "1f36b",
+    "txt": "BRIGADEIRO"
+   },
+   {
+    "emoji": "1f965",
+    "txt": "BEIJINHO"
+   }
+  ],
+  "fala_q": "Último da parte dois: um docinho de festa!",
+  "fala_r": "O Palito falou: brigadeiro e beijinho! Falou igual? Então não ganha ponto!",
+  "count": 5.0
+ },
+ {
+  "n": 23,
+  "parte": 3,
+  "parte_nome": "TRÊS PALAVRAS",
+  "emoji": "1f334",
+  "fale": "FALE UM",
+  "tema": "ANIMAL DA SELVA",
+  "palavras": [
+   {
+    "emoji": "1f981",
+    "txt": "LEÃO"
+   },
+   {
+    "emoji": "1f412",
+    "txt": "MACACO"
+   },
+   {
+    "emoji": "1f42f",
+    "txt": "TIGRE"
+   }
+  ],
+  "fala_q": "Um animal da selva!",
+  "fala_r": "O Palito falou: leão, macaco e tigre! Ih, aposto que você falou igual!",
+  "count": 5.0
+ },
+ {
+  "n": 24,
+  "parte": 3,
+  "parte_nome": "TRÊS PALAVRAS",
+  "emoji": "1f308",
+  "fale": "FALE UMA",
+  "tema": "COR DO ARCO-ÍRIS",
+  "palavras": [
+   {
+    "emoji": "1f534",
+    "txt": "VERMELHO"
+   },
+   {
+    "emoji": "1f535",
+    "txt": "AZUL"
+   },
+   {
+    "emoji": "1f7e1",
+    "txt": "AMARELO"
+   }
+  ],
+  "fala_q": "Uma cor do arco-íris!",
+  "fala_r": "O Palito falou: vermelho, azul e amarelo! Escapou? Ponto pra você!",
+  "count": 5.0
+ },
+ {
+  "n": 25,
+  "parte": 3,
+  "parte_nome": "TRÊS PALAVRAS",
+  "emoji": "1f957",
+  "fale": "FALE UM",
+  "tema": "LEGUME OU VERDURA",
+  "palavras": [
+   {
+    "emoji": "1f955",
+    "txt": "CENOURA"
+   },
+   {
+    "emoji": "1f96c",
+    "txt": "ALFACE"
+   },
+   {
+    "emoji": "1f345",
+    "txt": "TOMATE"
+   }
+  ],
+  "fala_q": "Fale um legume ou uma verdura!",
+  "fala_r": "O Palito falou: cenoura, alface e tomate! Se escapou, tá indo bem!",
+  "count": 5.0
+ },
+ {
+  "n": 26,
+  "parte": 3,
+  "parte_nome": "TRÊS PALAVRAS",
+  "emoji": "1f3d9",
+  "fale": "FALE UMA",
+  "tema": "CIDADE DO BRASIL",
+  "palavras": [
+   {
+    "emoji": "1f3e2",
+    "txt": "SÃO PAULO"
+   },
+   {
+    "emoji": "1f3d6",
+    "txt": "RIO DE JANEIRO"
+   },
+   {
+    "emoji": "1f3db",
+    "txt": "BRASÍLIA"
+   }
+  ],
+  "fala_q": "Uma cidade do Brasil!",
+  "fala_r": "O Palito falou: são paulo, rio de janeiro e brasília! Falou outra coisa? Boa!",
+  "count": 5.0
+ },
+ {
+  "n": 27,
+  "parte": 3,
+  "parte_nome": "TRÊS PALAVRAS",
+  "emoji": "1f41b",
+  "fale": "FALE UM",
+  "tema": "INSETO",
+  "palavras": [
+   {
+    "emoji": "1f41c",
+    "txt": "FORMIGA"
+   },
+   {
+    "emoji": "1f41d",
+    "txt": "ABELHA"
+   },
+   {
+    "emoji": "1f98b",
+    "txt": "BORBOLETA"
+   }
+  ],
+  "fala_q": "Fale um inseto!",
+  "fala_r": "O Palito falou: formiga, abelha e borboleta! Caiu nessa?",
+  "count": 5.0
+ },
+ {
+  "n": 28,
+  "parte": 3,
+  "parte_nome": "TRÊS PALAVRAS",
+  "emoji": "1f366",
+  "fale": "FALE UM",
+  "tema": "SABOR DE SORVETE",
+  "palavras": [
+   {
+    "emoji": "1f36b",
+    "txt": "CHOCOLATE"
+   },
+   {
+    "emoji": "1f353",
+    "txt": "MORANGO"
+   },
+   {
+    "emoji": "1f368",
+    "txt": "FLOCOS"
+   }
+  ],
+  "fala_q": "Um sabor de sorvete!",
+  "fala_r": "O Palito falou: chocolate, morango e flocos! Essa era fácil de cair!",
+  "count": 5.0
+ },
+ {
+  "n": 29,
+  "parte": 3,
+  "parte_nome": "TRÊS PALAVRAS",
+  "emoji": "1f384",
+  "fale": "FALE UMA",
+  "tema": "COISA DO NATAL",
+  "palavras": [
+   {
+    "emoji": "1f385",
+    "txt": "PAPAI NOEL"
+   },
+   {
+    "emoji": "1f384",
+    "txt": "ÁRVORE"
+   },
+   {
+    "emoji": "1f381",
+    "txt": "PRESENTE"
+   }
+  ],
+  "fala_q": "Uma coisa do Natal!",
+  "fala_r": "O Palito falou: papai noel, árvore e presente! Essa pegou muita gente!",
+  "count": 5.0
+ },
+ {
+  "n": 30,
+  "parte": 3,
+  "parte_nome": "TRÊS PALAVRAS",
+  "emoji": "1f426",
+  "fale": "FALE UM",
+  "tema": "PÁSSARO",
+  "palavras": [
+   {
+    "emoji": "1f99c",
+    "txt": "PAPAGAIO"
+   },
+   {
+    "emoji": "1f54a",
+    "txt": "POMBO"
+   },
+   {
+    "emoji": "1f989",
+    "txt": "CORUJA"
+   }
+  ],
+  "fala_q": "Fale um pássaro!",
+  "fala_r": "O Palito falou: papagaio, pombo e coruja! Se falou diferente, mais um ponto!",
+  "count": 5.0
+ },
+ {
+  "n": 31,
+  "parte": 3,
+  "parte_nome": "TRÊS PALAVRAS",
+  "emoji": "1f3eb",
+  "fale": "FALE UMA",
+  "tema": "COISA DA ESCOLA",
+  "palavras": [
+   {
+    "emoji": "270f",
+    "txt": "LÁPIS"
+   },
+   {
+    "emoji": "1f4d3",
+    "txt": "CADERNO"
+   },
+   {
+    "emoji": "1f392",
+    "txt": "MOCHILA"
+   }
+  ],
+  "fala_q": "Uma coisa da escola!",
+  "fala_r": "O Palito falou: lápis, caderno e mochila! Ponto pra quem fugiu!",
+  "count": 5.0
+ },
+ {
+  "n": 32,
+  "parte": 3,
+  "parte_nome": "TRÊS PALAVRAS",
+  "emoji": "1f49b",
+  "fale": "FALE UMA",
+  "tema": "FRUTA AMARELA",
+  "palavras": [
+   {
+    "emoji": "1f34c",
+    "txt": "BANANA"
+   },
+   {
+    "emoji": "1f34d",
+    "txt": "ABACAXI"
+   },
+   {
+    "emoji": "1f96d",
+    "txt": "MANGA"
+   }
+  ],
+  "fala_q": "Uma fruta amarela!",
+  "fala_r": "O Palito falou: banana, abacaxi e manga! Quem falou igual, perdeu essa!",
+  "count": 5.0
+ },
+ {
+  "n": 33,
+  "parte": 3,
+  "parte_nome": "TRÊS PALAVRAS",
+  "emoji": "1f3df",
+  "fale": "FALE UM",
+  "tema": "TIME DE FUTEBOL",
+  "palavras": [
+   {
+    "emoji": "26bd",
+    "txt": "FLAMENGO"
+   },
+   {
+    "emoji": "26bd",
+    "txt": "CORINTHIANS"
+   },
+   {
+    "emoji": "26bd",
+    "txt": "PALMEIRAS"
+   }
+  ],
+  "fala_q": "Último da parte três: um time de futebol do Brasil!",
+  "fala_r": "O Palito falou: flamengo, corinthians e palmeiras! Falou igual? Então não ganha ponto!",
+  "count": 5.0
+ },
+ {
+  "n": 34,
+  "parte": 4,
+  "parte_nome": "MODO RÁPIDO",
+  "emoji": "1fabd",
+  "fale": "FALE UM",
+  "tema": "ANIMAL QUE VOA",
+  "palavras": [
+   {
+    "emoji": "1f426",
+    "txt": "PÁSSARO"
+   },
+   {
+    "emoji": "1f987",
+    "txt": "MORCEGO"
+   },
+   {
+    "emoji": "1f98b",
+    "txt": "BORBOLETA"
+   }
+  ],
+  "fala_q": "Um animal que voa!",
+  "fala_r": "O Palito falou: pássaro, morcego e borboleta! Ih, aposto que você falou igual!",
+  "count": 3.0
+ },
+ {
+  "n": 35,
+  "parte": 4,
+  "parte_nome": "MODO RÁPIDO",
+  "emoji": "2b55",
+  "fale": "FALE UMA",
+  "tema": "COISA REDONDA",
+  "palavras": [
+   {
+    "emoji": "26bd",
+    "txt": "BOLA"
+   },
+   {
+    "emoji": "1f315",
+    "txt": "LUA"
+   },
+   {
+    "emoji": "1f355",
+    "txt": "PIZZA"
+   }
+  ],
+  "fala_q": "Uma coisa redonda!",
+  "fala_r": "O Palito falou: bola, lua e pizza! Escapou? Ponto pra você!",
+  "count": 3.0
+ },
+ {
+  "n": 36,
+  "parte": 4,
+  "parte_nome": "MODO RÁPIDO",
+  "emoji": "1f976",
+  "fale": "FALE UMA",
+  "tema": "COISA GELADA",
+  "palavras": [
+   {
+    "emoji": "1f366",
+    "txt": "SORVETE"
+   },
+   {
+    "emoji": "1f9ca",
+    "txt": "GELO"
+   },
+   {
+    "emoji": "2744",
+    "txt": "NEVE"
+   }
+  ],
+  "fala_q": "Uma coisa gelada!",
+  "fala_r": "O Palito falou: sorvete, gelo e neve! Se escapou, tá indo bem!",
+  "count": 3.0
+ },
+ {
+  "n": 37,
+  "parte": 4,
+  "parte_nome": "MODO RÁPIDO",
+  "emoji": "1f30c",
+  "fale": "FALE UMA",
+  "tema": "COISA DO CÉU",
+  "palavras": [
+   {
+    "emoji": "2600",
+    "txt": "SOL"
+   },
+   {
+    "emoji": "2601",
+    "txt": "NUVEM"
+   },
+   {
+    "emoji": "2b50",
+    "txt": "ESTRELA"
+   }
+  ],
+  "fala_q": "Uma coisa do céu!",
+  "fala_r": "O Palito falou: sol, nuvem e estrela! Falou outra coisa? Boa!",
+  "count": 3.0
+ },
+ {
+  "n": 38,
+  "parte": 4,
+  "parte_nome": "MODO RÁPIDO",
+  "emoji": "1f993",
+  "fale": "FALE UM",
+  "tema": "ANIMAL COM LISTRAS",
+  "palavras": [
+   {
+    "emoji": "1f993",
+    "txt": "ZEBRA"
+   },
+   {
+    "emoji": "1f42f",
+    "txt": "TIGRE"
+   },
+   {
+    "emoji": "1f41d",
+    "txt": "ABELHA"
+   }
+  ],
+  "fala_q": "Um animal com listras!",
+  "fala_r": "O Palito falou: zebra, tigre e abelha! Caiu nessa?",
+  "count": 3.0
+ },
+ {
+  "n": 39,
+  "parte": 4,
+  "parte_nome": "MODO RÁPIDO",
+  "emoji": "1f49a",
+  "fale": "FALE UMA",
+  "tema": "FRUTA VERDE",
+  "palavras": [
+   {
+    "emoji": "1f34b-200d-1f7e9",
+    "txt": "LIMÃO"
+   },
+   {
+    "emoji": "1f951",
+    "txt": "ABACATE"
+   },
+   {
+    "emoji": "1f95d",
+    "txt": "KIWI"
+   }
+  ],
+  "fala_q": "Uma fruta verde!",
+  "fala_r": "O Palito falou: limão, abacate e kiwi! Essa era fácil de cair!",
+  "count": 3.0
+ },
+ {
+  "n": 40,
+  "parte": 4,
+  "parte_nome": "MODO RÁPIDO",
+  "emoji": "1f6c1",
+  "fale": "FALE UMA",
+  "tema": "COISA DO BANHEIRO",
+  "palavras": [
+   {
+    "emoji": "1faa5",
+    "txt": "ESCOVA DE DENTE"
+   },
+   {
+    "emoji": "1f9fc",
+    "txt": "SABONETE"
+   },
+   {
+    "emoji": "1f6bd",
+    "txt": "PRIVADA"
+   }
+  ],
+  "fala_q": "Uma coisa do banheiro!",
+  "fala_r": "O Palito falou: escova de dente, sabonete e privada! Essa pegou muita gente!",
+  "count": 3.0
+ },
+ {
+  "n": 41,
+  "parte": 4,
+  "parte_nome": "MODO RÁPIDO",
+  "emoji": "1f42d",
+  "fale": "FALE UM",
+  "tema": "ANIMAL PEQUENO",
+  "palavras": [
+   {
+    "emoji": "1f42d",
+    "txt": "RATO"
+   },
+   {
+    "emoji": "1f41c",
+    "txt": "FORMIGA"
+   },
+   {
+    "emoji": "1f41e",
+    "txt": "JOANINHA"
+   }
+  ],
+  "fala_q": "Um animal pequeno!",
+  "fala_r": "O Palito falou: rato, formiga e joaninha! Se falou diferente, mais um ponto!",
+  "count": 3.0
+ },
+ {
+  "n": 42,
+  "parte": 4,
+  "parte_nome": "MODO RÁPIDO",
+  "emoji": "1f33d",
+  "fale": "FALE UMA",
+  "tema": "COMIDA DE FESTA JUNINA",
+  "palavras": [
+   {
+    "emoji": "1f37f",
+    "txt": "PIPOCA"
+   },
+   {
+    "emoji": "1f33d",
+    "txt": "MILHO"
+   },
+   {
+    "emoji": "1f95c",
+    "txt": "PAÇOCA"
+   }
+  ],
+  "fala_q": "Uma comida de festa junina!",
+  "fala_r": "O Palito falou: pipoca, milho e paçoca! Ponto pra quem fugiu!",
+  "count": 3.0
+ },
+ {
+  "n": 43,
+  "parte": 4,
+  "parte_nome": "MODO RÁPIDO",
+  "emoji": "1f370",
+  "fale": "FALE UMA",
+  "tema": "SOBREMESA",
+  "palavras": [
+   {
+    "emoji": "1f36e",
+    "txt": "PUDIM"
+   },
+   {
+    "emoji": "1f370",
+    "txt": "BOLO"
+   },
+   {
+    "emoji": "1f368",
+    "txt": "SORVETE"
+   }
+  ],
+  "fala_q": "Uma sobremesa!",
+  "fala_r": "O Palito falou: pudim, bolo e sorvete! Quem falou igual, perdeu essa!",
+  "count": 3.0
+ },
+ {
+  "n": 44,
+  "parte": 4,
+  "parte_nome": "MODO RÁPIDO",
+  "emoji": "1f170",
+  "fale": "FALE UMA",
+  "tema": "PALAVRA COM A LETRA A",
+  "palavras": [
+   {
+    "emoji": "2764",
+    "txt": "AMOR"
+   },
+   {
+    "emoji": "2708",
+    "txt": "AVIÃO"
+   },
+   {
+    "emoji": "1f34d",
+    "txt": "ABACAXI"
+   }
+  ],
+  "fala_q": "Uma palavra que começa com A!",
+  "fala_r": "O Palito falou: amor, avião e abacaxi! Falou igual? Então não ganha ponto!",
+  "count": 4.0,
+  "final": true
+ }
+]

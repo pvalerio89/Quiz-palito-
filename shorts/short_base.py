@@ -44,6 +44,8 @@ CHAMADAS = [
     "VOCÊ CHEGA ATÉ O Z?",
     # 2026-12-20 (jogo de personalidade, escolha e descubra):
     "DESCUBRA QUEM VOCÊ É!",
+    # 2026-12-25 (não fale o mesmo que o Palito):
+    "NÃO FALE IGUAL AO PALITO!",
 ]
 
 

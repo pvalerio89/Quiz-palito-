@@ -2001,6 +2001,36 @@
         "origem": "github-actions"
       }
     },
+    "videos/69-qual-e-maior": {
+      "titulo": "QUAL É MAIOR? 🆚 40 DUELOS que enganam até adulto: quantos você acerta? | Quiz Palito",
+      "youtube": {
+        "status": "publicado",
+        "id": "YFCU9BS-hzw",
+        "url": "https://youtu.be/YFCU9BS-hzw",
+        "data": "2026-12-26",
+        "origem": "github-actions",
+        "sha256": "a3d849a18b326b20ab5903350a4205e8e080052b5e1b230443357463123c1f38",
+        "no_ar_em": "2026-12-27T21:00:00Z"
+      },
+      "tiktok": {
+        "status": "pendente"
+      }
+    },
+    "shorts/duelo-1": {
+      "titulo": "QUAL É MAIOR? 🆚 A 3ª engana todo mundo! #shorts",
+      "youtube": {
+        "status": "publicado",
+        "id": "yrllZ3bhwmg",
+        "url": "https://youtu.be/yrllZ3bhwmg",
+        "data": "2026-12-26",
+        "origem": "github-actions",
+        "sha256": "d9f255fa3bf19acbd3d767dfffd7469184fad715002b505ec6f995a110a012d5",
+        "no_ar_em": "2026-12-27T23:30:00Z"
+      },
+      "tiktok": {
+        "status": "pendente"
+      }
+    },
     "videos/49-grammar-travel": {
       "youtube": {
         "status": "publicado",

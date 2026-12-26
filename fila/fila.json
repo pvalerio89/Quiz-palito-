@@ -1129,6 +1129,28 @@
       "video": "videos/69-qual-e-maior",
       "short": "shorts/duelo-1",
       "titulo": "QUAL É MAIOR? 🆚 40 DUELOS que enganam até adulto: quantos você acerta? | Quiz Palito"
+    },
+    {
+      "id": "2026-12-25-quiz-ano-novo",
+      "referencia": "",
+      "tema": "QUIZ DE ANO NOVO (tema do momento, próprio: fila vazia, Patrick 20/12 pediu temas que bombem, dificuldade média; sai antes da virada)",
+      "status": "pronto",
+      "prioridade": 1,
+      "obs": "FEITO (2026-12-25): vídeo 70, 40 perguntas em 4 partes (tradições, calendário, fogos e festa, mundo na virada), estilo CONTAGEM PARA A MEIA-NOITE novo (céu com fogos no fundo, painel da pergunta com emoji, 3 cartões A/B/C lado a lado, relógio cujo ponteiro corre até o 12, topo 'FALTAM N PARA A VIRADA'; nada por cima). Certa A13/B13/C14. Música Wallpaper, voz nova. Short ano-novo-1 (4 perguntas do longo, alternativas empilhadas, chamada A ÚLTIMA É MUITO DIFÍCIL!, música Fluffing a Duck). Miniatura do Flow pendente (youtube/prompt-flow.txt); reserva por código.",
+      "video": "videos/70-quiz-ano-novo",
+      "short": "shorts/ano-novo-1",
+      "titulo": "QUIZ DE ANO NOVO 🎆 40 Perguntas até a virada: quantas você acerta? | Quiz Palito"
+    },
+    {
+      "id": "2026-12-25-nao-fale-o-mesmo",
+      "referencia": "",
+      "tema": "NÃO FALE O MESMO QUE O PALITO (pedido do Patrick 25/12: 'Faz vídeo nao fale o mesmo que o palito')",
+      "status": "pronto",
+      "prioridade": 1,
+      "obs": "FEITO (2026-12-25): vídeo 71, 44 rodadas em 4 partes (aquecimento: o Palito fala 1 palavra; duas palavras; três palavras; modo rápido 3 palavras em 3 s). Tema na tela, a pessoa fala em voz alta, o balão do Palito abre com as respostas mais comuns; falou igual = sem ponto. Estilo GIBI / BALÃO DE FALA novo (raios + retícula, cartas '?' que giram; nada por cima). Música Carefree, voz nova, pedido de like novo animado (PR 113). Short nao-fale-1 (4 rodadas do longo: 1, 2, 3 e 3 rápida; chamada NÃO FALE IGUAL AO PALITO!, música Sneaky Snitch). Miniatura do Flow pendente (youtube/prompt-flow.txt); reserva por código.",
+      "video": "videos/71-nao-fale-o-mesmo",
+      "short": "shorts/nao-fale-1",
+      "titulo": "NÃO FALE O MESMO QUE O PALITO! 🤐 44 rodadas: você consegue fugir? | Quiz Palito"
     }
   ]
 }

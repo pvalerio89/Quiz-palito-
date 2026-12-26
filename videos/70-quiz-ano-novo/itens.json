@@ -1,0 +1,659 @@
+[
+ {
+  "n": 1,
+  "parte": 1,
+  "parte_nome": "TRADIÇÕES",
+  "emoji": "1f457",
+  "pergunta": "QUAL COR DE ROUPA É A MAIS TRADICIONAL NO RÉVEILLON DO BRASIL?",
+  "opcoes": [
+   "BRANCA",
+   "PRETA",
+   "ROXA"
+  ],
+  "certo": 0,
+  "fala_q": "Pra começar: qual é a cor de roupa mais tradicional no Réveillon do Brasil?",
+  "fala_r": "Branca! A cor da paz pro ano novo. Começou bem?",
+  "count": 5.0
+ },
+ {
+  "n": 2,
+  "parte": 1,
+  "parte_nome": "TRADIÇÕES",
+  "emoji": "1f347",
+  "pergunta": "NA ESPANHA, QUANTAS UVAS SE COME NA VIRADA?",
+  "opcoes": [
+   "7",
+   "12",
+   "20"
+  ],
+  "certo": 1,
+  "fala_q": "Na Espanha, quantas uvas as pessoas comem na virada?",
+  "fala_r": "Doze! Uma uva em cada badalada do relógio.",
+  "count": 5.0
+ },
+ {
+  "n": 3,
+  "parte": 1,
+  "parte_nome": "TRADIÇÕES",
+  "emoji": "1f30a",
+  "pergunta": "QUANTAS ONDAS MUITA GENTE PULA NA PRAIA NA VIRADA?",
+  "opcoes": [
+   "3",
+   "10",
+   "7"
+  ],
+  "certo": 2,
+  "fala_q": "No Brasil, quantas ondas muita gente pula na praia na virada?",
+  "fala_r": "Sete ondas! Uma pra cada pedido.",
+  "count": 5.0
+ },
+ {
+  "n": 4,
+  "parte": 1,
+  "parte_nome": "TRADIÇÕES",
+  "emoji": "1f386",
+  "pergunta": "EM QUAL CIDADE FICA A PRAIA DE COPACABANA, DA FESTA MAIS FAMOSA DO BRASIL?",
+  "opcoes": [
+   "SALVADOR",
+   "RIO DE JANEIRO",
+   "FORTALEZA"
+  ],
+  "certo": 1,
+  "fala_q": "A festa de Réveillon mais famosa do Brasil é na praia de Copacabana. Em qual cidade ela fica?",
+  "fala_r": "No Rio de Janeiro! Os fogos de Copacabana passam até na TV de fora.",
+  "count": 7.0
+ },
+ {
+  "n": 5,
+  "parte": 1,
+  "parte_nome": "TRADIÇÕES",
+  "emoji": "1f5fd",
+  "pergunta": "EM NOVA YORK, O QUE DESCE NUM MASTRO NA CONTAGEM REGRESSIVA?",
+  "opcoes": [
+   "UMA BOLA BRILHANTE",
+   "UM SINO",
+   "UMA ESTRELA"
+  ],
+  "certo": 0,
+  "fala_q": "Em Nova York, o que desce num mastro durante a contagem regressiva?",
+  "fala_r": "Uma bola brilhante! Ela desce na praça Times Square nos últimos segundos.",
+  "count": 7.0
+ },
+ {
+  "n": 6,
+  "parte": 1,
+  "parte_nome": "TRADIÇÕES",
+  "emoji": "1f3c3",
+  "pergunta": "QUAL CORRIDA FAMOSA ACONTECE EM SÃO PAULO NO DIA 31 DE DEZEMBRO?",
+  "opcoes": [
+   "VOLTA DA PAMPULHA",
+   "CORRIDA DO SOL",
+   "SÃO SILVESTRE"
+  ],
+  "certo": 2,
+  "fala_q": "Qual corrida famosa acontece em São Paulo todo dia trinta e um de dezembro?",
+  "fala_r": "A São Silvestre! Ela corre pelas ruas de São Paulo há mais de cem anos. Caiu?",
+  "count": 7.0,
+  "aviso": "TEM PEGADINHA!"
+ },
+ {
+  "n": 7,
+  "parte": 1,
+  "parte_nome": "TRADIÇÕES",
+  "emoji": "1f45b",
+  "pergunta": "QUAL FRUTA TEM SEMENTES QUE MUITA GENTE GUARDA NA CARTEIRA PRA TER DINHEIRO?",
+  "opcoes": [
+   "MELANCIA",
+   "UVA",
+   "ROMÃ"
+  ],
+  "certo": 2,
+  "fala_q": "Qual fruta tem sementes que muita gente guarda na carteira pra ter dinheiro no ano novo?",
+  "fala_r": "A romã! Guardar as sementinhas é simpatia pra ter dinheiro.",
+  "count": 7.0
+ },
+ {
+  "n": 8,
+  "parte": 1,
+  "parte_nome": "TRADIÇÕES",
+  "emoji": "1f3f4-e0067-e0062-e0073-e0063-e0074-e007f",
+  "pergunta": "A FESTA DE ANO NOVO DA ESCÓCIA TEM UM NOME PRÓPRIO. QUAL?",
+  "opcoes": [
+   "HOGMANAY",
+   "HALLOWEEN",
+   "OKTOBERFEST"
+  ],
+  "certo": 0,
+  "fala_q": "Na Escócia, a festa de Ano Novo tem um nome só dela. Qual é?",
+  "fala_r": "Hogmanay! Halloween e Oktoberfest são outras festas.",
+  "count": 7.0
+ },
+ {
+  "n": 9,
+  "parte": 1,
+  "parte_nome": "TRADIÇÕES",
+  "emoji": "1f514",
+  "pergunta": "NO JAPÃO, QUANTAS VEZES OS TEMPLOS TOCAM O SINO NA VIRADA?",
+  "opcoes": [
+   "12",
+   "108",
+   "365"
+  ],
+  "certo": 1,
+  "fala_q": "No Japão, quantas vezes os templos tocam o sino na virada do ano?",
+  "fala_r": "Cento e oito vezes! É uma tradição bem antiga dos templos budistas. Se acertou, é fera!",
+  "count": 7.0,
+  "suspense": true,
+  "aviso": "ESSA É DIFÍCIL!"
+ },
+ {
+  "n": 10,
+  "parte": 1,
+  "parte_nome": "TRADIÇÕES",
+  "emoji": "1f410",
+  "pergunta": "O ANO NOVO CHINÊS DE 2027 VAI SER O ANO DE QUAL ANIMAL?",
+  "opcoes": [
+   "CABRA",
+   "DRAGÃO",
+   "CAVALO"
+  ],
+  "certo": 0,
+  "fala_q": "Última das tradições: o Ano Novo Chinês de dois mil e vinte e sete vai ser o ano de qual animal?",
+  "fala_r": "Da cabra! Dois mil e vinte e seis foi o ano do cavalo.",
+  "count": 7.0,
+  "suspense": true
+ },
+ {
+  "n": 11,
+  "parte": 2,
+  "parte_nome": "CALENDÁRIO",
+  "emoji": "1f4c5",
+  "pergunta": "QUANTOS MESES DO ANO TÊM 31 DIAS?",
+  "opcoes": [
+   "6",
+   "5",
+   "7"
+  ],
+  "certo": 2,
+  "fala_q": "Quantos meses do ano têm trinta e um dias?",
+  "fala_r": "Sete! Janeiro, março, maio, julho, agosto, outubro e dezembro.",
+  "count": 7.0
+ },
+ {
+  "n": 12,
+  "parte": 2,
+  "parte_nome": "CALENDÁRIO",
+  "emoji": "1f4c6",
+  "pergunta": "QUANTOS DIAS VAI TER O ANO DE 2027?",
+  "opcoes": [
+   "366",
+   "365",
+   "364"
+  ],
+  "certo": 1,
+  "fala_q": "Quantos dias vai ter o ano de dois mil e vinte e sete?",
+  "fala_r": "Trezentos e sessenta e cinco! Dois mil e vinte e sete não é bissexto.",
+  "count": 7.0
+ },
+ {
+  "n": 13,
+  "parte": 2,
+  "parte_nome": "CALENDÁRIO",
+  "emoji": "1f438",
+  "pergunta": "QUAL É O PRÓXIMO ANO BISSEXTO?",
+  "opcoes": [
+   "2028",
+   "2027",
+   "2030"
+  ],
+  "certo": 0,
+  "fala_q": "E qual é o próximo ano bissexto, aquele com vinte e nove de fevereiro?",
+  "fala_r": "Dois mil e vinte e oito! Vem a cada quatro anos.",
+  "count": 7.0
+ },
+ {
+  "n": 14,
+  "parte": 2,
+  "parte_nome": "CALENDÁRIO",
+  "emoji": "1f5d3",
+  "pergunta": "QUANTAS SEMANAS TEM UM ANO, MAIS OU MENOS?",
+  "opcoes": [
+   "48",
+   "60",
+   "52"
+  ],
+  "certo": 2,
+  "fala_q": "Quantas semanas tem um ano, mais ou menos?",
+  "fala_r": "Cinquenta e duas! E sobra mais um dia.",
+  "count": 7.0
+ },
+ {
+  "n": 15,
+  "parte": 2,
+  "parte_nome": "CALENDÁRIO",
+  "emoji": "23f0",
+  "pergunta": "QUANTAS HORAS TEM UM ANO DE 365 DIAS?",
+  "opcoes": [
+   "6.500",
+   "8.760",
+   "10.000"
+  ],
+  "certo": 1,
+  "fala_q": "Faz a conta rápido: quantas horas tem um ano de trezentos e sessenta e cinco dias?",
+  "fala_r": "Oito mil, setecentos e sessenta horas!",
+  "count": 7.0,
+  "dica": "24 HORAS x 365 DIAS"
+ },
+ {
+  "n": 16,
+  "parte": 2,
+  "parte_nome": "CALENDÁRIO",
+  "emoji": "1f3db",
+  "pergunta": "DEZEMBRO VEM DA PALAVRA LATINA \"DECEM\". O QUE ELA QUER DIZER?",
+  "opcoes": [
+   "DEZ",
+   "DOZE",
+   "FRIO"
+  ],
+  "certo": 0,
+  "fala_q": "Dezembro vem da palavra latina décem. O que ela quer dizer?",
+  "fala_r": "Dez! No calendário romano antigo, dezembro era o décimo mês. Caiu nessa?",
+  "count": 7.0,
+  "aviso": "TEM PEGADINHA!"
+ },
+ {
+  "n": 17,
+  "parte": 2,
+  "parte_nome": "CALENDÁRIO",
+  "emoji": "1f30d",
+  "pergunta": "UM ANO É O TEMPO QUE A TERRA LEVA PARA...",
+  "opcoes": [
+   "GIRAR UMA VEZ",
+   "A LUA DAR UMA VOLTA",
+   "DAR UMA VOLTA NO SOL"
+  ],
+  "certo": 2,
+  "fala_q": "Um ano é o tempo que a Terra leva para fazer o quê?",
+  "fala_r": "Dar uma volta inteira no Sol! Girar uma vez em si mesma é um dia.",
+  "count": 7.0
+ },
+ {
+  "n": 18,
+  "parte": 2,
+  "parte_nome": "CALENDÁRIO",
+  "emoji": "26ea",
+  "pergunta": "O CALENDÁRIO QUE A GENTE USA TEM NOME DE UM PAPA. QUAL É?",
+  "opcoes": [
+   "JULIANO",
+   "GREGORIANO",
+   "ROMANO"
+  ],
+  "certo": 1,
+  "fala_q": "O calendário que a gente usa tem o nome de um papa. Qual é?",
+  "fala_r": "Gregoriano! Do papa Gregório. O juliano era o de Júlio César.",
+  "count": 7.0
+ },
+ {
+  "n": 19,
+  "parte": 2,
+  "parte_nome": "CALENDÁRIO",
+  "emoji": "1f4cc",
+  "pergunta": "1º DE JANEIRO DE 2027 VAI CAIR EM QUE DIA DA SEMANA?",
+  "opcoes": [
+   "QUINTA-FEIRA",
+   "SEXTA-FEIRA",
+   "SÁBADO"
+  ],
+  "certo": 1,
+  "fala_q": "Primeiro de janeiro de dois mil e vinte e sete vai cair em que dia da semana?",
+  "fala_r": "Sexta-feira! Em dois mil e vinte e seis caiu numa quinta.",
+  "count": 7.0,
+  "dica": "2026 COMEÇOU NUMA QUINTA"
+ },
+ {
+  "n": 20,
+  "parte": 2,
+  "parte_nome": "CALENDÁRIO",
+  "emoji": "231b",
+  "pergunta": "QUANTOS MINUTOS TEM UM DIA?",
+  "opcoes": [
+   "1.000",
+   "2.400",
+   "1.440"
+  ],
+  "certo": 2,
+  "fala_q": "Última do calendário: quantos minutos tem um dia?",
+  "fala_r": "Mil, quatrocentos e quarenta! Vinte e quatro vezes sessenta.",
+  "count": 7.0,
+  "suspense": true
+ },
+ {
+  "n": 21,
+  "parte": 3,
+  "parte_nome": "FOGOS E FESTA",
+  "emoji": "26a1",
+  "pergunta": "NOS FOGOS, O QUE CHEGA PRIMEIRO ATÉ VOCÊ?",
+  "opcoes": [
+   "A LUZ",
+   "O BARULHO",
+   "OS DOIS JUNTOS"
+  ],
+  "certo": 0,
+  "fala_q": "Nos fogos de artifício, o que chega primeiro até você?",
+  "fala_r": "A luz! O som anda bem mais devagar que a luz.",
+  "count": 7.0
+ },
+ {
+  "n": 22,
+  "parte": 3,
+  "parte_nome": "FOGOS E FESTA",
+  "emoji": "1f9e8",
+  "pergunta": "QUAL PAÍS INVENTOU OS FOGOS DE ARTIFÍCIO?",
+  "opcoes": [
+   "ITÁLIA",
+   "EGITO",
+   "CHINA"
+  ],
+  "certo": 2,
+  "fala_q": "Qual país inventou os fogos de artifício?",
+  "fala_r": "A China! Foi lá que inventaram a pólvora.",
+  "count": 7.0
+ },
+ {
+  "n": 23,
+  "parte": 3,
+  "parte_nome": "FOGOS E FESTA",
+  "emoji": "1f535",
+  "pergunta": "QUAL COR DE FOGO DE ARTIFÍCIO É A MAIS DIFÍCIL DE FAZER?",
+  "opcoes": [
+   "VERMELHO",
+   "AZUL",
+   "AMARELO"
+  ],
+  "certo": 1,
+  "fala_q": "Qual cor de fogo de artifício é a mais difícil de fazer?",
+  "fala_r": "O azul! A química do azul se apaga se esquentar demais. Essa engana muita gente!",
+  "count": 7.0,
+  "aviso": "ESSA ENGANA!"
+ },
+ {
+  "n": 24,
+  "parte": 3,
+  "parte_nome": "FOGOS E FESTA",
+  "emoji": "1f9c2",
+  "pergunta": "O SAL DE COZINHA TEM SÓDIO. QUE COR ELE DÁ NO FOGO?",
+  "opcoes": [
+   "AMARELO",
+   "VERDE",
+   "ROXO"
+  ],
+  "certo": 0,
+  "fala_q": "O sal de cozinha tem sódio. Que cor o sódio dá no fogo?",
+  "fala_r": "Amarelo! É por isso que tem fogos dourados.",
+  "count": 7.0
+ },
+ {
+  "n": 25,
+  "parte": 3,
+  "parte_nome": "FOGOS E FESTA",
+  "emoji": "1f37e",
+  "pergunta": "AS BOLHINHAS DO ESPUMANTE SÃO DE QUAL GÁS?",
+  "opcoes": [
+   "OXIGÊNIO",
+   "HÉLIO",
+   "GÁS CARBÔNICO"
+  ],
+  "certo": 2,
+  "fala_q": "As bolhinhas do espumante da virada são de qual gás?",
+  "fala_r": "Gás carbônico! O mesmo do refrigerante.",
+  "count": 7.0
+ },
+ {
+  "n": 26,
+  "parte": 3,
+  "parte_nome": "FOGOS E FESTA",
+  "emoji": "1f942",
+  "pergunta": "A CHAMPANHE TEM O NOME DE UMA REGIÃO DE QUAL PAÍS?",
+  "opcoes": [
+   "ITÁLIA",
+   "FRANÇA",
+   "PORTUGAL"
+  ],
+  "certo": 1,
+  "fala_q": "A champanhe tem o nome de uma região de qual país?",
+  "fala_r": "Da França! Champanhe é uma região francesa.",
+  "count": 7.0
+ },
+ {
+  "n": 27,
+  "parte": 3,
+  "parte_nome": "FOGOS E FESTA",
+  "emoji": "1f415",
+  "pergunta": "POR QUE MUITOS CACHORROS TÊM MEDO DOS FOGOS?",
+  "opcoes": [
+   "NÃO GOSTAM DE LUZ",
+   "SENTEM FRIO",
+   "ESCUTAM MUITO MAIS QUE NÓS"
+  ],
+  "certo": 2,
+  "fala_q": "Por que muitos cachorros têm medo dos fogos?",
+  "fala_r": "Porque eles escutam muito mais que a gente! Pra eles o estouro é bem mais alto.",
+  "count": 7.0
+ },
+ {
+  "n": 28,
+  "parte": 3,
+  "parte_nome": "FOGOS E FESTA",
+  "emoji": "1f50a",
+  "pergunta": "O SOM ANDA MAIS OU MENOS QUANTOS METROS POR SEGUNDO NO AR?",
+  "opcoes": [
+   "340",
+   "34",
+   "3.400"
+  ],
+  "certo": 0,
+  "fala_q": "O som anda mais ou menos quantos metros por segundo no ar?",
+  "fala_r": "Trezentos e quarenta! Rápido, mas a luz é muito, muito mais.",
+  "count": 7.0,
+  "aviso": "ESSA É DIFÍCIL!"
+ },
+ {
+  "n": 29,
+  "parte": 3,
+  "parte_nome": "FOGOS E FESTA",
+  "emoji": "1f963",
+  "pergunta": "NA CEIA, MUITA GENTE COME LENTILHA PRA ATRAIR O QUÊ?",
+  "opcoes": [
+   "AMOR",
+   "DINHEIRO",
+   "CHUVA"
+  ],
+  "certo": 1,
+  "fala_q": "Na ceia da virada, muita gente come lentilha pra atrair o quê?",
+  "fala_r": "Dinheiro! Os grãozinhos lembram moedas.",
+  "count": 7.0
+ },
+ {
+  "n": 30,
+  "parte": 3,
+  "parte_nome": "FOGOS E FESTA",
+  "emoji": "1f465",
+  "pergunta": "MAIS OU MENOS QUANTAS PESSOAS VÃO À VIRADA EM COPACABANA?",
+  "opcoes": [
+   "2 MILHÕES",
+   "200 MIL",
+   "20 MILHÕES"
+  ],
+  "certo": 0,
+  "fala_q": "Última da festa: mais ou menos quantas pessoas vão à virada na praia de Copacabana?",
+  "fala_r": "Uns dois milhões de pessoas! É uma das maiores festas do mundo.",
+  "count": 7.0,
+  "suspense": true
+ },
+ {
+  "n": 31,
+  "parte": 4,
+  "parte_nome": "MUNDO NA VIRADA",
+  "emoji": "1f3dd",
+  "pergunta": "QUAL PAÍS ESTÁ ENTRE OS PRIMEIROS A CHEGAR NO ANO NOVO?",
+  "opcoes": [
+   "PORTUGAL",
+   "KIRIBATI",
+   "MÉXICO"
+  ],
+  "certo": 1,
+  "fala_q": "Qual país está entre os primeiros do mundo a chegar no ano novo?",
+  "fala_r": "Kiribati! Umas ilhas no meio do oceano Pacífico.",
+  "count": 7.0
+ },
+ {
+  "n": 32,
+  "parte": 4,
+  "parte_nome": "MUNDO NA VIRADA",
+  "emoji": "1f1f5-1f1f9",
+  "pergunta": "QUANDO DÁ MEIA-NOITE EM BRASÍLIA, QUE HORAS SÃO EM PORTUGAL?",
+  "opcoes": [
+   "9 DA NOITE",
+   "MEIA-NOITE",
+   "3 DA MANHÃ"
+  ],
+  "certo": 2,
+  "fala_q": "Quando dá meia-noite em Brasília, que horas são em Portugal?",
+  "fala_r": "Três da manhã! Lá o ano novo chega três horas antes.",
+  "count": 7.0
+ },
+ {
+  "n": 33,
+  "parte": 4,
+  "parte_nome": "MUNDO NA VIRADA",
+  "emoji": "1f998",
+  "pergunta": "EM QUAL PAÍS FICA SYDNEY, UMA DAS PRIMEIRAS CIDADES GRANDES A SOLTAR OS FOGOS?",
+  "opcoes": [
+   "AUSTRÁLIA",
+   "CANADÁ",
+   "INGLATERRA"
+  ],
+  "certo": 0,
+  "fala_q": "Em qual país fica Sydney, uma das primeiras cidades grandes a soltar os fogos?",
+  "fala_r": "Na Austrália! Os fogos na ponte de Sydney são famosos.",
+  "count": 7.0
+ },
+ {
+  "n": 34,
+  "parte": 4,
+  "parte_nome": "MUNDO NA VIRADA",
+  "emoji": "1f37d",
+  "pergunta": "NA DINAMARCA, O QUE AS PESSOAS JOGAM NA PORTA DOS AMIGOS?",
+  "opcoes": [
+   "OVOS",
+   "PRATOS VELHOS",
+   "FLORES"
+  ],
+  "certo": 1,
+  "fala_q": "Na Dinamarca, o que as pessoas jogam na porta dos amigos no ano novo?",
+  "fala_r": "Pratos velhos! Quanto mais caco na porta, mais amigos.",
+  "count": 7.0,
+  "aviso": "ESSA É ESTRANHA!"
+ },
+ {
+  "n": 35,
+  "parte": 4,
+  "parte_nome": "MUNDO NA VIRADA",
+  "emoji": "1f9f3",
+  "pergunta": "EM VÁRIOS PAÍSES, GENTE DÁ UMA VOLTA NA RUA COM UMA... PRA VIAJAR NO ANO NOVO",
+  "opcoes": [
+   "PANELA",
+   "VASSOURA",
+   "MALA"
+  ],
+  "certo": 2,
+  "fala_q": "Em vários países, tem gente que dá uma volta na rua com um objeto pra viajar mais no ano novo. Qual?",
+  "fala_r": "Uma mala! Simpatia pra viajar bastante.",
+  "count": 7.0
+ },
+ {
+  "n": 36,
+  "parte": 4,
+  "parte_nome": "MUNDO NA VIRADA",
+  "emoji": "1f570",
+  "pergunta": "O BIG BEN, RELÓGIO QUE TOCA NA VIRADA, FICA EM QUAL CIDADE?",
+  "opcoes": [
+   "LONDRES",
+   "PARIS",
+   "ROMA"
+  ],
+  "certo": 0,
+  "fala_q": "O Big Ben, o relógio que toca na virada, fica em qual cidade?",
+  "fala_r": "Londres! Na Inglaterra.",
+  "count": 7.0
+ },
+ {
+  "n": 37,
+  "parte": 4,
+  "parte_nome": "MUNDO NA VIRADA",
+  "emoji": "1f1e7-1f1f7",
+  "pergunta": "QUANTOS FUSOS HORÁRIOS O BRASIL TEM?",
+  "opcoes": [
+   "1",
+   "2",
+   "4"
+  ],
+  "certo": 2,
+  "fala_q": "Quantos fusos horários o Brasil tem?",
+  "fala_r": "Quatro! De Fernando de Noronha até o Acre. Muita gente erra!",
+  "count": 7.0,
+  "aviso": "TEM PEGADINHA!"
+ },
+ {
+  "n": 38,
+  "parte": 4,
+  "parte_nome": "MUNDO NA VIRADA",
+  "emoji": "2744",
+  "pergunta": "NO RÉVEILLON É VERÃO NO BRASIL. E NO CANADÁ, QUE ESTAÇÃO É?",
+  "opcoes": [
+   "PRIMAVERA",
+   "INVERNO",
+   "VERÃO"
+  ],
+  "certo": 1,
+  "fala_q": "No Réveillon é verão aqui no Brasil. E no Canadá, que estação é?",
+  "fala_r": "Inverno! Lá a virada é com neve.",
+  "count": 7.0
+ },
+ {
+  "n": 39,
+  "parte": 4,
+  "parte_nome": "MUNDO NA VIRADA",
+  "emoji": "1f5fa",
+  "pergunta": "QUAL PAÍS TEM MAIS FUSOS HORÁRIOS, CONTANDO SUAS ILHAS?",
+  "opcoes": [
+   "FRANÇA",
+   "RÚSSIA",
+   "ESTADOS UNIDOS"
+  ],
+  "certo": 0,
+  "fala_q": "Qual país tem mais fusos horários, contando as ilhas que ele tem pelo mundo?",
+  "fala_r": "A França! Com as ilhas pelo mundo, são doze fusos.",
+  "count": 7.0,
+  "suspense": true,
+  "aviso": "ESSA É DIFÍCIL!"
+ },
+ {
+  "n": 40,
+  "parte": 4,
+  "parte_nome": "MUNDO NA VIRADA",
+  "emoji": "1f30f",
+  "pergunta": "DO PRIMEIRO AO ÚLTIMO LUGAR, A VIRADA DO ANO DURA QUANTAS HORAS NO MUNDO?",
+  "opcoes": [
+   "12 HORAS",
+   "24 HORAS",
+   "26 HORAS"
+  ],
+  "certo": 2,
+  "fala_q": "Do primeiro ao último lugar do mundo, a virada do ano leva quantas horas pra acontecer?",
+  "fala_r": "Vinte e seis horas! Por causa dos fusos das ilhas do Pacífico, passa de um dia inteiro.",
+  "count": 9.0,
+  "suspense": true,
+  "final": true
+ }
+]
