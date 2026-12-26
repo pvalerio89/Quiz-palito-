@@ -2015,6 +2015,21 @@
       "tiktok": {
         "status": "pendente"
       }
+    },
+    "shorts/duelo-1": {
+      "titulo": "QUAL É MAIOR? 🆚 A 3ª engana todo mundo! #shorts",
+      "youtube": {
+        "status": "publicado",
+        "id": "yrllZ3bhwmg",
+        "url": "https://youtu.be/yrllZ3bhwmg",
+        "data": "2026-12-26",
+        "origem": "github-actions",
+        "sha256": "d9f255fa3bf19acbd3d767dfffd7469184fad715002b505ec6f995a110a012d5",
+        "no_ar_em": "2026-12-27T23:30:00Z"
+      },
+      "tiktok": {
+        "status": "pendente"
+      }
     }
   }
 }
