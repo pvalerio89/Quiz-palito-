@@ -2000,6 +2000,21 @@
         "data": "2026-12-25",
         "origem": "github-actions"
       }
+    },
+    "videos/69-qual-e-maior": {
+      "titulo": "QUAL É MAIOR? 🆚 40 DUELOS que enganam até adulto: quantos você acerta? | Quiz Palito",
+      "youtube": {
+        "status": "publicado",
+        "id": "YFCU9BS-hzw",
+        "url": "https://youtu.be/YFCU9BS-hzw",
+        "data": "2026-12-26",
+        "origem": "github-actions",
+        "sha256": "a3d849a18b326b20ab5903350a4205e8e080052b5e1b230443357463123c1f38",
+        "no_ar_em": "2026-12-27T21:00:00Z"
+      },
+      "tiktok": {
+        "status": "pendente"
+      }
     }
   }
 }
