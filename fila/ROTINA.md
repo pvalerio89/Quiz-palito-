@@ -25,6 +25,19 @@ de Brasília (pico do canal no Studio: 18h–21h todo dia). O workflow **Publica
 (longo no horário de `HORARIOS`, Short `SHORT_DEPOIS` mais tarde, em `automacao/fila.py`). Esta rotina só deixa itens prontos.
 (Antes, de 13/11 a 17/11, eram 3 longos + 3 Shorts por dia, e os vídeos novos pararam de ser distribuídos: ver "NOVO RITMO".)
 
+## MUDANÇAS DA ANÁLISE DE 27/12 (Patrick aprovou em 2026-12-27 — vale mais que tudo abaixo)
+
+Fonte: `estatisticas/analise-2026-12-27.md`. Os Shorts de dezembro dão ~1.000 views, mas os longos ficam em 3–182
+views e 14–30% assistido; os longos perdem 30–45% do público no 1º minuto.
+1. **1ª pergunta na tela em até 10 s** do começo do longo (contando intro, saudação, gancho e transição). Nada de
+   apresentação, regras ou pedido de inscrição antes dela; se precisar explicar o jogo, explique em 1 frase por cima
+   da 1ª pergunta. Confira na prévia o tempo da 1ª pergunta e anote no PR.
+2. **Formatos de grade/repetição só no Short** (ache o emoji diferente, música por emojis, letra a letra): no longo
+   caíram para 8–13% na metade. O longo usa formato com **níveis que sobem** (fácil → médio → difícil → impossível,
+   com tela de nível) e uma **virada no meio** (rodada bônus, regra nova ou "agora vale o dobro").
+3. **Preferir geografia/bandeiras/Brasil no longo** (seguram 35–78% até o fim): ex. bandeiras parecidas, país pelo
+   formato do mapa, capitais difíceis, estados. Em temas do momento, misturar perguntas desses assuntos.
+
 ## PLANO DE MONETIZAÇÃO (Patrick aprovou em 2026-11-20 — vale mais que tudo abaixo)
 
 Meta: 500 inscritos + 3.000 h de longos (hoje 82 e 133 h). Análise: `estatisticas/analise-2026-11-19.md`.
