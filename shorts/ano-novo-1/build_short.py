@@ -3,7 +3,7 @@
 Mesmo estilo CONTAGEM PARA A MEIA-NOITE do longo: céu de noite com fogos no fundo, painel da pergunta (emoji num
 círculo dourado + texto), 3 alternativas douradas empilhadas e o relógio cujo ponteiro corre até o 12.
 Na resposta a certa fica verde e as outras apagam (nada por cima, Patrick 2026-12-20). 4 perguntas do longo.
-Sem abertura: a 1ª imagem já é a pergunta. Transição SPLASH. Voz nova (automacao/voz.py). Fala final curta.
+Sem abertura: a 1ª imagem já é a pergunta. Transição SPLASH. Voz nova (automacao/voz.py). Termina na última resposta (sem despedida, 28/12).
 Uso: py -3 build_short.py            (gera vozes que faltam e monta o Short)
      py -3 build_short.py --previa   (prancha com quadros para conferir)
 """
@@ -257,10 +257,7 @@ def main():
         for f in resposta_frames(k, s.duracao(a) + 0.9):
             tl.frame(f)
             ultimo = f
-    tl.sound(sfx["whoosh"])
-    tl.sound(A("final.mp3"), at=tl.t + 0.2, voz=True)
-    for f in final_frames(s.duracao(A("final.mp3")) + 0.4):
-        tl.frame(f)
+    # 28/12: termina na última resposta, sem tela de despedida (o Short "dá a volta"; análise 28/12)
     tl.close()
     s.mixar(tl, video, MUSICA, SAIDA)
     print(f"OK {SAIDA} ({tl.t:.1f}s)")

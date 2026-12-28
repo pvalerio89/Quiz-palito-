@@ -341,10 +341,7 @@ def main():
         for f in resposta_frames(k, p, s.duracao(a) + 0.7):
             tl.frame(f)
             ultimo = f
-    tl.sound(sfx["whoosh"])
-    tl.sound(A("final.mp3"), at=tl.t + 0.2, voz=True)
-    for f in final_frames(s.duracao(A("final.mp3")) + 0.7):
-        tl.frame(f)
+    # 28/12 (Patrick aprovou): termina na última resposta, sem tela de despedida, para o Short "dar a volta"
     tl.close()
     saida = os.path.join(CFG["here"], f"short-{CFG['nome']}.mp4")
     s.mixar(tl, video, CFG["musica"], saida)

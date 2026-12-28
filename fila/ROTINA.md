@@ -37,6 +37,10 @@ views e 14–30% assistido; os longos perdem 30–45% do público no 1º minuto.
    com tela de nível) e uma **virada no meio** (rodada bônus, regra nova ou "agora vale o dobro").
 3. **Preferir geografia/bandeiras/Brasil no longo** (seguram 35–78% até o fim): ex. bandeiras parecidas, país pelo
    formato do mapa, capitais difíceis, estados. Em temas do momento, misturar perguntas desses assuntos.
+4. **(28/12, Patrick aprovou; `estatisticas/analise-2026-12-28.md`) Short termina na ÚLTIMA RESPOSTA**: sem tela nem
+   fala de despedida ("comenta quantas acertou", "tem 40 no canal"...). Os Shorts caíam de ~50% para 9–35% no último
+   segundo; terminando na resposta o Short "dá a volta" (replay). `shorts/do_longo.py` já faz assim. A chamada para o
+   longo fica só na descrição. Os 2 longos de 25/12 (70 e 71) e os Shorts deles já foram cortados assim.
 
 ## PLANO DE MONETIZAÇÃO (Patrick aprovou em 2026-11-20 — vale mais que tudo abaixo)
 
@@ -175,7 +179,7 @@ copiar" (https://claude.ai/artifact/HpiLhDUBrcT8wjDEp8iUGJ). Regras:
      - **Primeiro minuto:** todo longo perde 25–50% nos primeiros 5%. A 1ª pergunta tem que ser fácil e
        aparecer já (intro rapidinha), e a fala do gancho diz quantas perguntas são e que fica difícil no fim.
      - **Short: 30 a 50 s, 4 ou 5 perguntas** (2026-11-17; antes 45–60 s), contagem 3 a 5 s, pergunta falada. O mais curto
-       (Bandeiras, 53 s) segurou mais. **Fala final de no máximo ~2 s** ("Comenta sua nota!"): hoje quase todos
+       (Bandeiras, 53 s) segurou mais. **Sem fala/tela final (28/12): termina na última resposta.** Antes: hoje quase todos
        perdem 30–40 pontos no último quarto e terminam com 4–15%, por causa da tela final longa.
        1ª pergunta fácil (Estados, Logos e Times perderam ~25% logo nos primeiros 10%).
    - **Vídeo longo com MAIS DE 8 MINUTOS** (vale de novo depois da monetização; hoje a retenção manda, ver NOVO RITMO) (regra do Patrick, 2026-11-09: a partir de 8 min o YouTube deixa pôr

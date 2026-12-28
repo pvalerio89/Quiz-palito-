@@ -3,7 +3,7 @@
 Mesmo estilo GIBI / BALÃO DE FALA do longo: fundo de raios + retícula, painel do tema em cima, balão de fala do
 Palito com as cartas viradas ("?") que giram e mostram o que ele falou. 4 rodadas do longo, cada uma com mais
 palavras (1, 2, 3, 3 rápida). Nada por cima da imagem (Patrick, 2026-12-20). Sem abertura: a 1ª imagem já é a
-rodada. Transição SPLASH. Voz nova (automacao/voz.py). Fala final curta.
+rodada. Transição SPLASH. Voz nova (automacao/voz.py). Termina na última resposta (sem despedida, 28/12).
 Uso: py -3 build_short.py            (gera vozes que faltam e monta o Short)
      py -3 build_short.py --previa   (prancha com quadros para conferir)
 """
@@ -238,10 +238,7 @@ def main():
         for f in resposta_frames(k, max(s.duracao(a) + 0.9, 0.35 * nps + 1.5)):
             tl.frame(f)
             ultimo = f
-    tl.sound(sfx["whoosh"])
-    tl.sound(A("final.mp3"), at=tl.t + 0.2, voz=True)
-    for f in final_frames(s.duracao(A("final.mp3")) + 0.4):
-        tl.frame(f)
+    # 28/12: termina na última resposta, sem tela de despedida (o Short "dá a volta"; análise 28/12)
     tl.close()
     s.mixar(tl, video, MUSICA, SAIDA)
     print(f"OK {SAIDA} ({tl.t:.1f}s)")
