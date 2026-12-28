@@ -10,8 +10,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(HERE)), "automacao"))
 from voz import falar
 
-INTRO = "Contagem regressiva ligada: chegou o Quiz de Ano Novo!"
-Q1 = "São quarenta perguntas, e as últimas são as mais difíceis! Conta seus pontos! "
+# 28/12: abertura curta para a 1ª pergunta chegar logo (análise 28/12: 1ª pergunta em até 10 s)
+INTRO = "Chegou o Quiz de Ano Novo! Conta seus pontos!"
+Q1 = ""
 CURTIR = "Antes da próxima, ajuda o Palito: se inscreva no canal e deixe seu like!"
 ESPERO = "Valeu! E vamos que a virada tá chegando!"  # agradecimento (Patrick 25/12 tirou o "vai lá, eu espero")
 PARTE = {2: "Parte dois: calendário! Agora tem conta!", 3: "Parte três: fogos e festa!",

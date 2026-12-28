@@ -10,9 +10,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(HERE)), "automacao"))
 from voz import falar
 
-INTRO = "Hoje o jogo é diferente: não fale o mesmo que o Palito!"
-Q1 = ("Funciona assim: eu falo um tema, e você fala uma palavra em voz alta antes do tempo acabar. "
-      "Se falar igual ao Palito, não ganha ponto! ")
+# 28/12: abertura curta para a 1ª pergunta chegar logo (análise 28/12: 1ª pergunta em até 10 s)
+INTRO = "Não fale o mesmo que o Palito!"
+Q1 = "Eu falo um tema, você fala uma palavra antes do tempo. Falou igual ao Palito, não ganha ponto! "
 PARTE = {2: "Parte dois! Agora o Palito fala duas palavras. Não pode falar nenhuma delas!",
          3: "Parte três! Agora são três palavras. Fica mais difícil fugir!",
          4: "Parte quatro: modo rápido! Três palavras e só três segundos pra pensar!"}
