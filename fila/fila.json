@@ -1165,6 +1165,17 @@
       "video": "videos/71-nao-fale-o-mesmo",
       "short": "shorts/nao-fale-1",
       "titulo": "NÃO FALE O MESMO QUE O PALITO! 🤐 44 rodadas: você consegue fugir? | Quiz Palito"
+    },
+    {
+      "id": "2026-12-29-volta-ao-mundo",
+      "referencia": "",
+      "tema": "VOLTA AO MUNDO EM 40 PERGUNTAS (tema próprio, fila vazia; análise 27/12: geografia/bandeiras/Brasil no longo, níveis que sobem e virada no meio)",
+      "status": "pronto",
+      "prioridade": 1,
+      "obs": "FEITO (2026-12-29): vídeo 72, 40 perguntas de geografia em 4 níveis (fácil, médio, difícil, impossível) com tela de nível e mapa da rota; VIRADA no meio: do nível 3 em diante cada acerto vale 2 pontos (máx. 60). Estilo AEROPORTO novo (céu de dia com nuvens, pergunta num cartão de embarque, alternativas num painel de partidas preto com letras amarelas, janelinha do avião com a contagem; nada por cima). Música Fluffing a Duck, voz nova. Short mundo-1 (1 pergunta de cada nível: Argentina, 26 estados, Camberra, Nepal; chamada SE ACERTAR 4, VOCÊ É FERA!, música Wallpaper, termina na última resposta). Miniatura do Flow pendente (youtube/prompt-flow.txt); reserva por código.",
+      "video": "videos/72-volta-ao-mundo",
+      "short": "shorts/mundo-1",
+      "titulo": "VOLTA AO MUNDO EM 40 PERGUNTAS ✈️ Geografia do fácil ao IMPOSSÍVEL: até onde você chega? | Quiz Palito"
     }
   ]
 }
