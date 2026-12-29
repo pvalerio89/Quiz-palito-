@@ -2060,6 +2060,21 @@
       "tiktok": {
         "status": "pendente"
       }
+    },
+    "videos/70-quiz-ano-novo": {
+      "titulo": "QUIZ DE ANO NOVO 🎆 40 Perguntas até a virada: quantas você acerta? | Quiz Palito",
+      "youtube": {
+        "status": "publicado",
+        "id": "8hvg-ZuPj2M",
+        "url": "https://youtu.be/8hvg-ZuPj2M",
+        "data": "2026-12-29",
+        "origem": "github-actions",
+        "sha256": "af37c4763b7d0bde8c25afbf81b25722c0827e49932c684a7ed25a29aeadd591",
+        "no_ar_em": "2026-12-29T21:00:00Z"
+      },
+      "tiktok": {
+        "status": "pendente"
+      }
     }
   }
 }
