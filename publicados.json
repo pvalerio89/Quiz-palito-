@@ -2075,6 +2075,21 @@
       "tiktok": {
         "status": "pendente"
       }
+    },
+    "shorts/ano-novo-1": {
+      "titulo": "QUIZ DE ANO NOVO 🎆 A última é muito difícil! #shorts",
+      "youtube": {
+        "status": "publicado",
+        "id": "ww22VEJ7T1k",
+        "url": "https://youtu.be/ww22VEJ7T1k",
+        "data": "2026-12-29",
+        "origem": "github-actions",
+        "sha256": "a21f2c9dd68bb82f1838aa3c03a04ed76ca64bfd429b88ad728e35d0920de181",
+        "no_ar_em": "2026-12-29T23:30:00Z"
+      },
+      "tiktok": {
+        "status": "pendente"
+      }
     }
   }
 }
