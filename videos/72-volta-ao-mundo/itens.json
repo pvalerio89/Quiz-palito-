@@ -1,0 +1,736 @@
+[
+ {
+  "n": 1,
+  "parte": 1,
+  "parte_nome": "FÁCIL",
+  "vale": 1,
+  "emoji": "1f1e7-1f1f7",
+  "bandeira": true,
+  "pergunta": "QUAL É A CAPITAL DO BRASIL?",
+  "opcoes": [
+   "RIO DE JANEIRO",
+   "BRASÍLIA",
+   "SÃO PAULO"
+  ],
+  "certo": 1,
+  "fala_q": "Decolando! Qual é a capital do Brasil?",
+  "fala_r": "Brasília! Ela virou capital em mil novecentos e sessenta. Começou bem?",
+  "count": 5.0
+ },
+ {
+  "n": 2,
+  "parte": 1,
+  "parte_nome": "FÁCIL",
+  "vale": 1,
+  "emoji": "1f1ef-1f1f5",
+  "bandeira": true,
+  "pergunta": "ESSA BANDEIRA É DE QUAL PAÍS?",
+  "opcoes": [
+   "JAPÃO",
+   "CHINA",
+   "COREIA DO SUL"
+  ],
+  "certo": 0,
+  "fala_q": "Primeira parada na Ásia: essa bandeira é de qual país?",
+  "fala_r": "Japão! A bola vermelha é o sol.",
+  "count": 5.0
+ },
+ {
+  "n": 3,
+  "parte": 1,
+  "parte_nome": "FÁCIL",
+  "vale": 1,
+  "emoji": "1f428",
+  "bandeira": false,
+  "pergunta": "O COALA VIVE SOLTO NA NATUREZA EM QUAL PAÍS?",
+  "opcoes": [
+   "ÁFRICA DO SUL",
+   "NOVA ZELÂNDIA",
+   "AUSTRÁLIA"
+  ],
+  "certo": 2,
+  "fala_q": "O coala vive solto na natureza em qual país?",
+  "fala_r": "Na Austrália! E ele passa quase o dia todo dormindo.",
+  "count": 5.0
+ },
+ {
+  "n": 4,
+  "parte": 1,
+  "parte_nome": "FÁCIL",
+  "vale": 1,
+  "emoji": "1f950",
+  "bandeira": false,
+  "pergunta": "A TORRE EIFFEL FICA EM QUAL CIDADE?",
+  "opcoes": [
+   "PARIS",
+   "LONDRES",
+   "ROMA"
+  ],
+  "certo": 0,
+  "fala_q": "Bora pra Europa: a Torre Eiffel fica em qual cidade?",
+  "fala_r": "Paris, na França!",
+  "count": 7.0
+ },
+ {
+  "n": 5,
+  "parte": 1,
+  "parte_nome": "FÁCIL",
+  "vale": 1,
+  "emoji": "1f30a",
+  "bandeira": false,
+  "pergunta": "QUAL É O MAIOR OCEANO DO MUNDO?",
+  "opcoes": [
+   "ATLÂNTICO",
+   "PACÍFICO",
+   "ÍNDICO"
+  ],
+  "certo": 1,
+  "fala_q": "Qual é o maior oceano do mundo?",
+  "fala_r": "O Pacífico! Ele é maior que todos os continentes juntos.",
+  "count": 7.0
+ },
+ {
+  "n": 6,
+  "parte": 1,
+  "parte_nome": "FÁCIL",
+  "vale": 1,
+  "emoji": "1f1e6-1f1f7",
+  "bandeira": true,
+  "pergunta": "QUAL VIZINHO DO BRASIL TEM ESSA BANDEIRA?",
+  "opcoes": [
+   "URUGUAI",
+   "PARAGUAI",
+   "ARGENTINA"
+  ],
+  "certo": 2,
+  "fala_q": "Aqui do lado: qual vizinho do Brasil tem essa bandeira?",
+  "fala_r": "Argentina! O Uruguai também tem um sol, mas com listras azuis e brancas. Caiu?",
+  "count": 7.0
+ },
+ {
+  "n": 7,
+  "parte": 1,
+  "parte_nome": "FÁCIL",
+  "vale": 1,
+  "emoji": "1f3d6",
+  "bandeira": false,
+  "pergunta": "A CIDADE DE SALVADOR FICA EM QUAL ESTADO?",
+  "opcoes": [
+   "BAHIA",
+   "PERNAMBUCO",
+   "SERGIPE"
+  ],
+  "certo": 0,
+  "fala_q": "Agora no Nordeste: a cidade de Salvador fica em qual estado?",
+  "fala_r": "Bahia! Salvador foi a primeira capital do Brasil.",
+  "count": 7.0
+ },
+ {
+  "n": 8,
+  "parte": 1,
+  "parte_nome": "FÁCIL",
+  "vale": 1,
+  "emoji": "1f42a",
+  "bandeira": false,
+  "pergunta": "O DESERTO DO SAARA FICA EM QUAL CONTINENTE?",
+  "opcoes": [
+   "ÁSIA",
+   "OCEANIA",
+   "ÁFRICA"
+  ],
+  "certo": 2,
+  "fala_q": "O deserto do Saara fica em qual continente?",
+  "fala_r": "Na África! É o maior deserto quente do mundo.",
+  "count": 7.0
+ },
+ {
+  "n": 9,
+  "parte": 1,
+  "parte_nome": "FÁCIL",
+  "vale": 1,
+  "emoji": "1f5fd",
+  "bandeira": false,
+  "pergunta": "A ESTÁTUA DA LIBERDADE FICA EM QUAL CIDADE?",
+  "opcoes": [
+   "WASHINGTON",
+   "NOVA YORK",
+   "LOS ANGELES"
+  ],
+  "certo": 1,
+  "fala_q": "A Estátua da Liberdade fica em qual cidade?",
+  "fala_r": "Nova York! Ela foi um presente da França.",
+  "count": 7.0
+ },
+ {
+  "n": 10,
+  "parte": 1,
+  "parte_nome": "FÁCIL",
+  "vale": 1,
+  "emoji": "1f97e",
+  "bandeira": false,
+  "pergunta": "QUAL PAÍS TEM FORMATO DE BOTA NO MAPA?",
+  "opcoes": [
+   "ESPANHA",
+   "ITÁLIA",
+   "GRÉCIA"
+  ],
+  "certo": 1,
+  "fala_q": "Última do fácil: qual país tem formato de bota no mapa?",
+  "fala_r": "A Itália! Fechou o nível fácil.",
+  "count": 7.0
+ },
+ {
+  "n": 11,
+  "parte": 2,
+  "parte_nome": "MÉDIO",
+  "vale": 1,
+  "emoji": "1f1e9-1f1ea",
+  "bandeira": true,
+  "pergunta": "ESSA BANDEIRA É DE QUAL PAÍS?",
+  "opcoes": [
+   "BÉLGICA",
+   "ESPANHA",
+   "ALEMANHA"
+  ],
+  "certo": 2,
+  "fala_q": "Essa bandeira preta, vermelha e amarela é de qual país?",
+  "fala_r": "Alemanha! A da Bélgica tem as mesmas cores, mas em pé.",
+  "count": 7.0,
+  "aviso": "OLHA BEM AS LISTRAS!"
+ },
+ {
+  "n": 12,
+  "parte": 2,
+  "parte_nome": "MÉDIO",
+  "vale": 1,
+  "emoji": "1f3de",
+  "bandeira": false,
+  "pergunta": "QUAL É O MAIOR RIO QUE CORRE TODO DENTRO DO BRASIL?",
+  "opcoes": [
+   "SÃO FRANCISCO",
+   "PARANÁ",
+   "TOCANTINS"
+  ],
+  "certo": 0,
+  "fala_q": "Qual é o maior rio que corre todinho dentro do Brasil?",
+  "fala_r": "O São Francisco, o Velho Chico!",
+  "count": 7.0
+ },
+ {
+  "n": 13,
+  "parte": 2,
+  "parte_nome": "MÉDIO",
+  "vale": 1,
+  "emoji": "1f1f2-1f1fd",
+  "bandeira": true,
+  "pergunta": "QUAL É A CAPITAL DO MÉXICO?",
+  "opcoes": [
+   "CANCÚN",
+   "CIDADE DO MÉXICO",
+   "GUADALAJARA"
+  ],
+  "certo": 1,
+  "fala_q": "Voando pro México: qual é a capital?",
+  "fala_r": "Cidade do México! Cancún é a praia famosa.",
+  "count": 7.0
+ },
+ {
+  "n": 14,
+  "parte": 2,
+  "parte_nome": "MÉDIO",
+  "vale": 1,
+  "emoji": "1f5fa",
+  "bandeira": false,
+  "pergunta": "QUANTOS ESTADOS O BRASIL TEM, SEM CONTAR O DISTRITO FEDERAL?",
+  "opcoes": [
+   "27",
+   "25",
+   "26"
+  ],
+  "certo": 2,
+  "fala_q": "Quantos estados o Brasil tem, sem contar o Distrito Federal?",
+  "fala_r": "Vinte e seis! Com o Distrito Federal são vinte e sete. Caiu nessa?",
+  "count": 7.0,
+  "aviso": "TEM PEGADINHA!"
+ },
+ {
+  "n": 15,
+  "parte": 2,
+  "parte_nome": "MÉDIO",
+  "vale": 1,
+  "emoji": "1f3d4",
+  "bandeira": false,
+  "pergunta": "QUAL É A MONTANHA MAIS ALTA DO MUNDO?",
+  "opcoes": [
+   "EVEREST",
+   "K2",
+   "ACONCÁGUA"
+  ],
+  "certo": 0,
+  "fala_q": "Qual é a montanha mais alta do mundo?",
+  "fala_r": "O Everest! Quase nove mil metros, na Ásia.",
+  "count": 7.0
+ },
+ {
+  "n": 16,
+  "parte": 2,
+  "parte_nome": "MÉDIO",
+  "vale": 1,
+  "emoji": "1f1f5-1f1f9",
+  "bandeira": true,
+  "pergunta": "QUAL É A CAPITAL DE PORTUGAL?",
+  "opcoes": [
+   "PORTO",
+   "LISBOA",
+   "COIMBRA"
+  ],
+  "certo": 1,
+  "fala_q": "E a capital de Portugal?",
+  "fala_r": "Lisboa! O Porto é a segunda maior cidade.",
+  "count": 7.0
+ },
+ {
+  "n": 17,
+  "parte": 2,
+  "parte_nome": "MÉDIO",
+  "vale": 1,
+  "emoji": "1f9ed",
+  "bandeira": false,
+  "pergunta": "QUAL DESSES PAÍSES NÃO FAZ FRONTEIRA COM O BRASIL?",
+  "opcoes": [
+   "BOLÍVIA",
+   "PERU",
+   "CHILE"
+  ],
+  "certo": 2,
+  "fala_q": "Cuidado com essa: qual desses países não faz fronteira com o Brasil?",
+  "fala_r": "O Chile! Ele e o Equador são os únicos da América do Sul sem fronteira com a gente.",
+  "count": 7.0,
+  "aviso": "LEIA COM ATENÇÃO!"
+ },
+ {
+  "n": 18,
+  "parte": 2,
+  "parte_nome": "MÉDIO",
+  "vale": 1,
+  "emoji": "1f3dc",
+  "bandeira": false,
+  "pergunta": "AS PIRÂMIDES DE GIZÉ FICAM EM QUAL PAÍS?",
+  "opcoes": [
+   "EGITO",
+   "MARROCOS",
+   "MÉXICO"
+  ],
+  "certo": 0,
+  "fala_q": "As pirâmides de Gizé ficam em qual país?",
+  "fala_r": "No Egito! Elas têm mais de quatro mil anos.",
+  "count": 7.0
+ },
+ {
+  "n": 19,
+  "parte": 2,
+  "parte_nome": "MÉDIO",
+  "vale": 1,
+  "emoji": "1f3dd",
+  "bandeira": false,
+  "pergunta": "QUAL DESSAS CAPITAIS FICA NUMA ILHA?",
+  "opcoes": [
+   "RECIFE",
+   "NATAL",
+   "FLORIANÓPOLIS"
+  ],
+  "certo": 2,
+  "fala_q": "Qual dessas capitais fica numa ilha?",
+  "fala_r": "Florianópolis! Vitória e São Luís também ficam em ilhas.",
+  "count": 7.0
+ },
+ {
+  "n": 20,
+  "parte": 2,
+  "parte_nome": "MÉDIO",
+  "vale": 1,
+  "emoji": "1f1e8-1f1ed",
+  "bandeira": true,
+  "pergunta": "ESSA BANDEIRA QUADRADA É DE QUAL PAÍS?",
+  "opcoes": [
+   "DINAMARCA",
+   "SUÍÇA",
+   "ÁUSTRIA"
+  ],
+  "certo": 1,
+  "fala_q": "Fechando o médio: essa bandeira quadrada é de qual país?",
+  "fala_r": "Suíça! Ela e a do Vaticano são as únicas quadradas.",
+  "count": 7.0,
+  "dica": "CHOCOLATE E RELÓGIOS"
+ },
+ {
+  "n": 21,
+  "parte": 3,
+  "parte_nome": "DIFÍCIL",
+  "vale": 2,
+  "emoji": "1f1e6-1f1fa",
+  "bandeira": true,
+  "pergunta": "QUAL É A CAPITAL DA AUSTRÁLIA?",
+  "opcoes": [
+   "SYDNEY",
+   "CAMBERRA",
+   "MELBOURNE"
+  ],
+  "certo": 1,
+  "fala_q": "Valendo dois pontos: qual é a capital da Austrália?",
+  "fala_r": "Camberra! Sydney é a maior, mas não é a capital. Essa engana muita gente!",
+  "count": 7.0,
+  "aviso": "TEM PEGADINHA!"
+ },
+ {
+  "n": 22,
+  "parte": 3,
+  "parte_nome": "DIFÍCIL",
+  "vale": 2,
+  "emoji": "1f1f3-1f1ec",
+  "bandeira": true,
+  "pergunta": "ESSA BANDEIRA VERDE E BRANCA É DE QUAL PAÍS?",
+  "opcoes": [
+   "IRLANDA",
+   "ITÁLIA",
+   "NIGÉRIA"
+  ],
+  "certo": 2,
+  "fala_q": "Essa bandeira verde e branca é de qual país?",
+  "fala_r": "Nigéria! Na África. A da Irlanda tem laranja.",
+  "count": 7.0
+ },
+ {
+  "n": 23,
+  "parte": 3,
+  "parte_nome": "DIFÍCIL",
+  "vale": 2,
+  "emoji": "26ea",
+  "bandeira": false,
+  "pergunta": "QUAL É O MENOR PAÍS DO MUNDO?",
+  "opcoes": [
+   "VATICANO",
+   "MÔNACO",
+   "SAN MARINO"
+  ],
+  "certo": 0,
+  "fala_q": "Qual é o menor país do mundo?",
+  "fala_r": "O Vaticano! Ele fica dentro da cidade de Roma.",
+  "count": 7.0
+ },
+ {
+  "n": 24,
+  "parte": 3,
+  "parte_nome": "DIFÍCIL",
+  "vale": 2,
+  "emoji": "1f4cf",
+  "bandeira": false,
+  "pergunta": "QUAL É O MENOR ESTADO DO BRASIL EM TAMANHO?",
+  "opcoes": [
+   "ALAGOAS",
+   "SERGIPE",
+   "RIO DE JANEIRO"
+  ],
+  "certo": 1,
+  "fala_q": "Qual é o menor estado do Brasil em tamanho?",
+  "fala_r": "Sergipe! Alagoas vem logo atrás.",
+  "count": 7.0
+ },
+ {
+  "n": 25,
+  "parte": 3,
+  "parte_nome": "DIFÍCIL",
+  "vale": 2,
+  "emoji": "1f341",
+  "bandeira": false,
+  "pergunta": "QUAL É A CAPITAL DO CANADÁ?",
+  "opcoes": [
+   "OTTAWA",
+   "TORONTO",
+   "VANCOUVER"
+  ],
+  "certo": 0,
+  "fala_q": "Agora no Canadá: qual é a capital?",
+  "fala_r": "Ottawa! Toronto é a maior cidade.",
+  "count": 7.0
+ },
+ {
+  "n": 26,
+  "parte": 3,
+  "parte_nome": "DIFÍCIL",
+  "vale": 2,
+  "emoji": "1f482",
+  "bandeira": false,
+  "pergunta": "QUAL RIO PASSA POR LONDRES?",
+  "opcoes": [
+   "SENA",
+   "DANÚBIO",
+   "TÂMISA"
+  ],
+  "certo": 2,
+  "fala_q": "Qual rio passa por Londres?",
+  "fala_r": "O Tâmisa! O Sena é o rio de Paris.",
+  "count": 7.0
+ },
+ {
+  "n": 27,
+  "parte": 3,
+  "parte_nome": "DIFÍCIL",
+  "vale": 2,
+  "emoji": "26f0",
+  "bandeira": false,
+  "pergunta": "QUAL É O PONTO MAIS ALTO DO BRASIL?",
+  "opcoes": [
+   "PICO DA BANDEIRA",
+   "PICO DA NEBLINA",
+   "MONTE RORAIMA"
+  ],
+  "certo": 1,
+  "fala_q": "Qual é o ponto mais alto do Brasil?",
+  "fala_r": "O Pico da Neblina, no Amazonas! Quase três mil metros.",
+  "count": 7.0
+ },
+ {
+  "n": 28,
+  "parte": 3,
+  "parte_nome": "DIFÍCIL",
+  "vale": 2,
+  "emoji": "2618",
+  "bandeira": false,
+  "pergunta": "QUAL PAÍS TEM O TREVO COMO SÍMBOLO?",
+  "opcoes": [
+   "IRLANDA",
+   "ESCÓCIA",
+   "HOLANDA"
+  ],
+  "certo": 0,
+  "fala_q": "Qual país tem o trevo como símbolo?",
+  "fala_r": "A Irlanda! O trevo verde aparece em tudo por lá.",
+  "count": 7.0
+ },
+ {
+  "n": 29,
+  "parte": 3,
+  "parte_nome": "DIFÍCIL",
+  "vale": 2,
+  "emoji": "1f91d",
+  "bandeira": false,
+  "pergunta": "QUANTOS PAÍSES FAZEM FRONTEIRA COM O BRASIL?",
+  "opcoes": [
+   "8",
+   "12",
+   "10"
+  ],
+  "certo": 2,
+  "fala_q": "Quantos países fazem fronteira com o Brasil?",
+  "fala_r": "Dez! Contando a França, por causa da Guiana Francesa. Se acertou, é fera!",
+  "count": 7.0,
+  "suspense": true
+ },
+ {
+  "n": 30,
+  "parte": 3,
+  "parte_nome": "DIFÍCIL",
+  "vale": 2,
+  "emoji": "1f1f9-1f1f7",
+  "bandeira": true,
+  "pergunta": "QUAL É A CAPITAL DA TURQUIA?",
+  "opcoes": [
+   "ISTAMBUL",
+   "ANCARA",
+   "ESMIRNA"
+  ],
+  "certo": 1,
+  "fala_q": "Última do difícil: qual é a capital da Turquia?",
+  "fala_r": "Ancara! Istambul é a mais famosa, mas não é a capital.",
+  "count": 7.0
+ },
+ {
+  "n": 31,
+  "parte": 4,
+  "parte_nome": "IMPOSSÍVEL",
+  "vale": 2,
+  "emoji": "1f1f3-1f1f5",
+  "bandeira": true,
+  "pergunta": "A ÚNICA BANDEIRA DE PAÍS QUE NÃO É RETANGULAR É DE QUAL?",
+  "opcoes": [
+   "NEPAL",
+   "BUTÃO",
+   "LAOS"
+  ],
+  "certo": 0,
+  "fala_q": "Nível impossível! A única bandeira de país que não é retangular é de qual?",
+  "fala_r": "Nepal! Os dois triângulos lembram as montanhas do Himalaia.",
+  "count": 7.0
+ },
+ {
+  "n": 32,
+  "parte": 4,
+  "parte_nome": "IMPOSSÍVEL",
+  "vale": 2,
+  "emoji": "1f95d",
+  "bandeira": false,
+  "pergunta": "QUAL É A CAPITAL DA NOVA ZELÂNDIA?",
+  "opcoes": [
+   "AUCKLAND",
+   "CHRISTCHURCH",
+   "WELLINGTON"
+  ],
+  "certo": 2,
+  "fala_q": "Qual é a capital da Nova Zelândia?",
+  "fala_r": "Wellington! Auckland é a maior cidade.",
+  "count": 7.0
+ },
+ {
+  "n": 33,
+  "parte": 4,
+  "parte_nome": "IMPOSSÍVEL",
+  "vale": 2,
+  "emoji": "1f6f6",
+  "bandeira": false,
+  "pergunta": "QUAL LAGO FICA NA FRONTEIRA ENTRE PERU E BOLÍVIA?",
+  "opcoes": [
+   "VITÓRIA",
+   "TITICACA",
+   "BAIKAL"
+  ],
+  "certo": 1,
+  "fala_q": "Qual lago fica na fronteira entre o Peru e a Bolívia?",
+  "fala_r": "O Titicaca! Lá no alto da Cordilheira dos Andes.",
+  "count": 7.0,
+  "dica": "FICA NOS ANDES, BEM NO ALTO"
+ },
+ {
+  "n": 34,
+  "parte": 4,
+  "parte_nome": "IMPOSSÍVEL",
+  "vale": 2,
+  "emoji": "1f1f2-1f1e6",
+  "bandeira": true,
+  "pergunta": "QUAL É A CAPITAL DO MARROCOS?",
+  "opcoes": [
+   "CASABLANCA",
+   "MARRAKECH",
+   "RABAT"
+  ],
+  "certo": 2,
+  "fala_q": "Qual é a capital do Marrocos?",
+  "fala_r": "Rabat! Casablanca é a maior cidade.",
+  "count": 7.0,
+  "aviso": "ESSA ENGANA!"
+ },
+ {
+  "n": 35,
+  "parte": 4,
+  "parte_nome": "IMPOSSÍVEL",
+  "vale": 2,
+  "emoji": "1f333",
+  "bandeira": false,
+  "pergunta": "QUAL ESTADO BRASILEIRO FAZ FRONTEIRA COM MAIS PAÍSES?",
+  "opcoes": [
+   "AMAZONAS",
+   "ACRE",
+   "RORAIMA"
+  ],
+  "certo": 0,
+  "fala_q": "Qual estado brasileiro faz fronteira com mais países?",
+  "fala_r": "O Amazonas! Com Peru, Colômbia e Venezuela.",
+  "count": 7.0,
+  "suspense": true
+ },
+ {
+  "n": 36,
+  "parte": 4,
+  "parte_nome": "IMPOSSÍVEL",
+  "vale": 2,
+  "emoji": "1f465",
+  "bandeira": false,
+  "pergunta": "QUAL É O PAÍS COM MAIS GENTE NO MUNDO HOJE?",
+  "opcoes": [
+   "CHINA",
+   "ÍNDIA",
+   "ESTADOS UNIDOS"
+  ],
+  "certo": 1,
+  "fala_q": "Qual é o país com mais gente no mundo hoje?",
+  "fala_r": "A Índia! Ela passou a China em dois mil e vinte e três. Muita gente erra!",
+  "count": 7.0,
+  "aviso": "MUDOU HÁ POUCO!"
+ },
+ {
+  "n": 37,
+  "parte": 4,
+  "parte_nome": "IMPOSSÍVEL",
+  "vale": 2,
+  "emoji": "1f6a2",
+  "bandeira": false,
+  "pergunta": "QUAL DESSES PAÍSES NÃO TEM MAR?",
+  "opcoes": [
+   "PARAGUAI",
+   "URUGUAI",
+   "EQUADOR"
+  ],
+  "certo": 0,
+  "fala_q": "Qual desses países não tem mar?",
+  "fala_r": "O Paraguai! Na América do Sul, só ele e a Bolívia não têm litoral.",
+  "count": 7.0
+ },
+ {
+  "n": 38,
+  "parte": 4,
+  "parte_nome": "IMPOSSÍVEL",
+  "vale": 2,
+  "emoji": "2693",
+  "bandeira": false,
+  "pergunta": "O ESTREITO DE GIBRALTAR SEPARA A EUROPA DE QUAL CONTINENTE?",
+  "opcoes": [
+   "ÁSIA",
+   "AMÉRICA",
+   "ÁFRICA"
+  ],
+  "certo": 2,
+  "fala_q": "O Estreito de Gibraltar separa a Europa de qual continente?",
+  "fala_r": "Da África! São só uns catorze quilômetros de mar.",
+  "count": 7.0,
+  "dica": "FICA BEM AO SUL DA ESPANHA"
+ },
+ {
+  "n": 39,
+  "parte": 4,
+  "parte_nome": "IMPOSSÍVEL",
+  "vale": 2,
+  "emoji": "1f1e7-1f1f4",
+  "bandeira": true,
+  "pergunta": "A BOLÍVIA TEM DUAS CAPITAIS: LA PAZ E QUAL OUTRA?",
+  "opcoes": [
+   "SANTA CRUZ",
+   "SUCRE",
+   "COCHABAMBA"
+  ],
+  "certo": 1,
+  "fala_q": "A Bolívia tem duas capitais: La Paz e qual outra?",
+  "fala_r": "Sucre! La Paz tem o governo e Sucre é a capital da Constituição.",
+  "count": 7.0,
+  "suspense": true
+ },
+ {
+  "n": 40,
+  "parte": 4,
+  "parte_nome": "IMPOSSÍVEL",
+  "vale": 2,
+  "emoji": "1f305",
+  "bandeira": false,
+  "pergunta": "O PONTO MAIS A LESTE DAS AMÉRICAS, NO CONTINENTE, FICA EM QUAL ESTADO?",
+  "opcoes": [
+   "RIO GRANDE DO NORTE",
+   "PERNAMBUCO",
+   "PARAÍBA"
+  ],
+  "certo": 2,
+  "fala_q": "O ponto mais a leste das Américas, no continente, fica em qual estado?",
+  "fala_r": "Na Paraíba! A Ponta do Seixas, em João Pessoa, onde o sol nasce primeiro.",
+  "count": 9.0,
+  "suspense": true,
+  "final": true
+ }
+]
