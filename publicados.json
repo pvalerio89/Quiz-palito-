@@ -2093,6 +2093,21 @@
         "data": "2026-12-29",
         "origem": "github-actions"
       }
+    },
+    "videos/71-nao-fale-o-mesmo": {
+      "titulo": "NÃO FALE O MESMO QUE O PALITO! 🤐 44 rodadas: você consegue fugir? | Quiz Palito",
+      "youtube": {
+        "status": "publicado",
+        "id": "E61AMGjgKts",
+        "url": "https://youtu.be/E61AMGjgKts",
+        "data": "2026-12-31",
+        "origem": "github-actions",
+        "sha256": "16b854a138b6b4dc747aa16b876360b961522bc1220da442000bc39371289d8b",
+        "no_ar_em": "2026-12-31T21:00:00Z"
+      },
+      "tiktok": {
+        "status": "pendente"
+      }
     }
   }
 }
