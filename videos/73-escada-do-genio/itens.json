@@ -1,0 +1,736 @@
+[
+ {
+  "n": 1,
+  "parte": 1,
+  "parte_nome": "FÁCIL",
+  "emoji": "1f41d",
+  "bandeira": false,
+  "pergunta": "QUAL ANIMAL FAZ O MEL?",
+  "opcoes": [
+   "VESPA",
+   "ABELHA",
+   "FORMIGA",
+   "BORBOLETA"
+  ],
+  "certo": 1,
+  "fala_q": "Primeiro degrau: qual animal faz o mel?",
+  "fala_r": "A abelha! Subiu o primeiro degrau.",
+  "count": 5.0
+ },
+ {
+  "n": 2,
+  "parte": 1,
+  "parte_nome": "FÁCIL",
+  "emoji": "1f308",
+  "bandeira": false,
+  "pergunta": "QUANTAS CORES TEM O ARCO-ÍRIS?",
+  "opcoes": [
+   "5",
+   "6",
+   "8",
+   "7"
+  ],
+  "certo": 3,
+  "fala_q": "Quantas cores tem o arco-íris?",
+  "fala_r": "Sete! Do vermelho até o violeta. Começou bem?",
+  "count": 5.0
+ },
+ {
+  "n": 3,
+  "parte": 1,
+  "parte_nome": "FÁCIL",
+  "emoji": "1f1e7-1f1f7",
+  "bandeira": true,
+  "pergunta": "QUAL É A COR DO LOSANGO DA BANDEIRA DO BRASIL?",
+  "opcoes": [
+   "AMARELO",
+   "VERDE",
+   "AZUL",
+   "BRANCO"
+  ],
+  "certo": 0,
+  "fala_q": "Qual é a cor do losango da bandeira do Brasil?",
+  "fala_r": "Amarelo! O fundo é verde e o círculo é azul.",
+  "count": 5.0
+ },
+ {
+  "n": 4,
+  "parte": 1,
+  "parte_nome": "FÁCIL",
+  "emoji": "1f992",
+  "bandeira": false,
+  "pergunta": "QUAL É O ANIMAL MAIS ALTO DO MUNDO?",
+  "opcoes": [
+   "ELEFANTE",
+   "AVESTRUZ",
+   "GIRAFA",
+   "CAMELO"
+  ],
+  "certo": 2,
+  "fala_q": "Qual é o animal mais alto do mundo?",
+  "fala_r": "A girafa! Ela pode passar de cinco metros.",
+  "count": 7.0
+ },
+ {
+  "n": 5,
+  "parte": 1,
+  "parte_nome": "FÁCIL",
+  "emoji": "1fa90",
+  "bandeira": false,
+  "pergunta": "QUAL É O MAIOR PLANETA DO SISTEMA SOLAR?",
+  "opcoes": [
+   "JÚPITER",
+   "SATURNO",
+   "TERRA",
+   "NETUNO"
+  ],
+  "certo": 0,
+  "fala_q": "Subindo pro espaço: qual é o maior planeta do Sistema Solar?",
+  "fala_r": "Júpiter! Cabem mais de mil Terras dentro dele.",
+  "count": 7.0
+ },
+ {
+  "n": 6,
+  "parte": 1,
+  "parte_nome": "FÁCIL",
+  "emoji": "26f0",
+  "bandeira": false,
+  "pergunta": "EM QUAL CIDADE FICA O CRISTO REDENTOR?",
+  "opcoes": [
+   "SÃO PAULO",
+   "SALVADOR",
+   "BELO HORIZONTE",
+   "RIO DE JANEIRO"
+  ],
+  "certo": 3,
+  "fala_q": "Em qual cidade fica o Cristo Redentor?",
+  "fala_r": "No Rio de Janeiro, lá no alto do Corcovado!",
+  "count": 7.0
+ },
+ {
+  "n": 7,
+  "parte": 1,
+  "parte_nome": "FÁCIL",
+  "emoji": "1f577",
+  "bandeira": false,
+  "pergunta": "QUANTAS PERNAS TEM UMA ARANHA?",
+  "opcoes": [
+   "6",
+   "8",
+   "10",
+   "4"
+  ],
+  "certo": 1,
+  "fala_q": "Quantas pernas tem uma aranha?",
+  "fala_r": "Oito! Quem tem seis é inseto, e aranha não é inseto. Caiu?",
+  "count": 7.0
+ },
+ {
+  "n": 8,
+  "parte": 1,
+  "parte_nome": "FÁCIL",
+  "emoji": "1f30e",
+  "bandeira": false,
+  "pergunta": "QUAL É O MAIOR PAÍS DA AMÉRICA DO SUL?",
+  "opcoes": [
+   "ARGENTINA",
+   "PERU",
+   "BRASIL",
+   "COLÔMBIA"
+  ],
+  "certo": 2,
+  "fala_q": "Qual é o maior país da América do Sul?",
+  "fala_r": "O Brasil! Ele ocupa quase metade do continente.",
+  "count": 7.0
+ },
+ {
+  "n": 9,
+  "parte": 1,
+  "parte_nome": "FÁCIL",
+  "emoji": "1f1ee-1f1f9",
+  "bandeira": true,
+  "pergunta": "ESSA BANDEIRA É DE QUAL PAÍS?",
+  "opcoes": [
+   "IRLANDA",
+   "MÉXICO",
+   "FRANÇA",
+   "ITÁLIA"
+  ],
+  "certo": 3,
+  "fala_q": "Olha bem as cores: essa bandeira é de qual país?",
+  "fala_r": "Itália! A do México tem as mesmas cores, mas com uma águia no meio.",
+  "count": 7.0
+ },
+ {
+  "n": 10,
+  "parte": 1,
+  "parte_nome": "FÁCIL",
+  "emoji": "2600",
+  "bandeira": false,
+  "pergunta": "QUAL É A ESTRELA MAIS PERTO DA TERRA?",
+  "opcoes": [
+   "SOL",
+   "LUA",
+   "MARTE",
+   "ESTRELA POLAR"
+  ],
+  "certo": 0,
+  "fala_q": "Último degrau do fácil: qual é a estrela mais perto da Terra?",
+  "fala_r": "O Sol! Ele é uma estrela, sim. Fechou o nível fácil.",
+  "count": 7.0,
+  "aviso": "TEM PEGADINHA!"
+ },
+ {
+  "n": 11,
+  "parte": 2,
+  "parte_nome": "MÉDIO",
+  "emoji": "1f1ea-1f1f8",
+  "bandeira": true,
+  "pergunta": "QUAL É A CAPITAL DA ESPANHA?",
+  "opcoes": [
+   "BARCELONA",
+   "SEVILHA",
+   "MADRI",
+   "VALÊNCIA"
+  ],
+  "certo": 2,
+  "fala_q": "Começando o médio: qual é a capital da Espanha?",
+  "fala_r": "Madri! Barcelona é a mais famosa no futebol.",
+  "count": 7.0
+ },
+ {
+  "n": 12,
+  "parte": 2,
+  "parte_nome": "MÉDIO",
+  "emoji": "1f9b4",
+  "bandeira": false,
+  "pergunta": "QUANTOS OSSOS TEM O CORPO DE UM ADULTO?",
+  "opcoes": [
+   "206",
+   "186",
+   "226",
+   "300"
+  ],
+  "certo": 0,
+  "fala_q": "Quantos ossos tem o corpo de um adulto?",
+  "fala_r": "Duzentos e seis! O bebê nasce com mais, e alguns se juntam.",
+  "count": 7.0
+ },
+ {
+  "n": 13,
+  "parte": 2,
+  "parte_nome": "MÉDIO",
+  "emoji": "1f40b",
+  "bandeira": false,
+  "pergunta": "QUAL É O MAIOR ANIMAL DO MUNDO?",
+  "opcoes": [
+   "ELEFANTE",
+   "BALEIA-AZUL",
+   "TUBARÃO-BALEIA",
+   "LULA-GIGANTE"
+  ],
+  "certo": 1,
+  "fala_q": "Qual é o maior animal do mundo?",
+  "fala_r": "A baleia-azul! Ela pode chegar a uns trinta metros.",
+  "count": 7.0
+ },
+ {
+  "n": 14,
+  "parte": 2,
+  "parte_nome": "MÉDIO",
+  "emoji": "1f451",
+  "bandeira": false,
+  "pergunta": "EM QUE ANO O BRASIL FICOU INDEPENDENTE?",
+  "opcoes": [
+   "1500",
+   "1889",
+   "1808",
+   "1822"
+  ],
+  "certo": 3,
+  "fala_q": "Em que ano o Brasil ficou independente?",
+  "fala_r": "Mil oitocentos e vinte e dois, com Dom Pedro primeiro!",
+  "count": 7.0
+ },
+ {
+  "n": 15,
+  "parte": 2,
+  "parte_nome": "MÉDIO",
+  "emoji": "1f375",
+  "bandeira": false,
+  "pergunta": "A ÁGUA FERVE A QUANTOS GRAUS, NO NÍVEL DO MAR?",
+  "opcoes": [
+   "90 °C",
+   "120 °C",
+   "100 °C",
+   "80 °C"
+  ],
+  "certo": 2,
+  "fala_q": "A água ferve a quantos graus, no nível do mar?",
+  "fala_r": "Cem graus Celsius! E congela no zero.",
+  "count": 7.0
+ },
+ {
+  "n": 16,
+  "parte": 2,
+  "parte_nome": "MÉDIO",
+  "emoji": "1f3d9",
+  "bandeira": false,
+  "pergunta": "QUAL É O ESTADO COM MAIS GENTE NO BRASIL?",
+  "opcoes": [
+   "MINAS GERAIS",
+   "SÃO PAULO",
+   "RIO DE JANEIRO",
+   "BAHIA"
+  ],
+  "certo": 1,
+  "fala_q": "Qual é o estado com mais gente no Brasil?",
+  "fala_r": "São Paulo! São mais de quarenta e quatro milhões de pessoas.",
+  "count": 7.0
+ },
+ {
+  "n": 17,
+  "parte": 2,
+  "parte_nome": "MÉDIO",
+  "emoji": "1f43c",
+  "bandeira": false,
+  "pergunta": "O PANDA-GIGANTE VIVE SOLTO EM QUAL PAÍS?",
+  "opcoes": [
+   "CHINA",
+   "JAPÃO",
+   "ÍNDIA",
+   "TAILÂNDIA"
+  ],
+  "certo": 0,
+  "fala_q": "O panda-gigante vive solto na natureza em qual país?",
+  "fala_r": "Na China! E come bambu quase o dia inteiro.",
+  "count": 7.0
+ },
+ {
+  "n": 18,
+  "parte": 2,
+  "parte_nome": "MÉDIO",
+  "emoji": "1f3a8",
+  "bandeira": false,
+  "pergunta": "QUEM PINTOU A MONA LISA?",
+  "opcoes": [
+   "MICHELANGELO",
+   "PICASSO",
+   "VAN GOGH",
+   "LEONARDO DA VINCI"
+  ],
+  "certo": 3,
+  "fala_q": "Quem pintou a Mona Lisa?",
+  "fala_r": "Leonardo da Vinci! Ela fica no Museu do Louvre, em Paris.",
+  "count": 7.0
+ },
+ {
+  "n": 19,
+  "parte": 2,
+  "parte_nome": "MÉDIO",
+  "emoji": "1f3dd",
+  "bandeira": false,
+  "pergunta": "FERNANDO DE NORONHA FAZ PARTE DE QUAL ESTADO?",
+  "opcoes": [
+   "RIO GRANDE DO NORTE",
+   "PERNAMBUCO",
+   "PARAÍBA",
+   "BAHIA"
+  ],
+  "certo": 1,
+  "fala_q": "Fernando de Noronha faz parte de qual estado?",
+  "fala_r": "Pernambuco! Mesmo ficando mais perto do Rio Grande do Norte. Caiu nessa?",
+  "count": 7.0,
+  "aviso": "TEM PEGADINHA!"
+ },
+ {
+  "n": 20,
+  "parte": 2,
+  "parte_nome": "MÉDIO",
+  "emoji": "1f1ec-1f1f7",
+  "bandeira": true,
+  "pergunta": "ESSA BANDEIRA É DE QUAL PAÍS?",
+  "opcoes": [
+   "FINLÂNDIA",
+   "ISRAEL",
+   "GRÉCIA",
+   "URUGUAI"
+  ],
+  "certo": 2,
+  "fala_q": "Último degrau do médio: essa bandeira azul e branca é de qual país?",
+  "fala_r": "Grécia! São nove listras azuis e brancas.",
+  "count": 7.0,
+  "dica": "O BERÇO DAS OLIMPÍADAS"
+ },
+ {
+  "n": 21,
+  "parte": 3,
+  "parte_nome": "DIFÍCIL",
+  "emoji": "1f1f0-1f1f7",
+  "bandeira": true,
+  "pergunta": "QUAL É A CAPITAL DA COREIA DO SUL?",
+  "opcoes": [
+   "TÓQUIO",
+   "PEQUIM",
+   "BUSAN",
+   "SEUL"
+  ],
+  "certo": 3,
+  "fala_q": "Agora é rápido: qual é a capital da Coreia do Sul?",
+  "fala_r": "Seul! Busan é a segunda maior cidade.",
+  "count": 5.0
+ },
+ {
+  "n": 22,
+  "parte": 3,
+  "parte_nome": "DIFÍCIL",
+  "emoji": "1fac1",
+  "bandeira": false,
+  "pergunta": "QUAL É O MAIOR ÓRGÃO DO CORPO HUMANO?",
+  "opcoes": [
+   "FÍGADO",
+   "PELE",
+   "PULMÃO",
+   "INTESTINO"
+  ],
+  "certo": 1,
+  "fala_q": "Qual é o maior órgão do corpo humano?",
+  "fala_r": "A pele! Ela é um órgão, e é o maior de todos. Essa engana muita gente!",
+  "count": 5.0,
+  "aviso": "TEM PEGADINHA!"
+ },
+ {
+  "n": 23,
+  "parte": 3,
+  "parte_nome": "DIFÍCIL",
+  "emoji": "1f419",
+  "bandeira": false,
+  "pergunta": "QUANTOS CORAÇÕES TEM UM POLVO?",
+  "opcoes": [
+   "1",
+   "2",
+   "3",
+   "8"
+  ],
+  "certo": 2,
+  "fala_q": "Quantos corações tem um polvo?",
+  "fala_r": "Três! E o sangue dele é azul.",
+  "count": 5.0
+ },
+ {
+  "n": 24,
+  "parte": 3,
+  "parte_nome": "DIFÍCIL",
+  "emoji": "1f3db",
+  "bandeira": false,
+  "pergunta": "QUAL É A CAPITAL DO TOCANTINS?",
+  "opcoes": [
+   "PALMAS",
+   "ARAGUAÍNA",
+   "GOIÂNIA",
+   "IMPERATRIZ"
+  ],
+  "certo": 0,
+  "fala_q": "Qual é a capital do Tocantins?",
+  "fala_r": "Palmas! É a capital mais nova do Brasil, de mil novecentos e oitenta e nove.",
+  "count": 5.0
+ },
+ {
+  "n": 25,
+  "parte": 3,
+  "parte_nome": "DIFÍCIL",
+  "emoji": "1f9b5",
+  "bandeira": false,
+  "pergunta": "QUAL É O OSSO MAIS COMPRIDO DO CORPO HUMANO?",
+  "opcoes": [
+   "TÍBIA",
+   "FÊMUR",
+   "ÚMERO",
+   "RÁDIO"
+  ],
+  "certo": 1,
+  "fala_q": "Qual é o osso mais comprido do corpo humano?",
+  "fala_r": "O fêmur, o osso da coxa!",
+  "count": 5.0
+ },
+ {
+  "n": 26,
+  "parte": 3,
+  "parte_nome": "DIFÍCIL",
+  "emoji": "1f1f3-1f1f4",
+  "bandeira": true,
+  "pergunta": "QUAL É A CAPITAL DA NORUEGA?",
+  "opcoes": [
+   "ESTOCOLMO",
+   "COPENHAGUE",
+   "HELSINQUE",
+   "OSLO"
+  ],
+  "certo": 3,
+  "fala_q": "Qual é a capital da Noruega?",
+  "fala_r": "Oslo! Estocolmo é a capital da Suécia.",
+  "count": 5.0
+ },
+ {
+  "n": 27,
+  "parte": 3,
+  "parte_nome": "DIFÍCIL",
+  "emoji": "1f985",
+  "bandeira": false,
+  "pergunta": "QUAL É O ANIMAL MAIS RÁPIDO DO MUNDO?",
+  "opcoes": [
+   "FALCÃO-PEREGRINO",
+   "GUEPARDO",
+   "ÁGUIA",
+   "LEÃO"
+  ],
+  "certo": 0,
+  "fala_q": "Qual é o animal mais rápido do mundo?",
+  "fala_r": "O falcão-peregrino! No mergulho, passa de trezentos quilômetros por hora. O guepardo é o mais rápido em terra.",
+  "count": 5.0,
+  "aviso": "ESSA ENGANA!"
+ },
+ {
+  "n": 28,
+  "parte": 3,
+  "parte_nome": "DIFÍCIL",
+  "emoji": "1f5fa",
+  "bandeira": false,
+  "pergunta": "QUAL É O MAIOR ESTADO DO BRASIL EM TAMANHO?",
+  "opcoes": [
+   "PARÁ",
+   "MATO GROSSO",
+   "AMAZONAS",
+   "MINAS GERAIS"
+  ],
+  "certo": 2,
+  "fala_q": "Qual é o maior estado do Brasil em tamanho?",
+  "fala_r": "O Amazonas! O Pará vem em segundo lugar.",
+  "count": 5.0
+ },
+ {
+  "n": 29,
+  "parte": 3,
+  "parte_nome": "DIFÍCIL",
+  "emoji": "1f30d",
+  "bandeira": false,
+  "pergunta": "QUAL CONTINENTE TEM MAIS PAÍSES?",
+  "opcoes": [
+   "ÁFRICA",
+   "EUROPA",
+   "ÁSIA",
+   "AMÉRICA"
+  ],
+  "certo": 0,
+  "fala_q": "Qual continente tem mais países?",
+  "fala_r": "A África! São cinquenta e quatro países.",
+  "count": 5.0,
+  "suspense": true
+ },
+ {
+  "n": 30,
+  "parte": 3,
+  "parte_nome": "DIFÍCIL",
+  "emoji": "1f54c",
+  "bandeira": false,
+  "pergunta": "EM QUAL PAÍS FICA O TAJ MAHAL?",
+  "opcoes": [
+   "PAQUISTÃO",
+   "IRÃ",
+   "TURQUIA",
+   "ÍNDIA"
+  ],
+  "certo": 3,
+  "fala_q": "Último degrau do difícil: em qual país fica o Taj Mahal?",
+  "fala_r": "Na Índia! Ele é todo de mármore branco.",
+  "count": 5.0
+ },
+ {
+  "n": 31,
+  "parte": 4,
+  "parte_nome": "IMPOSSÍVEL",
+  "emoji": "1f947",
+  "bandeira": false,
+  "pergunta": "QUAL É O SÍMBOLO QUÍMICO DO OURO?",
+  "opcoes": [
+   "OU",
+   "AG",
+   "AU",
+   "GO"
+  ],
+  "certo": 2,
+  "fala_q": "Nível impossível! Qual é o símbolo químico do ouro?",
+  "fala_r": "Au, do latim aurum! Ag é o da prata.",
+  "count": 5.0
+ },
+ {
+  "n": 32,
+  "parte": 4,
+  "parte_nome": "IMPOSSÍVEL",
+  "emoji": "1f1e8-1f1ed",
+  "bandeira": true,
+  "pergunta": "QUAL É A CAPITAL DA SUÍÇA?",
+  "opcoes": [
+   "ZURIQUE",
+   "BERNA",
+   "GENEBRA",
+   "BASILEIA"
+  ],
+  "certo": 1,
+  "fala_q": "Qual é a capital da Suíça?",
+  "fala_r": "Berna! Zurique e Genebra são mais famosas, mas não são a capital.",
+  "count": 5.0,
+  "aviso": "ESSA ENGANA!"
+ },
+ {
+  "n": 33,
+  "parte": 4,
+  "parte_nome": "IMPOSSÍVEL",
+  "emoji": "1f427",
+  "bandeira": false,
+  "pergunta": "QUAL DESSES ANIMAIS NÃO É MAMÍFERO?",
+  "opcoes": [
+   "MORCEGO",
+   "GOLFINHO",
+   "ORNITORRINCO",
+   "PINGUIM"
+  ],
+  "certo": 3,
+  "fala_q": "Qual desses animais não é mamífero?",
+  "fala_r": "O pinguim! Ele é uma ave. Até o ornitorrinco, que bota ovo, é mamífero. Muita gente erra!",
+  "count": 5.0,
+  "aviso": "LEIA COM ATENÇÃO!"
+ },
+ {
+  "n": 34,
+  "parte": 4,
+  "parte_nome": "IMPOSSÍVEL",
+  "emoji": "1f31f",
+  "bandeira": false,
+  "pergunta": "EM QUAL PLANETA O DIA DURA MAIS QUE O ANO?",
+  "opcoes": [
+   "VÊNUS",
+   "MERCÚRIO",
+   "MARTE",
+   "URANO"
+  ],
+  "certo": 0,
+  "fala_q": "Em qual planeta o dia dura mais que o ano?",
+  "fala_r": "Vênus! Ele gira tão devagar que o dia demora mais que a volta no Sol.",
+  "count": 5.0
+ },
+ {
+  "n": 35,
+  "parte": 4,
+  "parte_nome": "IMPOSSÍVEL",
+  "emoji": "1f309",
+  "bandeira": false,
+  "pergunta": "QUAL DESSES PAÍSES FICA NA EUROPA E NA ÁSIA?",
+  "opcoes": [
+   "EGITO",
+   "TURQUIA",
+   "IRÃ",
+   "GRÉCIA"
+  ],
+  "certo": 1,
+  "fala_q": "Qual desses países fica na Europa e na Ásia ao mesmo tempo?",
+  "fala_r": "A Turquia! A cidade de Istambul tem um lado na Europa e outro na Ásia.",
+  "count": 5.0,
+  "dica": "UMA CIDADE DE LÁ TEM DOIS LADOS"
+ },
+ {
+  "n": 36,
+  "parte": 4,
+  "parte_nome": "IMPOSSÍVEL",
+  "emoji": "1f9b7",
+  "bandeira": false,
+  "pergunta": "QUANTOS DENTES TEM UM ADULTO, CONTANDO OS SISOS?",
+  "opcoes": [
+   "28",
+   "30",
+   "32",
+   "36"
+  ],
+  "certo": 2,
+  "fala_q": "Quantos dentes tem um adulto, contando os sisos?",
+  "fala_r": "Trinta e dois! Sem os sisos, são vinte e oito.",
+  "count": 5.0,
+  "suspense": true
+ },
+ {
+  "n": 37,
+  "parte": 4,
+  "parte_nome": "IMPOSSÍVEL",
+  "emoji": "1f3d4",
+  "bandeira": false,
+  "pergunta": "QUAL É A MONTANHA MAIS ALTA DAS AMÉRICAS?",
+  "opcoes": [
+   "DENALI",
+   "PICO DA NEBLINA",
+   "CHIMBORAZO",
+   "ACONCÁGUA"
+  ],
+  "certo": 3,
+  "fala_q": "Qual é a montanha mais alta das Américas?",
+  "fala_r": "O Aconcágua, na Argentina! Quase sete mil metros.",
+  "count": 5.0
+ },
+ {
+  "n": 38,
+  "parte": 4,
+  "parte_nome": "IMPOSSÍVEL",
+  "emoji": "1f321",
+  "bandeira": false,
+  "pergunta": "QUAL METAL É LÍQUIDO NA TEMPERATURA AMBIENTE?",
+  "opcoes": [
+   "MERCÚRIO",
+   "CHUMBO",
+   "ALUMÍNIO",
+   "ESTANHO"
+  ],
+  "certo": 0,
+  "fala_q": "Qual metal é líquido na temperatura ambiente?",
+  "fala_r": "O mercúrio! Ele era usado nos termômetros antigos.",
+  "count": 5.0
+ },
+ {
+  "n": 39,
+  "parte": 4,
+  "parte_nome": "IMPOSSÍVEL",
+  "emoji": "1f570",
+  "bandeira": false,
+  "pergunta": "QUAL PAÍS TEM MAIS FUSOS HORÁRIOS?",
+  "opcoes": [
+   "RÚSSIA",
+   "ESTADOS UNIDOS",
+   "FRANÇA",
+   "CHINA"
+  ],
+  "certo": 2,
+  "fala_q": "Qual país tem mais fusos horários?",
+  "fala_r": "A França! Contando as ilhas e territórios dela pelo mundo, são doze. A Rússia tem onze. Se acertou, é gênio!",
+  "count": 5.0,
+  "aviso": "ESSA É CASCA-GROSSA!",
+  "suspense": true
+ },
+ {
+  "n": 40,
+  "parte": 4,
+  "parte_nome": "IMPOSSÍVEL",
+  "emoji": "1f9ed",
+  "bandeira": false,
+  "pergunta": "A LINHA DO EQUADOR PASSA POR QUANTOS ESTADOS DO BRASIL?",
+  "opcoes": [
+   "2",
+   "4",
+   "3",
+   "5"
+  ],
+  "certo": 1,
+  "fala_q": "Degrau quarenta, o último: a linha do Equador passa por quantos estados do Brasil?",
+  "fala_r": "Quatro: Amazonas, Roraima, Pará e Amapá! Chegou no topo da escada?",
+  "count": 8.0,
+  "suspense": true,
+  "final": true
+ }
+]

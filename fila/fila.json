@@ -1183,6 +1183,17 @@
       "video": "videos/72-volta-ao-mundo",
       "short": "shorts/mundo-1",
       "titulo": "VOLTA AO MUNDO EM 40 PERGUNTAS ✈️ Geografia do fácil ao IMPOSSÍVEL: até onde você chega? | Quiz Palito"
+    },
+    {
+      "id": "2026-12-31-escada-do-genio",
+      "referencia": "",
+      "tema": "A ESCADA DO GÊNIO (tema próprio, fila vazia; análise 27/12: níveis que sobem, virada no meio, geografia/bandeiras/Brasil misturados)",
+      "status": "pronto",
+      "prioridade": 1,
+      "obs": "FEITO (2026-12-31): vídeo 73, 40 perguntas (degraus) em 4 níveis com tela de nível (escadaria); VIRADA no meio: do nível 3 em diante só 5 segundos. Mistura geografia/bandeiras/Brasil com corpo humano, animais e ciência; nada repetido do 72. Estilo SHOW NO PALCO novo (holofotes, painel de vidro dourado, 4 alternativas A-D em losangos 2x2, cronômetro redondo e escada numerada que sobe a cada resposta; nada por cima). Música Sneaky Snitch, voz nova. Short escada-1 (Itália, Noronha, falcão-peregrino, fusos da França; chamada SÓ GÊNIO ACERTA TODAS!, música Carefree, termina na última resposta). Miniatura do Flow pendente (youtube/prompt-flow.txt); reserva por código.",
+      "video": "videos/73-escada-do-genio",
+      "short": "shorts/escada-1",
+      "titulo": "A ESCADA DO GÊNIO 🧠 40 perguntas do fácil ao IMPOSSÍVEL: em qual degrau você cai? | Quiz Palito"
     }
   ]
 }
