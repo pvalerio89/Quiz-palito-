@@ -2108,6 +2108,21 @@
       "tiktok": {
         "status": "pendente"
       }
+    },
+    "shorts/nao-fale-1": {
+      "titulo": "NÃO FALE O MESMO QUE O PALITO 🤐 Você consegue fugir? #shorts",
+      "youtube": {
+        "status": "publicado",
+        "id": "5xi-zae8yy0",
+        "url": "https://youtu.be/5xi-zae8yy0",
+        "data": "2026-12-31",
+        "origem": "github-actions",
+        "sha256": "fbae6e2071fb44d0a4fe3c2e83aa9465fffedea34e80273df244dd8cbce72ee6",
+        "no_ar_em": "2026-12-31T23:30:00Z"
+      },
+      "tiktok": {
+        "status": "pendente"
+      }
     }
   }
 }
