@@ -2126,6 +2126,21 @@
         "data": "2026-12-31",
         "origem": "github-actions"
       }
+    },
+    "videos/72-volta-ao-mundo": {
+      "titulo": "VOLTA AO MUNDO EM 40 PERGUNTAS ✈️ Geografia do fácil ao IMPOSSÍVEL: até onde você chega? | Quiz Palito",
+      "youtube": {
+        "status": "publicado",
+        "id": "pkaKAXIF5Bg",
+        "url": "https://youtu.be/pkaKAXIF5Bg",
+        "data": "2027-01-01",
+        "origem": "github-actions",
+        "sha256": "263d51b12eab82c1a1f0d820edd5e3dfba494e514d2deeb49d2a531651b903ec",
+        "no_ar_em": "2027-01-02T21:00:00Z"
+      },
+      "tiktok": {
+        "status": "pendente"
+      }
     }
   }
 }
