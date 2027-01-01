@@ -2141,6 +2141,21 @@
       "tiktok": {
         "status": "pendente"
       }
+    },
+    "shorts/mundo-1": {
+      "titulo": "VOLTA AO MUNDO ✈️ Se acertar 4, você é fera! #shorts",
+      "youtube": {
+        "status": "publicado",
+        "id": "_EYbekmxwAE",
+        "url": "https://youtu.be/_EYbekmxwAE",
+        "data": "2027-01-01",
+        "origem": "github-actions",
+        "sha256": "29e9ac8b21ee6e34448caad1025754dc0479b2f6fbbd5cfd12cf9de41c8d1516",
+        "no_ar_em": "2027-01-02T23:30:00Z"
+      },
+      "tiktok": {
+        "status": "pendente"
+      }
     }
   }
 }
