@@ -1201,6 +1201,28 @@
       "video": "videos/73-escada-do-genio",
       "short": "shorts/escada-1",
       "titulo": "A ESCADA DO GÊNIO 🧠 40 perguntas do fácil ao IMPOSSÍVEL: em qual degrau você cai? | Quiz Palito"
+    },
+    {
+      "id": "2027-01-02-pais-em-pistas",
+      "referencia": "",
+      "tema": "ADIVINHE O PAÍS PELAS PISTAS (tema próprio, fila vazia; análise 27/12: geografia/bandeiras, níveis que sobem, virada no meio)",
+      "status": "pronto",
+      "prioridade": 1,
+      "obs": "FEITO (2027-01-02): vídeo 74, 40 casos (países) em 4 níveis com tela de nível (4 pastas); pistas aparecem uma a uma com a voz, SEM alternativas (só tempo, 5 s). VIRADA no meio: do nível 3 em diante só 2 PISTAS (antes 3). Estilo MESA DE DETETIVE novo (parede escura, luminária, quadro de cortiça, pasta com polaroide '?' -> bandeira, carimbo RESOLVIDO embaixo da foto, lupa-cronômetro; nada por cima). Música Wallpaper, voz nova. Short pistas-1 (Canadá, Nova Zelândia, Nepal, Bolívia; 2 pistas cada; chamada QUASE NINGUÉM ACERTA A ÚLTIMA!, música Fluffing a Duck, 49 s, termina na última resposta). Miniatura do Flow pendente (youtube/prompt-flow.txt); reserva por código.",
+      "video": "videos/74-pais-em-pistas",
+      "short": "shorts/pistas-1",
+      "titulo": "ADIVINHE O PAÍS PELAS PISTAS 🕵️ 40 países do fácil ao IMPOSSÍVEL: quantos você descobre? | Quiz Palito"
+    },
+    {
+      "id": "2027-01-02-ache-o-intruso",
+      "referencia": "",
+      "tema": "ACHE O INTRUSO (tema próprio, fila vazia; análise 27/12: níveis que sobem, virada no meio, metade geografia/Brasil)",
+      "status": "pronto",
+      "prioridade": 1,
+      "obs": "FEITO (2027-01-02): vídeo 75, 40 rodadas em 4 níveis; 4 cartões lado a lado, 1 intruso (conferido que só tem 1). VIRADA: do nível 3 em diante a lousa não diz mais o tema ('qual é o intruso?'), tem que achar a regra. Estilo LOUSA DE ESCOLA novo (tudo a giz, cartões com fita, círculo de giz vermelho no intruso, regra escrita embaixo, relógio de giz). Música Carefree, voz nova. Short intruso-1 (Sydney, sapo, alface, bandeira da França; chamada A 3ª ENGANA TODO MUNDO!, música Sneaky Snitch, 45 s). Miniatura do Flow pendente; reserva por código.",
+      "video": "videos/75-ache-o-intruso",
+      "short": "shorts/intruso-1",
+      "titulo": "ACHE O INTRUSO 🔎 40 rodadas do fácil ao IMPOSSÍVEL: qual NÃO combina? | Quiz Palito"
     }
   ]
 }
