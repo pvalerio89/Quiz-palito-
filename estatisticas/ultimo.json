@@ -1,12 +1,56 @@
 {
- "data": "2026-12-30",
+ "data": "2027-01-02",
  "canal": {
-  "viewCount": "33347",
-  "subscriberCount": "124",
+  "viewCount": "34877",
+  "subscriberCount": "126",
   "hiddenSubscriberCount": false,
-  "videoCount": "141"
+  "videoCount": "143"
  },
  "videos": [
+  {
+   "id": "_EYbekmxwAE",
+   "titulo": "VOLTA AO MUNDO ✈️ Se acertar 4, você é fera! #shorts",
+   "publicado": "2027-01-01",
+   "privacidade": "private",
+   "tipo": "short",
+   "duracao": 46,
+   "views": 0,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "pkaKAXIF5Bg",
+   "titulo": "VOLTA AO MUNDO EM 40 PERGUNTAS ✈️ Geografia do fácil ao IMPOSSÍVEL: até onde você chega? | Quiz Pali",
+   "publicado": "2027-01-01",
+   "privacidade": "private",
+   "tipo": "longo",
+   "duracao": 790,
+   "views": 0,
+   "likes": 0,
+   "comentarios": 0
+  },
+  {
+   "id": "5xi-zae8yy0",
+   "titulo": "NÃO FALE O MESMO QUE O PALITO 🤐 Você consegue fugir? #shorts",
+   "publicado": "2026-12-31",
+   "privacidade": "public",
+   "tipo": "short",
+   "duracao": 44,
+   "views": 979,
+   "likes": 11,
+   "comentarios": 0
+  },
+  {
+   "id": "E61AMGjgKts",
+   "titulo": "NÃO FALE O MESMO QUE O PALITO! 🤐 44 rodadas: você consegue fugir? | Quiz Palito",
+   "publicado": "2026-12-31",
+   "privacidade": "public",
+   "tipo": "longo",
+   "duracao": 633,
+   "views": 36,
+   "likes": 1,
+   "comentarios": 0
+  },
   {
    "id": "ww22VEJ7T1k",
    "titulo": "QUIZ DE ANO NOVO 🎆 A última é muito difícil! #shorts",
@@ -14,9 +58,13 @@
    "privacidade": "public",
    "tipo": "short",
    "duracao": 46,
-   "views": 589,
+   "views": 704,
    "likes": 7,
-   "comentarios": 0
+   "comentarios": 0,
+   "dur_media": 27,
+   "pct_media": 60.81999999999999,
+   "inscritos": 1,
+   "minutos": 153
   },
   {
    "id": "8hvg-ZuPj2M",
@@ -25,9 +73,13 @@
    "privacidade": "public",
    "tipo": "longo",
    "duracao": 842,
-   "views": 1,
+   "views": 7,
    "likes": 1,
-   "comentarios": 0
+   "comentarios": 0,
+   "dur_media": 463,
+   "pct_media": 55.04,
+   "inscritos": 0,
+   "minutos": 15
   },
   {
    "id": "yrllZ3bhwmg",
@@ -36,13 +88,13 @@
    "privacidade": "public",
    "tipo": "short",
    "duracao": 47,
-   "views": 1175,
+   "views": 1183,
    "likes": 11,
    "comentarios": 0,
    "dur_media": 31,
-   "pct_media": 66.77,
+   "pct_media": 66.82,
    "inscritos": 0,
-   "minutos": 269
+   "minutos": 273
   },
   {
    "id": "YFCU9BS-hzw",
@@ -51,13 +103,13 @@
    "privacidade": "public",
    "tipo": "longo",
    "duracao": 721,
-   "views": 55,
+   "views": 65,
    "likes": 2,
    "comentarios": 0,
-   "dur_media": 231,
-   "pct_media": 32.05,
+   "dur_media": 213,
+   "pct_media": 29.600000000000005,
    "inscritos": 0,
-   "minutos": 137
+   "minutos": 146
   },
   {
    "id": "Q-wY-E3A4DA",
@@ -66,13 +118,13 @@
    "privacidade": "public",
    "tipo": "short",
    "duracao": 52,
-   "views": 1033,
+   "views": 1034,
    "likes": 11,
    "comentarios": 0,
    "dur_media": 30,
-   "pct_media": 58.440000000000005,
+   "pct_media": 58.5,
    "inscritos": 1,
-   "minutos": 320
+   "minutos": 321
   },
   {
    "id": "V6yILw8XzU4",
@@ -81,13 +133,13 @@
    "privacidade": "public",
    "tipo": "longo",
    "duracao": 761,
-   "views": 204,
+   "views": 210,
    "likes": 1,
    "comentarios": 0,
-   "dur_media": 141,
-   "pct_media": 18.62,
+   "dur_media": 142,
+   "pct_media": 18.72,
    "inscritos": 1,
-   "minutos": 471
+   "minutos": 470
   },
   {
    "id": "iZx1J3QVrD4",
@@ -122,13 +174,13 @@
    "privacidade": "public",
    "tipo": "longo",
    "duracao": 570,
-   "views": 68,
+   "views": 75,
    "likes": 1,
    "comentarios": 0,
-   "dur_media": 124,
-   "pct_media": 21.82,
+   "dur_media": 116,
+   "pct_media": 20.39,
    "inscritos": 0,
-   "minutos": 105
+   "minutos": 106
   },
   {
    "id": "uIKCx8m65Bs",
@@ -141,7 +193,7 @@
    "likes": 22,
    "comentarios": 2,
    "dur_media": 37,
-   "pct_media": 76.86,
+   "pct_media": 76.74,
    "inscritos": 5,
    "minutos": 355
   },
@@ -152,13 +204,13 @@
    "privacidade": "public",
    "tipo": "longo",
    "duracao": 732,
-   "views": 98,
+   "views": 103,
    "likes": 0,
    "comentarios": 1,
-   "dur_media": 147,
-   "pct_media": 20.16,
+   "dur_media": 144,
+   "pct_media": 19.67,
    "inscritos": 1,
-   "minutos": 188
+   "minutos": 191
   },
   {
    "id": "iXjav-cos3w",
@@ -167,7 +219,7 @@
    "privacidade": "public",
    "tipo": "short",
    "duracao": 53,
-   "views": 1011,
+   "views": 1012,
    "likes": 19,
    "comentarios": 0,
    "dur_media": 32,
@@ -182,13 +234,13 @@
    "privacidade": "public",
    "tipo": "longo",
    "duracao": 580,
-   "views": 87,
+   "views": 101,
    "likes": 0,
    "comentarios": 0,
-   "dur_media": 172,
-   "pct_media": 29.659999999999997,
+   "dur_media": 170,
+   "pct_media": 29.330000000000002,
    "inscritos": 0,
-   "minutos": 204
+   "minutos": 225
   },
   {
    "id": "OqpCMSqiLRU",
@@ -272,13 +324,13 @@
    "privacidade": "public",
    "tipo": "longo",
    "duracao": 738,
-   "views": 121,
+   "views": 124,
    "likes": 1,
    "comentarios": 0,
    "dur_media": 106,
    "pct_media": 14.469999999999999,
    "inscritos": 0,
-   "minutos": 192
+   "minutos": 193
   },
   {
    "id": "_-2OH6EQM4o",
@@ -350,10 +402,10 @@
    "views": 35,
    "likes": 2,
    "comentarios": 0,
-   "dur_media": 467,
-   "pct_media": 53.88,
+   "dur_media": 454,
+   "pct_media": 52.38,
    "inscritos": 0,
-   "minutos": 264
+   "minutos": 266
   },
   {
    "id": "zVH1tVoe2yA",
@@ -417,8 +469,8 @@
    "views": 111,
    "likes": 2,
    "comentarios": 2,
-   "dur_media": 329,
-   "pct_media": 41.2,
+   "dur_media": 325,
+   "pct_media": 40.73,
    "inscritos": 0,
    "minutos": 553
   },
@@ -549,13 +601,13 @@
    "privacidade": "public",
    "tipo": "short",
    "duracao": 45,
-   "views": 169,
+   "views": 177,
    "likes": 2,
    "comentarios": 0,
    "dur_media": 24,
-   "pct_media": 55.37,
+   "pct_media": 55.39000000000001,
    "inscritos": 1,
-   "minutos": 39
+   "minutos": 40
   },
   {
    "id": "pg1LwKjZvpw",
@@ -669,28 +721,28 @@
    "privacidade": "public",
    "tipo": "short",
    "duracao": 50,
-   "views": 392,
+   "views": 405,
    "likes": 3,
    "comentarios": 0,
    "dur_media": 23,
-   "pct_media": 47.37,
+   "pct_media": 47.93,
    "inscritos": 0,
-   "minutos": 97
+   "minutos": 99
   },
   {
-   "id": "LEqP4UpqAvs",
-   "titulo": "PROVA DE CIÊNCIAS DO 3º ANO 🌎 44 Questões sobre a Terra e o Céu, do Médio ao Difícil! | Quiz Palito",
+   "id": "34xHgqibLCA",
+   "titulo": "BANDEIRAS: fácil, médio, difícil e IMPOSSÍVEL 🌎 Até qual nível você chega? | Quiz Palito",
    "publicado": "2026-11-25",
    "privacidade": "public",
    "tipo": "longo",
-   "duracao": 1005,
-   "views": 373,
-   "likes": 3,
+   "duracao": 764,
+   "views": 27,
+   "likes": 1,
    "comentarios": 0,
-   "dur_media": 299,
-   "pct_media": 29.799999999999997,
-   "inscritos": 3,
-   "minutos": 1321
+   "dur_media": 423,
+   "pct_media": 55.39000000000001,
+   "inscritos": 0,
+   "minutos": 198
   },
   {
    "id": "db7njbApb-M",
@@ -714,13 +766,13 @@
    "privacidade": "public",
    "tipo": "longo",
    "duracao": 721,
-   "views": 125,
+   "views": 136,
    "likes": 8,
    "comentarios": 1,
-   "dur_media": 302,
-   "pct_media": 41.99,
+   "dur_media": 314,
+   "pct_media": 43.68,
    "inscritos": 0,
-   "minutos": 460
+   "minutos": 564
   },
   {
    "id": "JvQbQjQZuoo",
@@ -729,7 +781,7 @@
    "privacidade": "public",
    "tipo": "short",
    "duracao": 50,
-   "views": 19,
+   "views": 20,
    "likes": 0,
    "comentarios": 0,
    "dur_media": 39,
@@ -912,10 +964,10 @@
    "views": 224,
    "likes": 12,
    "comentarios": 1,
-   "dur_media": 424,
-   "pct_media": 42.71,
+   "dur_media": 423,
+   "pct_media": 42.55,
    "inscritos": 1,
-   "minutos": 1369
+   "minutos": 1371
   },
   {
    "id": "Ab68bszQCP4",
@@ -1134,7 +1186,7 @@
    "privacidade": "public",
    "tipo": "short",
    "duracao": 52,
-   "views": 154,
+   "views": 156,
    "likes": 1,
    "comentarios": 2,
    "dur_media": 31,
@@ -1164,13 +1216,13 @@
    "privacidade": "public",
    "tipo": "longo",
    "duracao": 780,
-   "views": 71,
+   "views": 77,
    "likes": 1,
    "comentarios": 0,
-   "dur_media": 147,
-   "pct_media": 18.95,
+   "dur_media": 183,
+   "pct_media": 23.55,
    "inscritos": 1,
-   "minutos": 124
+   "minutos": 177
   },
   {
    "id": "TgzYRttPyBE",
@@ -1269,13 +1321,13 @@
    "privacidade": "public",
    "tipo": "longo",
    "duracao": 710,
-   "views": 58,
+   "views": 59,
    "likes": 0,
    "comentarios": 0,
-   "dur_media": 228,
-   "pct_media": 32.16,
+   "dur_media": 224,
+   "pct_media": 31.69,
    "inscritos": 0,
-   "minutos": 191
+   "minutos": 193
   },
   {
    "id": "CHBirk8FIH4",
@@ -1287,10 +1339,10 @@
    "views": 68,
    "likes": 1,
    "comentarios": 0,
-   "dur_media": 39,
-   "pct_media": 64.34,
+   "dur_media": 40,
+   "pct_media": 66.21,
    "inscritos": 1,
-   "minutos": 27
+   "minutos": 32
   },
   {
    "id": "G_49n9y62-A",
@@ -1314,13 +1366,13 @@
    "privacidade": "public",
    "tipo": "short",
    "duracao": 70,
-   "views": 403,
+   "views": 412,
    "likes": 4,
    "comentarios": 0,
    "dur_media": 39,
-   "pct_media": 56.48,
+   "pct_media": 56.95,
    "inscritos": 4,
-   "minutos": 134
+   "minutos": 137
   },
   {
    "id": "SjNnNrhzQHM",
@@ -1329,13 +1381,13 @@
    "privacidade": "public",
    "tipo": "longo",
    "duracao": 635,
-   "views": 570,
+   "views": 579,
    "likes": 7,
    "comentarios": 1,
-   "dur_media": 246,
-   "pct_media": 38.83,
+   "dur_media": 247,
+   "pct_media": 38.99,
    "inscritos": 3,
-   "minutos": 1760
+   "minutos": 1797
   },
   {
    "id": "XANyHGQugNY",
@@ -1344,13 +1396,13 @@
    "privacidade": "public",
    "tipo": "short",
    "duracao": 57,
-   "views": 256,
+   "views": 260,
    "likes": 4,
    "comentarios": 0,
    "dur_media": 32,
-   "pct_media": 57.879999999999995,
+   "pct_media": 57.440000000000005,
    "inscritos": 0,
-   "minutos": 80
+   "minutos": 81
   },
   {
    "id": "D5ml1lS-29k",
@@ -1359,13 +1411,13 @@
    "privacidade": "public",
    "tipo": "longo",
    "duracao": 655,
-   "views": 137,
+   "views": 139,
    "likes": 4,
    "comentarios": 0,
-   "dur_media": 256,
-   "pct_media": 39.15,
+   "dur_media": 261,
+   "pct_media": 39.94,
    "inscritos": 1,
-   "minutos": 419
+   "minutos": 430
   },
   {
    "id": "-QGDe5CO_No",
@@ -1428,6 +1480,36 @@
    "minutos": 23
   },
   {
+   "id": "0LZRUHYRpPo",
+   "titulo": "EU JÁ ou EU NUNCA? ✅❌ 50 Perguntas: Escolha um Botão e NÃO VALE MENTIR! | Quiz Palito",
+   "publicado": "2026-11-15",
+   "privacidade": "public",
+   "tipo": "longo",
+   "duracao": 707,
+   "views": 6,
+   "likes": 0,
+   "comentarios": 0,
+   "dur_media": 280,
+   "pct_media": 39.63,
+   "inscritos": 0,
+   "minutos": 14
+  },
+  {
+   "id": "1NSP_WJMLgk",
+   "titulo": "EU JÁ ou EU NUNCA? ✅❌ Não vale mentir! #shorts",
+   "publicado": "2026-11-15",
+   "privacidade": "public",
+   "tipo": "short",
+   "duracao": 61,
+   "views": 95,
+   "likes": 0,
+   "comentarios": 0,
+   "dur_media": 24,
+   "pct_media": 40.34,
+   "inscritos": 1,
+   "minutos": 23
+  },
+  {
    "id": "Ywul1HDF6dQ",
    "titulo": "ADIVINHE O PAÍS PELA COMIDA! 🍕 Será que você gabarita? #shorts",
    "publicado": "2026-11-15",
@@ -1458,47 +1540,17 @@
    "minutos": 30
   },
   {
-   "id": "1HPCgpRWACA",
-   "titulo": "QUIZ DE PORTUGUÊS DO 3º ANO! ✏️ Será que você gabarita? #shorts",
-   "publicado": "2026-11-15",
-   "privacidade": "public",
-   "tipo": "short",
-   "duracao": 72,
-   "views": 820,
-   "likes": 21,
-   "comentarios": 3,
-   "dur_media": 38,
-   "pct_media": 53.56999999999999,
-   "inscritos": 2,
-   "minutos": 279
-  },
-  {
-   "id": "BfhCt2SxGyE",
-   "titulo": "QUIZ DE PORTUGUÊS DO 3º ANO ✏️ 30 Perguntas do Fácil ao Impossível! Você Passaria de Ano? | Quiz Pal",
-   "publicado": "2026-11-15",
-   "privacidade": "public",
-   "tipo": "longo",
-   "duracao": 643,
-   "views": 321,
-   "likes": 8,
-   "comentarios": 0,
-   "dur_media": 265,
-   "pct_media": 41.34,
-   "inscritos": 3,
-   "minutos": 1151
-  },
-  {
    "id": "mHz-g3_7Ek4",
    "titulo": "ADIVINHE O PAÍS PELO MONUMENTO 🌍 32 Lugares Famosos do Fácil ao Impossível! Quiz de Geografia | Quiz",
    "publicado": "2026-11-15",
    "privacidade": "public",
    "tipo": "longo",
    "duracao": 681,
-   "views": 12,
+   "views": 13,
    "likes": 1,
    "comentarios": 0,
-   "dur_media": 400,
-   "pct_media": 58.74,
+   "dur_media": 355,
+   "pct_media": 52.27,
    "inscritos": 0,
    "minutos": 53
   },
@@ -1737,10 +1789,10 @@
    "views": 276,
    "likes": 4,
    "comentarios": 0,
-   "dur_media": 186,
-   "pct_media": 26.26,
+   "dur_media": 185,
+   "pct_media": 26.21,
    "inscritos": 0,
-   "minutos": 648
+   "minutos": 651
   },
   {
    "id": "OyevAvYqlKg",
@@ -1780,7 +1832,7 @@
    "tipo": "short",
    "duracao": 82,
    "views": 903,
-   "likes": 12,
+   "likes": 13,
    "comentarios": 1,
    "dur_media": 36,
    "pct_media": 44.33,
@@ -1794,7 +1846,7 @@
    "privacidade": "public",
    "tipo": "longo",
    "duracao": 633,
-   "views": 117,
+   "views": 118,
    "likes": 4,
    "comentarios": 1,
    "dur_media": 157,
@@ -2034,7 +2086,7 @@
    "privacidade": "public",
    "tipo": "longo",
    "duracao": 691,
-   "views": 178,
+   "views": 181,
    "likes": 5,
    "comentarios": 2,
    "dur_media": 326,
@@ -2109,13 +2161,13 @@
    "privacidade": "public",
    "tipo": "short",
    "duracao": 87,
-   "views": 2137,
-   "likes": 52,
+   "views": 2149,
+   "likes": 53,
    "comentarios": 5,
    "dur_media": 57,
-   "pct_media": 66.17,
+   "pct_media": 66.2,
    "inscritos": 9,
-   "minutos": 1137
+   "minutos": 1144
   },
   {
    "id": "wxpJen34tis",
@@ -2169,11 +2221,11 @@
    "privacidade": "public",
    "tipo": "longo",
    "duracao": 1207,
-   "views": 254,
+   "views": 255,
    "likes": 3,
    "comentarios": 2,
-   "dur_media": 377,
-   "pct_media": 31.31,
+   "dur_media": 376,
+   "pct_media": 31.16,
    "inscritos": 3,
    "minutos": 1348
   },
@@ -2209,27 +2261,6 @@
   }
  ],
  "diario": [
-  [
-   "2026-10-01",
-   0,
-   0,
-   0,
-   0
-  ],
-  [
-   "2026-10-02",
-   0,
-   0,
-   0,
-   0
-  ],
-  [
-   "2026-10-03",
-   0,
-   0,
-   0,
-   0
-  ],
   [
    "2026-10-04",
    0,
@@ -2820,7 +2851,7 @@
   ],
   [
    "2026-12-27",
-   1138,
+   1132,
    479,
    0,
    0
@@ -2830,6 +2861,20 @@
    321,
    256,
    0,
+   0
+  ],
+  [
+   "2026-12-29",
+   441,
+   231,
+   1,
+   0
+  ],
+  [
+   "2026-12-30",
+   415,
+   303,
+   1,
    0
   ]
  ],
