@@ -1,0 +1,729 @@
+[
+ {
+  "n": 1,
+  "parte": 1,
+  "parte_nome": "FÁCIL",
+  "emoji": "1f1ef-1f1f5",
+  "pais": "JAPÃO",
+  "pistas": [
+   "FICA NA ÁSIA E É FEITO DE ILHAS",
+   "É A TERRA DO SUSHI E DOS SAMURAIS",
+   "A CAPITAL É TÓQUIO"
+  ],
+  "falas_q": [
+   "Primeiro caso! Primeira pista: fica na ásia e é feito de ilhas.",
+   "Segunda pista: é a terra do sushi e dos samurais.",
+   "Última pista: a capital é tóquio."
+  ],
+  "fala_r": "É o Japão! Começou bem?",
+  "count": 5.0
+ },
+ {
+  "n": 2,
+  "parte": 1,
+  "parte_nome": "FÁCIL",
+  "emoji": "1f1ea-1f1ec",
+  "pais": "EGITO",
+  "pistas": [
+   "FICA NO NORTE DA ÁFRICA",
+   "O RIO NILO PASSA POR LÁ",
+   "TEM AS PIRÂMIDES DE GIZÉ"
+  ],
+  "falas_q": [
+   "Caso dois! Primeira pista: fica no norte da áfrica.",
+   "Segunda pista: o rio nilo passa por lá.",
+   "Última pista: tem as pirâmides de gizé."
+  ],
+  "fala_r": "O Egito! As pirâmides têm mais de quatro mil anos.",
+  "count": 5.0
+ },
+ {
+  "n": 3,
+  "parte": 1,
+  "parte_nome": "FÁCIL",
+  "emoji": "1f1ee-1f1f9",
+  "pais": "ITÁLIA",
+  "pistas": [
+   "A PIZZA NASCEU LÁ",
+   "TEM O COLISEU",
+   "O MAPA PARECE UMA BOTA"
+  ],
+  "falas_q": [
+   "Caso três! Primeira pista: a pizza nasceu lá.",
+   "Segunda pista: tem o coliseu.",
+   "Última pista: o mapa parece uma bota."
+  ],
+  "fala_r": "Itália! A pizza nasceu em Nápoles.",
+  "count": 5.0
+ },
+ {
+  "n": 4,
+  "parte": 1,
+  "parte_nome": "FÁCIL",
+  "emoji": "1f1e6-1f1fa",
+  "pais": "AUSTRÁLIA",
+  "pistas": [
+   "É UM PAÍS DO TAMANHO DE UM CONTINENTE",
+   "TEM A CASA DE ÓPERA DE SYDNEY",
+   "É A TERRA DO CANGURU E DO COALA"
+  ],
+  "falas_q": [
+   "Próximo caso! Primeira pista: é um país do tamanho de um continente.",
+   "Segunda pista: tem a casa de ópera de sydney.",
+   "Última pista: é a terra do canguru e do coala."
+  ],
+  "fala_r": "A Austrália! E o canguru só vive solto lá.",
+  "count": 5.0
+ },
+ {
+  "n": 5,
+  "parte": 1,
+  "parte_nome": "FÁCIL",
+  "emoji": "1f1eb-1f1f7",
+  "pais": "FRANÇA",
+  "pistas": [
+   "É FAMOSA PELOS QUEIJOS E PELO CROISSANT",
+   "O MUSEU DO LOUVRE FICA LÁ",
+   "TEM A TORRE EIFFEL"
+  ],
+  "falas_q": [
+   "Caso cinco! Primeira pista: é famosa pelos queijos e pelo croissant.",
+   "Segunda pista: o museu do louvre fica lá.",
+   "Última pista: tem a torre eiffel."
+  ],
+  "fala_r": "A França! A Torre Eiffel fica em Paris.",
+  "count": 5.0
+ },
+ {
+  "n": 6,
+  "parte": 1,
+  "parte_nome": "FÁCIL",
+  "emoji": "1f1f2-1f1fd",
+  "pais": "MÉXICO",
+  "pistas": [
+   "FICA NA AMÉRICA DO NORTE",
+   "TEM PIRÂMIDES DOS MAIAS E DOS ASTECAS",
+   "É A TERRA DO TACO E DO SOMBRERO"
+  ],
+  "falas_q": [
+   "Agora, esse aqui: Primeira pista: fica na américa do norte.",
+   "Segunda pista: tem pirâmides dos maias e dos astecas.",
+   "Última pista: é a terra do taco e do sombrero."
+  ],
+  "fala_r": "O México! Muita gente acha que pirâmide só tem no Egito.",
+  "count": 5.0
+ },
+ {
+  "n": 7,
+  "parte": 1,
+  "parte_nome": "FÁCIL",
+  "emoji": "1f1fa-1f1f8",
+  "pais": "ESTADOS UNIDOS",
+  "pistas": [
+   "TEM CINQUENTA ESTADOS",
+   "HOLLYWOOD FICA LÁ",
+   "TEM A ESTÁTUA DA LIBERDADE"
+  ],
+  "falas_q": [
+   "Caso sete! Primeira pista: tem cinquenta estados.",
+   "Segunda pista: hollywood fica lá.",
+   "Última pista: tem a estátua da liberdade."
+  ],
+  "fala_r": "Os Estados Unidos! A estátua fica em Nova York.",
+  "count": 5.0
+ },
+ {
+  "n": 8,
+  "parte": 1,
+  "parte_nome": "FÁCIL",
+  "emoji": "1f1e8-1f1f3",
+  "pais": "CHINA",
+  "pistas": [
+   "O PANDA-GIGANTE VIVE SOLTO LÁ",
+   "TEM MAIS DE UM BILHÃO DE PESSOAS",
+   "TEM A GRANDE MURALHA"
+  ],
+  "falas_q": [
+   "Esse é famoso: Primeira pista: o panda-gigante vive solto lá.",
+   "Segunda pista: tem mais de um bilhão de pessoas.",
+   "Última pista: tem a grande muralha."
+  ],
+  "fala_r": "A China! A muralha tem milhares de quilômetros.",
+  "count": 5.0
+ },
+ {
+  "n": 9,
+  "parte": 1,
+  "parte_nome": "FÁCIL",
+  "emoji": "1f1e6-1f1f7",
+  "pais": "ARGENTINA",
+  "pistas": [
+   "É VIZINHA DO BRASIL",
+   "O TANGO NASCEU LÁ",
+   "O MESSI NASCEU LÁ"
+  ],
+  "falas_q": [
+   "Caso nove! Primeira pista: é vizinha do brasil.",
+   "Segunda pista: o tango nasceu lá.",
+   "Última pista: o messi nasceu lá."
+  ],
+  "fala_r": "A Argentina! Caiu no primeiro?",
+  "count": 5.0
+ },
+ {
+  "n": 10,
+  "parte": 1,
+  "parte_nome": "FÁCIL",
+  "emoji": "1f1f5-1f1f9",
+  "pais": "PORTUGAL",
+  "pistas": [
+   "FICA NA EUROPA, AO LADO DA ESPANHA",
+   "AS CARAVELAS DE CABRAL SAÍRAM DE LÁ",
+   "O CRISTIANO RONALDO NASCEU LÁ"
+  ],
+  "falas_q": [
+   "Último caso do fácil! Primeira pista: fica na europa, ao lado da espanha.",
+   "Segunda pista: as caravelas de cabral saíram de lá.",
+   "Última pista: o cristiano ronaldo nasceu lá."
+  ],
+  "fala_r": "Portugal! Fechou o nível fácil.",
+  "count": 5.0
+ },
+ {
+  "n": 11,
+  "parte": 2,
+  "parte_nome": "MÉDIO",
+  "emoji": "1f1ee-1f1f3",
+  "pais": "ÍNDIA",
+  "pistas": [
+   "TEM MAIS DE UM BILHÃO DE PESSOAS",
+   "LÁ A VACA É SAGRADA E ANDA SOLTA NA RUA",
+   "TEM O TAJ MAHAL"
+  ],
+  "falas_q": [
+   "Começando o médio! Primeira pista: tem mais de um bilhão de pessoas.",
+   "Segunda pista: lá a vaca é sagrada e anda solta na rua.",
+   "Última pista: tem o taj mahal."
+  ],
+  "fala_r": "A Índia! Hoje ela tem até mais gente que a China.",
+  "count": 5.0
+ },
+ {
+  "n": 12,
+  "parte": 2,
+  "parte_nome": "MÉDIO",
+  "emoji": "1f1ec-1f1f7",
+  "pais": "GRÉCIA",
+  "pistas": [
+   "TEM MAIS DE SEIS MIL ILHAS",
+   "AS OLIMPÍADAS NASCERAM LÁ",
+   "A CAPITAL É ATENAS"
+  ],
+  "falas_q": [
+   "Caso doze! Primeira pista: tem mais de seis mil ilhas.",
+   "Segunda pista: as olimpíadas nasceram lá.",
+   "Última pista: a capital é atenas."
+  ],
+  "fala_r": "A Grécia! Os primeiros jogos olímpicos foram lá.",
+  "count": 5.0
+ },
+ {
+  "n": 13,
+  "parte": 2,
+  "parte_nome": "MÉDIO",
+  "emoji": "1f1f7-1f1fa",
+  "pais": "RÚSSIA",
+  "pistas": [
+   "FICA EM DOIS CONTINENTES",
+   "TEM A SIBÉRIA, UMA DAS REGIÕES MAIS FRIAS DO MUNDO",
+   "É O MAIOR PAÍS DO MUNDO"
+  ],
+  "falas_q": [
+   "Esse é grandão: Primeira pista: fica em dois continentes.",
+   "Segunda pista: tem a sibéria, uma das regiões mais frias do mundo.",
+   "Última pista: é o maior país do mundo."
+  ],
+  "fala_r": "A Rússia! Ela é quase o dobro do Brasil.",
+  "count": 5.0
+ },
+ {
+  "n": 14,
+  "parte": 2,
+  "parte_nome": "MÉDIO",
+  "emoji": "1f1e8-1f1e6",
+  "pais": "CANADÁ",
+  "pistas": [
+   "É O SEGUNDO MAIOR PAÍS DO MUNDO",
+   "LÁ SE FALA INGLÊS E FRANCÊS",
+   "TEM UMA FOLHA VERMELHA NA BANDEIRA"
+  ],
+  "falas_q": [
+   "Caso quatorze! Primeira pista: é o segundo maior país do mundo.",
+   "Segunda pista: lá se fala inglês e francês.",
+   "Última pista: tem uma folha vermelha na bandeira."
+  ],
+  "fala_r": "O Canadá! A folha é de uma árvore chamada bordo.",
+  "count": 5.0
+ },
+ {
+  "n": 15,
+  "parte": 2,
+  "parte_nome": "MÉDIO",
+  "emoji": "1f1f5-1f1ea",
+  "pais": "PERU",
+  "pistas": [
+   "TEM LHAMAS E A CORDILHEIRA DOS ANDES",
+   "O CEVICHE É O PRATO MAIS FAMOSO DE LÁ",
+   "TEM AS RUÍNAS DE MACHU PICCHU"
+  ],
+  "falas_q": [
+   "Bora pra América do Sul? Primeira pista: tem lhamas e a cordilheira dos andes.",
+   "Segunda pista: o ceviche é o prato mais famoso de lá.",
+   "Última pista: tem as ruínas de machu picchu."
+  ],
+  "fala_r": "O Peru! Machu Picchu fica lá no alto das montanhas.",
+  "count": 5.0
+ },
+ {
+  "n": 16,
+  "parte": 2,
+  "parte_nome": "MÉDIO",
+  "emoji": "1f1f3-1f1f1",
+  "pais": "HOLANDA",
+  "pistas": [
+   "BOA PARTE FICA ABAIXO DO NÍVEL DO MAR",
+   "TEM MAIS BICICLETAS DO QUE PESSOAS",
+   "É FAMOSA PELAS TULIPAS E PELOS MOINHOS"
+  ],
+  "falas_q": [
+   "Esse aqui é na Europa: Primeira pista: boa parte fica abaixo do nível do mar.",
+   "Segunda pista: tem mais bicicletas do que pessoas.",
+   "Última pista: é famosa pelas tulipas e pelos moinhos."
+  ],
+  "fala_r": "A Holanda, que também se chama Países Baixos!",
+  "count": 5.0,
+  "aviso": "PENSE BEM!"
+ },
+ {
+  "n": 17,
+  "parte": 2,
+  "parte_nome": "MÉDIO",
+  "emoji": "1f1f0-1f1ea",
+  "pais": "QUÊNIA",
+  "pistas": [
+   "A LINHA DO EQUADOR PASSA POR LÁ",
+   "É FAMOSO PELOS SAFÁRIS E PELOS MARATONISTAS",
+   "A CAPITAL É NAIRÓBI"
+  ],
+  "falas_q": [
+   "Agora na África: Primeira pista: a linha do equador passa por lá.",
+   "Segunda pista: é famoso pelos safáris e pelos maratonistas.",
+   "Última pista: a capital é nairóbi."
+  ],
+  "fala_r": "O Quênia! Os quenianos vivem ganhando maratona.",
+  "count": 5.0
+ },
+ {
+  "n": 18,
+  "parte": 2,
+  "parte_nome": "MÉDIO",
+  "emoji": "1f1f9-1f1f7",
+  "pais": "TURQUIA",
+  "pistas": [
+   "FICA UM PEDAÇO NA EUROPA E OUTRO NA ÁSIA",
+   "TEM OS BALÕES DA CAPADÓCIA",
+   "A MAIOR CIDADE É ISTAMBUL"
+  ],
+  "falas_q": [
+   "Caso dezoito! Primeira pista: fica um pedaço na europa e outro na ásia.",
+   "Segunda pista: tem os balões da capadócia.",
+   "Última pista: a maior cidade é istambul."
+  ],
+  "fala_r": "A Turquia! Istambul fica nos dois continentes.",
+  "count": 5.0
+ },
+ {
+  "n": 19,
+  "parte": 2,
+  "parte_nome": "MÉDIO",
+  "emoji": "1f1e9-1f1ea",
+  "pais": "ALEMANHA",
+  "pistas": [
+   "GANHOU QUATRO COPAS DO MUNDO",
+   "TEM A FESTA DA CERVEJA, A OKTOBERFEST",
+   "A CAPITAL É BERLIM"
+  ],
+  "falas_q": [
+   "Cuidado com esse! Primeira pista: ganhou quatro copas do mundo.",
+   "Segunda pista: tem a festa da cerveja, a oktoberfest.",
+   "Última pista: a capital é berlim."
+  ],
+  "fala_r": "A Alemanha! Caiu na primeira pista? A Itália também tem quatro.",
+  "count": 5.0,
+  "aviso": "TEM PEGADINHA!"
+ },
+ {
+  "n": 20,
+  "parte": 2,
+  "parte_nome": "MÉDIO",
+  "emoji": "1f1e8-1f1f1",
+  "pais": "CHILE",
+  "pistas": [
+   "É COMPRIDO E BEM FININHO",
+   "TEM O DESERTO DO ATACAMA",
+   "A CAPITAL É SANTIAGO"
+  ],
+  "falas_q": [
+   "Último do médio! Primeira pista: é comprido e bem fininho.",
+   "Segunda pista: tem o deserto do atacama.",
+   "Última pista: a capital é santiago."
+  ],
+  "fala_r": "O Chile! Fechou o nível médio.",
+  "count": 5.0
+ },
+ {
+  "n": 21,
+  "parte": 3,
+  "parte_nome": "DIFÍCIL",
+  "emoji": "1f1ee-1f1f8",
+  "pais": "ISLÂNDIA",
+  "pistas": [
+   "TEM VULCÕES E GÊISERES NO MEIO DO GELO",
+   "A CAPITAL É REYKJAVIK"
+  ],
+  "falas_q": [
+   "Só duas pistas! Primeira pista: tem vulcões e gêiseres no meio do gelo.",
+   "Última pista: a capital é reykjavik."
+  ],
+  "fala_r": "A Islândia! Terra do fogo e do gelo.",
+  "count": 5.0
+ },
+ {
+  "n": 22,
+  "parte": 3,
+  "parte_nome": "DIFÍCIL",
+  "emoji": "1f1f3-1f1ff",
+  "pais": "NOVA ZELÂNDIA",
+  "pistas": [
+   "TEM MAIS OVELHAS DO QUE PESSOAS",
+   "É TERRA DOS MAORIS E DO PÁSSARO KIWI"
+  ],
+  "falas_q": [
+   "Agora lá do outro lado do mundo: Primeira pista: tem mais ovelhas do que pessoas.",
+   "Última pista: é terra dos maoris e do pássaro kiwi."
+  ],
+  "fala_r": "A Nova Zelândia! O kiwi é um pássaro que não voa.",
+  "count": 5.0
+ },
+ {
+  "n": 23,
+  "parte": 3,
+  "parte_nome": "DIFÍCIL",
+  "emoji": "1f1f2-1f1e6",
+  "pais": "MARROCOS",
+  "pistas": [
+   "FICA NA ÁFRICA, BEM PERTINHO DA ESPANHA",
+   "TEM A CIDADE DE MARRAKECH"
+  ],
+  "falas_q": [
+   "Caso vinte e três! Primeira pista: fica na áfrica, bem pertinho da espanha.",
+   "Última pista: tem a cidade de marrakech."
+  ],
+  "fala_r": "O Marrocos! Foi a primeira seleção africana na semifinal de uma Copa.",
+  "count": 5.0
+ },
+ {
+  "n": 24,
+  "parte": 3,
+  "parte_nome": "DIFÍCIL",
+  "emoji": "1f1f3-1f1f4",
+  "pais": "NORUEGA",
+  "pistas": [
+   "TEM FIORDES, O MAR ENTRE MONTANHAS",
+   "A CAPITAL É OSLO"
+  ],
+  "falas_q": [
+   "Bem lá no norte: Primeira pista: tem fiordes, o mar entre montanhas.",
+   "Última pista: a capital é oslo."
+  ],
+  "fala_r": "A Noruega! E dá pra ver a aurora boreal.",
+  "count": 5.0
+ },
+ {
+  "n": 25,
+  "parte": 3,
+  "parte_nome": "DIFÍCIL",
+  "emoji": "1f1e8-1f1fa",
+  "pais": "CUBA",
+  "pistas": [
+   "É UMA ILHA NO CARIBE",
+   "A CAPITAL É HAVANA, CHEIA DE CARROS ANTIGOS"
+  ],
+  "falas_q": [
+   "Caso vinte e cinco! Primeira pista: é uma ilha no caribe.",
+   "Última pista: a capital é havana, cheia de carros antigos."
+  ],
+  "fala_r": "Cuba! Os carros de lá parecem de filme antigo.",
+  "count": 5.0,
+  "dica": "FICA PERTO DA FLÓRIDA"
+ },
+ {
+  "n": 26,
+  "parte": 3,
+  "parte_nome": "DIFÍCIL",
+  "emoji": "1f1fb-1f1f3",
+  "pais": "VIETNÃ",
+  "pistas": [
+   "TEM A BAÍA DE HA LONG",
+   "A CAPITAL É HANÓI"
+  ],
+  "falas_q": [
+   "Esse derruba muita gente: Primeira pista: tem a baía de ha long.",
+   "Última pista: a capital é hanói."
+  ],
+  "fala_r": "O Vietnã! Essa derruba muita gente.",
+  "count": 5.0
+ },
+ {
+  "n": 27,
+  "parte": 3,
+  "parte_nome": "DIFÍCIL",
+  "emoji": "1f1e8-1f1ed",
+  "pais": "SUÍÇA",
+  "pistas": [
+   "NÃO TEM MAR E É FAMOSA PELOS RELÓGIOS",
+   "A BANDEIRA É QUADRADA, COM UMA CRUZ BRANCA"
+  ],
+  "falas_q": [
+   "Caso vinte e sete! Primeira pista: não tem mar e é famosa pelos relógios.",
+   "Última pista: a bandeira é quadrada, com uma cruz branca."
+  ],
+  "fala_r": "A Suíça! A bandeira dela é quadrada mesmo.",
+  "count": 5.0
+ },
+ {
+  "n": 28,
+  "parte": 3,
+  "parte_nome": "DIFÍCIL",
+  "emoji": "1f1f0-1f1f7",
+  "pais": "COREIA DO SUL",
+  "pistas": [
+   "O K-POP NASCEU LÁ",
+   "A CAPITAL É SEUL"
+  ],
+  "falas_q": [
+   "Caso vinte e oito! Primeira pista: o k-pop nasceu lá.",
+   "Última pista: a capital é seul."
+  ],
+  "fala_r": "A Coreia do Sul! Terra do K-pop.",
+  "count": 5.0
+ },
+ {
+  "n": 29,
+  "parte": 3,
+  "parte_nome": "DIFÍCIL",
+  "emoji": "1f1e8-1f1f4",
+  "pais": "COLÔMBIA",
+  "pistas": [
+   "TEM PRAIA NO OCEANO PACÍFICO E NO MAR DO CARIBE",
+   "É FAMOSA PELO CAFÉ E A CAPITAL É BOGOTÁ"
+  ],
+  "falas_q": [
+   "Caso vinte e nove! Primeira pista: tem praia no oceano pacífico e no mar do caribe.",
+   "Última pista: é famosa pelo café e a capital é bogotá."
+  ],
+  "fala_r": "A Colômbia! Vizinha do Brasil.",
+  "count": 5.0
+ },
+ {
+  "n": 30,
+  "parte": 3,
+  "parte_nome": "DIFÍCIL",
+  "emoji": "1f1f2-1f1ec",
+  "pais": "MADAGASCAR",
+  "pistas": [
+   "É UMA ILHA ENORME PERTO DA ÁFRICA",
+   "É A CASA DOS LÊMURES"
+  ],
+  "falas_q": [
+   "Último do difícil! Primeira pista: é uma ilha enorme perto da áfrica.",
+   "Última pista: é a casa dos lêmures."
+  ],
+  "fala_r": "Madagascar! Os lêmures só vivem soltos lá. Fechou o difícil!",
+  "count": 5.0
+ },
+ {
+  "n": 31,
+  "parte": 4,
+  "parte_nome": "IMPOSSÍVEL",
+  "emoji": "1f1f2-1f1f3",
+  "pais": "MONGÓLIA",
+  "pistas": [
+   "NÃO TEM MAR E FICA ENTRE A RÚSSIA E A CHINA",
+   "MUITA GENTE MORA EM TENDAS REDONDAS"
+  ],
+  "falas_q": [
+   "Nível impossível! Primeira pista: não tem mar e fica entre a rússia e a china.",
+   "Última pista: muita gente mora em tendas redondas."
+  ],
+  "fala_r": "A Mongólia! As tendas se chamam iurtas.",
+  "count": 5.0
+ },
+ {
+  "n": 32,
+  "parte": 4,
+  "parte_nome": "IMPOSSÍVEL",
+  "emoji": "1f1e7-1f1f4",
+  "pais": "BOLÍVIA",
+  "pistas": [
+   "NÃO TEM MAR, MAS TEM MARINHA",
+   "TEM O MAIOR DESERTO DE SAL DO MUNDO"
+  ],
+  "falas_q": [
+   "Cuidado, tem pegadinha: Primeira pista: não tem mar, mas tem marinha.",
+   "Última pista: tem o maior deserto de sal do mundo."
+  ],
+  "fala_r": "A Bolívia! A marinha dela navega no lago Titicaca.",
+  "count": 5.0,
+  "aviso": "TEM PEGADINHA!"
+ },
+ {
+  "n": 33,
+  "parte": 4,
+  "parte_nome": "IMPOSSÍVEL",
+  "emoji": "1f1f3-1f1f5",
+  "pais": "NEPAL",
+  "pistas": [
+   "A BANDEIRA NÃO É UM RETÂNGULO",
+   "TEM O MONTE EVEREST"
+  ],
+  "falas_q": [
+   "Caso trinta e três! Primeira pista: a bandeira não é um retângulo.",
+   "Última pista: tem o monte everest."
+  ],
+  "fala_r": "O Nepal! A bandeira dele são dois triângulos.",
+  "count": 5.0
+ },
+ {
+  "n": 34,
+  "parte": 4,
+  "parte_nome": "IMPOSSÍVEL",
+  "emoji": "1f1eb-1f1ee",
+  "pais": "FINLÂNDIA",
+  "pistas": [
+   "TEM MAIS DE CEM MIL LAGOS",
+   "É A TERRA OFICIAL DO PAPAI NOEL"
+  ],
+  "falas_q": [
+   "Caso trinta e quatro! Primeira pista: tem mais de cem mil lagos.",
+   "Última pista: é a terra oficial do papai noel."
+  ],
+  "fala_r": "A Finlândia! A vila do Papai Noel fica na Lapônia.",
+  "count": 5.0
+ },
+ {
+  "n": 35,
+  "parte": 4,
+  "parte_nome": "IMPOSSÍVEL",
+  "emoji": "1f1f5-1f1fe",
+  "pais": "PARAGUAI",
+  "pistas": [
+   "É VIZINHO DO BRASIL E NÃO TEM MAR",
+   "DIVIDE A USINA DE ITAIPU COM O BRASIL"
+  ],
+  "falas_q": [
+   "Esse é vizinho: Primeira pista: é vizinho do brasil e não tem mar.",
+   "Última pista: divide a usina de itaipu com o brasil."
+  ],
+  "fala_r": "O Paraguai! Itaipu é dos dois países.",
+  "count": 5.0
+ },
+ {
+  "n": 36,
+  "parte": 4,
+  "parte_nome": "IMPOSSÍVEL",
+  "emoji": "1f1ea-1f1f9",
+  "pais": "ETIÓPIA",
+  "pistas": [
+   "DIZEM QUE O CAFÉ FOI DESCOBERTO LÁ",
+   "FICA NO CHIFRE DA ÁFRICA"
+  ],
+  "falas_q": [
+   "Caso trinta e seis! Primeira pista: dizem que o café foi descoberto lá.",
+   "Última pista: fica no chifre da áfrica."
+  ],
+  "fala_r": "A Etiópia! Se acertou, você é detetive de verdade.",
+  "count": 5.0
+ },
+ {
+  "n": 37,
+  "parte": 4,
+  "parte_nome": "IMPOSSÍVEL",
+  "emoji": "1f1ee-1f1e9",
+  "pais": "INDONÉSIA",
+  "pistas": [
+   "TEM MAIS DE DEZESSETE MIL ILHAS",
+   "É A CASA DO DRAGÃO-DE-KOMODO"
+  ],
+  "falas_q": [
+   "Caso trinta e sete! Primeira pista: tem mais de dezessete mil ilhas.",
+   "Última pista: é a casa do dragão-de-komodo."
+  ],
+  "fala_r": "A Indonésia! A ilha de Bali também fica lá.",
+  "count": 5.0
+ },
+ {
+  "n": 38,
+  "parte": 4,
+  "parte_nome": "IMPOSSÍVEL",
+  "emoji": "1f1fa-1f1fe",
+  "pais": "URUGUAI",
+  "pistas": [
+   "GANHOU A PRIMEIRA COPA DO MUNDO, EM 1930",
+   "A CAPITAL É MONTEVIDÉU"
+  ],
+  "falas_q": [
+   "Caso trinta e oito! Primeira pista: ganhou a primeira copa do mundo, em 1930.",
+   "Última pista: a capital é montevidéu."
+  ],
+  "fala_r": "O Uruguai! E ganhou de novo em cinquenta, no Maracanã.",
+  "count": 5.0
+ },
+ {
+  "n": 39,
+  "parte": 4,
+  "parte_nome": "IMPOSSÍVEL",
+  "emoji": "1f1fb-1f1e6",
+  "pais": "VATICANO",
+  "pistas": [
+   "É O MENOR PAÍS DO MUNDO",
+   "FICA DENTRO DE ROMA"
+  ],
+  "falas_q": [
+   "Penúltimo caso! Primeira pista: é o menor país do mundo.",
+   "Última pista: fica dentro de roma."
+  ],
+  "fala_r": "O Vaticano! É onde mora o Papa.",
+  "count": 5.0,
+  "suspense": true
+ },
+ {
+  "n": 40,
+  "parte": 4,
+  "parte_nome": "IMPOSSÍVEL",
+  "emoji": "1f1f0-1f1ff",
+  "pais": "CAZAQUISTÃO",
+  "pistas": [
+   "É O MAIOR PAÍS DO MUNDO SEM MAR",
+   "FICA NA ÁSIA CENTRAL, AO SUL DA RÚSSIA"
+  ],
+  "falas_q": [
+   "Último caso! Primeira pista: é o maior país do mundo sem mar.",
+   "Última pista: fica na ásia central, ao sul da rússia."
+  ],
+  "fala_r": "O Cazaquistão! Se acertou esse, você é o maior detetive do canal!",
+  "count": 7.0,
+  "suspense": true,
+  "final": true
+ }
+]

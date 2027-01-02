@@ -1,0 +1,930 @@
+[
+ {
+  "n": 1,
+  "parte": 1,
+  "parte_nome": "FÁCIL",
+  "pergunta": "QUAL NÃO É FRUTA?",
+  "cartas": [
+   "MAÇÃ",
+   "BANANA",
+   "CENOURA",
+   "UVA"
+  ],
+  "emojis": [
+   "1f34e",
+   "1f34c",
+   "1f955",
+   "1f347"
+  ],
+  "certo": 2,
+  "regra": "CENOURA É RAIZ, NÃO FRUTA",
+  "fala_q": "Primeira: qual não é fruta? maçã, banana, cenoura ou uva?",
+  "fala_r": "A cenoura! Ela é uma raiz. Começou bem?",
+  "count": 5.0
+ },
+ {
+  "n": 2,
+  "parte": 1,
+  "parte_nome": "FÁCIL",
+  "pergunta": "QUAL NÃO É PAÍS?",
+  "cartas": [
+   "PARIS",
+   "BRASIL",
+   "CHILE",
+   "JAPÃO"
+  ],
+  "emojis": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "certo": 0,
+  "regra": "PARIS É CIDADE (CAPITAL DA FRANÇA)",
+  "fala_q": "Qual desses não é um país? paris, brasil, chile ou japão?",
+  "fala_r": "Paris! É cidade, a capital da França.",
+  "count": 5.0
+ },
+ {
+  "n": 3,
+  "parte": 1,
+  "parte_nome": "FÁCIL",
+  "pergunta": "QUAL NÃO É MAMÍFERO?",
+  "cartas": [
+   "CACHORRO",
+   "BALEIA",
+   "MORCEGO",
+   "TUBARÃO"
+  ],
+  "emojis": [
+   "1f415",
+   "1f40b",
+   "1f987",
+   "1f988"
+  ],
+  "certo": 3,
+  "regra": "TUBARÃO É PEIXE",
+  "fala_q": "Qual não é mamífero? cachorro, baleia, morcego ou tubarão?",
+  "fala_r": "O tubarão! Ele é peixe. A baleia e o morcego são mamíferos.",
+  "count": 5.0
+ },
+ {
+  "n": 4,
+  "parte": 1,
+  "parte_nome": "FÁCIL",
+  "pergunta": "QUAL NÃO É COR DA BANDEIRA DO BRASIL?",
+  "cartas": [
+   "VERDE",
+   "VERMELHO",
+   "AMARELO",
+   "AZUL"
+  ],
+  "emojis": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "certo": 1,
+  "regra": "A BANDEIRA É VERDE, AMARELA, AZUL E BRANCA",
+  "fala_q": "Qual não é cor da bandeira do Brasil? verde, vermelho, amarelo ou azul?",
+  "fala_r": "Vermelho! Não tem vermelho na nossa bandeira.",
+  "count": 5.0
+ },
+ {
+  "n": 5,
+  "parte": 1,
+  "parte_nome": "FÁCIL",
+  "pergunta": "QUAL NÃO É PLANETA?",
+  "cartas": [
+   "MARTE",
+   "VÊNUS",
+   "LUA",
+   "SATURNO"
+  ],
+  "emojis": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "certo": 2,
+  "regra": "A LUA É SATÉLITE DA TERRA",
+  "fala_q": "Qual desses não é planeta? marte, vênus, lua ou saturno?",
+  "fala_r": "A Lua! Ela é o satélite da Terra.",
+  "count": 5.0
+ },
+ {
+  "n": 6,
+  "parte": 1,
+  "parte_nome": "FÁCIL",
+  "pergunta": "QUAL NÃO É ESTADO DO BRASIL?",
+  "cartas": [
+   "BAHIA",
+   "PARANÁ",
+   "GOIÁS",
+   "RECIFE"
+  ],
+  "emojis": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "certo": 3,
+  "regra": "RECIFE É A CAPITAL DE PERNAMBUCO",
+  "fala_q": "Qual não é estado do Brasil? bahia, paraná, goiás ou recife?",
+  "fala_r": "Recife! É cidade, a capital de Pernambuco.",
+  "count": 5.0
+ },
+ {
+  "n": 7,
+  "parte": 1,
+  "parte_nome": "FÁCIL",
+  "pergunta": "QUAL NÃO VIVE NA ÁGUA?",
+  "cartas": [
+   "CAMELO",
+   "POLVO",
+   "GOLFINHO",
+   "CARANGUEJO"
+  ],
+  "emojis": [
+   "1f42a",
+   "1f419",
+   "1f42c",
+   "1f980"
+  ],
+  "certo": 0,
+  "regra": "O CAMELO VIVE NO DESERTO",
+  "fala_q": "Qual desses não vive na água? camelo, polvo, golfinho ou caranguejo?",
+  "fala_r": "O camelo! Ele vive no deserto.",
+  "count": 5.0
+ },
+ {
+  "n": 8,
+  "parte": 1,
+  "parte_nome": "FÁCIL",
+  "pergunta": "QUAL NÃO É CONTINENTE?",
+  "cartas": [
+   "ÁFRICA",
+   "GROENLÂNDIA",
+   "EUROPA",
+   "ÁSIA"
+  ],
+  "emojis": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "certo": 1,
+  "regra": "A GROENLÂNDIA É UMA ILHA",
+  "fala_q": "Qual desses não é continente? áfrica, groenlândia, europa ou ásia?",
+  "fala_r": "A Groenlândia! É a maior ilha do mundo, mas não é continente.",
+  "count": 5.0
+ },
+ {
+  "n": 9,
+  "parte": 1,
+  "parte_nome": "FÁCIL",
+  "pergunta": "QUAL NÃO É INSTRUMENTO DE CORDA?",
+  "cartas": [
+   "VIOLÃO",
+   "VIOLINO",
+   "HARPA",
+   "BATERIA"
+  ],
+  "emojis": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "certo": 3,
+  "regra": "BATERIA É DE PERCUSSÃO",
+  "fala_q": "Qual não é instrumento de corda? violão, violino, harpa ou bateria?",
+  "fala_r": "A bateria! Ela é de percussão.",
+  "count": 5.0
+ },
+ {
+  "n": 10,
+  "parte": 1,
+  "parte_nome": "FÁCIL",
+  "pergunta": "QUAL NÃO É OCEANO?",
+  "cartas": [
+   "ATLÂNTICO",
+   "PACÍFICO",
+   "MEDITERRÂNEO",
+   "ÍNDICO"
+  ],
+  "emojis": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "certo": 2,
+  "regra": "O MEDITERRÂNEO É UM MAR",
+  "fala_q": "Última do fácil: qual não é oceano? atlântico, pacífico, mediterrâneo ou índico?",
+  "fala_r": "O Mediterrâneo! Ele é um mar. Fechou o fácil!",
+  "count": 5.0,
+  "aviso": "TEM PEGADINHA!"
+ },
+ {
+  "n": 11,
+  "parte": 2,
+  "parte_nome": "MÉDIO",
+  "pergunta": "QUAL NÃO É CAPITAL DE PAÍS?",
+  "cartas": [
+   "SYDNEY",
+   "BRASÍLIA",
+   "LIMA",
+   "BUENOS AIRES"
+  ],
+  "emojis": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "certo": 0,
+  "regra": "A CAPITAL DA AUSTRÁLIA É CAMBERRA",
+  "fala_q": "Começando o médio: qual não é capital de país? sydney, brasília, lima ou buenos aires?",
+  "fala_r": "Sydney! A capital da Austrália é Camberra. Caiu?",
+  "count": 5.0,
+  "aviso": "TEM PEGADINHA!"
+ },
+ {
+  "n": 12,
+  "parte": 2,
+  "parte_nome": "MÉDIO",
+  "pergunta": "QUAL NÃO É AVE?",
+  "cartas": [
+   "PINGUIM",
+   "MORCEGO",
+   "AVESTRUZ",
+   "GALINHA"
+  ],
+  "emojis": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "certo": 1,
+  "regra": "MORCEGO É MAMÍFERO",
+  "fala_q": "Qual desses não é ave? pinguim, morcego, avestruz ou galinha?",
+  "fala_r": "O morcego! Ele voa, mas é mamífero. E o pinguim é ave!",
+  "count": 5.0
+ },
+ {
+  "n": 13,
+  "parte": 2,
+  "parte_nome": "MÉDIO",
+  "pergunta": "QUAL NÃO FICA NA EUROPA?",
+  "cartas": [
+   "ESPANHA",
+   "SUÉCIA",
+   "EGITO",
+   "POLÔNIA"
+  ],
+  "emojis": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "certo": 2,
+  "regra": "O EGITO FICA NA ÁFRICA",
+  "fala_q": "Qual desses países não fica na Europa? espanha, suécia, egito ou polônia?",
+  "fala_r": "O Egito! Ele fica na África.",
+  "count": 5.0
+ },
+ {
+  "n": 14,
+  "parte": 2,
+  "parte_nome": "MÉDIO",
+  "pergunta": "QUAL NÃO É RIO DO BRASIL?",
+  "cartas": [
+   "AMAZONAS",
+   "SÃO FRANCISCO",
+   "PARANÁ",
+   "NILO"
+  ],
+  "emojis": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "certo": 3,
+  "regra": "O NILO FICA NA ÁFRICA",
+  "fala_q": "Qual não é rio do Brasil? amazonas, são francisco, paraná ou nilo?",
+  "fala_r": "O Nilo! Ele corre na África.",
+  "count": 5.0
+ },
+ {
+  "n": 15,
+  "parte": 2,
+  "parte_nome": "MÉDIO",
+  "pergunta": "QUAL NÃO É RÉPTIL?",
+  "cartas": [
+   "SAPO",
+   "JACARÉ",
+   "COBRA",
+   "TARTARUGA"
+  ],
+  "emojis": [
+   "1f438",
+   "1f40a",
+   "1f40d",
+   "1f422"
+  ],
+  "certo": 0,
+  "regra": "O SAPO É ANFÍBIO",
+  "fala_q": "Qual desses não é réptil? sapo, jacaré, cobra ou tartaruga?",
+  "fala_r": "O sapo! Ele é anfíbio. Essa engana muita gente!",
+  "count": 5.0
+ },
+ {
+  "n": 16,
+  "parte": 2,
+  "parte_nome": "MÉDIO",
+  "pergunta": "QUAL NÃO É REGIÃO DO BRASIL?",
+  "cartas": [
+   "NORTE",
+   "NORDESTE",
+   "SUL",
+   "LESTE"
+  ],
+  "emojis": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "certo": 3,
+  "regra": "AS 5 REGIÕES: NORTE, NORDESTE, CENTRO-OESTE, SUDESTE E SUL",
+  "fala_q": "Qual não é região do Brasil? norte, nordeste, sul ou leste?",
+  "fala_r": "Leste! As regiões são Norte, Nordeste, Centro-Oeste, Sudeste e Sul.",
+  "count": 5.0,
+  "dica": "SÃO 5 REGIÕES"
+ },
+ {
+  "n": 17,
+  "parte": 2,
+  "parte_nome": "MÉDIO",
+  "pergunta": "QUAL NÃO FICA NA AMÉRICA DO SUL?",
+  "cartas": [
+   "URUGUAI",
+   "PANAMÁ",
+   "VENEZUELA",
+   "EQUADOR"
+  ],
+  "emojis": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "certo": 1,
+  "regra": "O PANAMÁ FICA NA AMÉRICA CENTRAL",
+  "fala_q": "Qual desses não fica na América do Sul? uruguai, panamá, venezuela ou equador?",
+  "fala_r": "O Panamá! Ele fica na América Central.",
+  "count": 5.0
+ },
+ {
+  "n": 18,
+  "parte": 2,
+  "parte_nome": "MÉDIO",
+  "pergunta": "QUAL NÃO É OSSO?",
+  "cartas": [
+   "FÊMUR",
+   "TÍBIA",
+   "BÍCEPS",
+   "CRÂNIO"
+  ],
+  "emojis": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "certo": 2,
+  "regra": "BÍCEPS É MÚSCULO DO BRAÇO",
+  "fala_q": "Qual desses não é osso? fêmur, tíbia, bíceps ou crânio?",
+  "fala_r": "O bíceps! É um músculo do braço.",
+  "count": 5.0
+ },
+ {
+  "n": 19,
+  "parte": 2,
+  "parte_nome": "MÉDIO",
+  "pergunta": "QUAL NÃO É ESTADO DO NORDESTE?",
+  "cartas": [
+   "TOCANTINS",
+   "CEARÁ",
+   "PIAUÍ",
+   "SERGIPE"
+  ],
+  "emojis": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "certo": 0,
+  "regra": "TOCANTINS FICA NA REGIÃO NORTE",
+  "fala_q": "Qual não é estado do Nordeste? tocantins, ceará, piauí ou sergipe?",
+  "fala_r": "Tocantins! Ele fica na região Norte.",
+  "count": 5.0
+ },
+ {
+  "n": 20,
+  "parte": 2,
+  "parte_nome": "MÉDIO",
+  "pergunta": "QUAL NÃO É GÁS?",
+  "cartas": [
+   "OXIGÊNIO",
+   "FERRO",
+   "HÉLIO",
+   "NITROGÊNIO"
+  ],
+  "emojis": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "certo": 1,
+  "regra": "FERRO É METAL",
+  "fala_q": "Última do médio: qual não é gás? oxigênio, ferro, hélio ou nitrogênio?",
+  "fala_r": "O ferro! É um metal. Fechou o médio!",
+  "count": 5.0
+ },
+ {
+  "n": 21,
+  "parte": 3,
+  "parte_nome": "DIFÍCIL",
+  "pergunta": "QUAL É O INTRUSO?",
+  "cartas": [
+   "CHILE",
+   "PERU",
+   "COLÔMBIA",
+   "CUBA"
+  ],
+  "emojis": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "certo": 3,
+  "regra": "OS OUTROS FICAM NA AMÉRICA DO SUL",
+  "fala_q": "Agora sem tema! Qual é o intruso? chile, peru, colômbia ou cuba?",
+  "fala_r": "Cuba! Os outros ficam na América do Sul, e Cuba é uma ilha do Caribe.",
+  "count": 7.0
+ },
+ {
+  "n": 22,
+  "parte": 3,
+  "parte_nome": "DIFÍCIL",
+  "pergunta": "QUAL É O INTRUSO?",
+  "cartas": [
+   "LOBO",
+   "LEÃO",
+   "TIGRE",
+   "ONÇA"
+  ],
+  "emojis": [
+   "1f43a",
+   "1f981",
+   "1f42f",
+   "1f406"
+  ],
+  "certo": 0,
+  "regra": "OS OUTROS SÃO FELINOS",
+  "fala_q": "Qual é o intruso? lobo, leão, tigre ou onça?",
+  "fala_r": "O lobo! Os outros são felinos, da família do gato.",
+  "count": 7.0
+ },
+ {
+  "n": 23,
+  "parte": 3,
+  "parte_nome": "DIFÍCIL",
+  "pergunta": "QUAL É O INTRUSO?",
+  "cartas": [
+   "MERCÚRIO",
+   "VÊNUS",
+   "PLUTÃO",
+   "TERRA"
+  ],
+  "emojis": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "certo": 2,
+  "regra": "PLUTÃO É PLANETA ANÃO",
+  "fala_q": "Descobre a regra: qual é o intruso? mercúrio, vênus, plutão ou terra?",
+  "fala_r": "Plutão! Desde dois mil e seis ele é planeta anão.",
+  "count": 7.0
+ },
+ {
+  "n": 24,
+  "parte": 3,
+  "parte_nome": "DIFÍCIL",
+  "pergunta": "QUAL É O INTRUSO?",
+  "cartas": [
+   "SÃO PAULO",
+   "BAHIA",
+   "RIO DE JANEIRO",
+   "MINAS GERAIS"
+  ],
+  "emojis": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "certo": 1,
+  "regra": "OS OUTROS SÃO DO SUDESTE",
+  "fala_q": "Qual estado é o intruso? são paulo, bahia, rio de janeiro ou minas gerais?",
+  "fala_r": "A Bahia! Os outros são do Sudeste.",
+  "count": 7.0
+ },
+ {
+  "n": 25,
+  "parte": 3,
+  "parte_nome": "DIFÍCIL",
+  "pergunta": "QUAL É O INTRUSO?",
+  "cartas": [
+   "PORTUGAL",
+   "ANGOLA",
+   "MOÇAMBIQUE",
+   "ARGENTINA"
+  ],
+  "emojis": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "certo": 3,
+  "regra": "OS OUTROS FALAM PORTUGUÊS",
+  "fala_q": "Qual é o intruso? portugal, angola, moçambique ou argentina?",
+  "fala_r": "A Argentina! Os outros falam português, igual a gente.",
+  "count": 7.0
+ },
+ {
+  "n": 26,
+  "parte": 3,
+  "parte_nome": "DIFÍCIL",
+  "pergunta": "QUAL É O INTRUSO?",
+  "cartas": [
+   "CUBO",
+   "TRIÂNGULO",
+   "QUADRADO",
+   "CÍRCULO"
+  ],
+  "emojis": [
+   "1f9ca",
+   "1f53a",
+   "1f7e6",
+   "26aa"
+  ],
+  "certo": 0,
+  "regra": "OS OUTROS SÃO FIGURAS PLANAS",
+  "fala_q": "Qual é o intruso? cubo, triângulo, quadrado ou círculo?",
+  "fala_r": "O cubo! Os outros são figuras planas; o cubo tem três dimensões.",
+  "count": 7.0
+ },
+ {
+  "n": 27,
+  "parte": 3,
+  "parte_nome": "DIFÍCIL",
+  "pergunta": "QUAL É O INTRUSO?",
+  "cartas": [
+   "MORANGO",
+   "TOMATE",
+   "ALFACE",
+   "PEPINO"
+  ],
+  "emojis": [
+   "1f353",
+   "1f345",
+   "1f96c",
+   "1f952"
+  ],
+  "certo": 2,
+  "regra": "TOMATE E PEPINO TAMBÉM SÃO FRUTOS! ALFACE É FOLHA",
+  "fala_q": "Pensa bem: qual é o intruso? morango, tomate, alface ou pepino?",
+  "fala_r": "A alface! Tomate e pepino têm semente, então são frutos. A alface é folha.",
+  "count": 7.0,
+  "aviso": "TEM PEGADINHA!"
+ },
+ {
+  "n": 28,
+  "parte": 3,
+  "parte_nome": "DIFÍCIL",
+  "pergunta": "QUAL É O INTRUSO?",
+  "cartas": [
+   "EVEREST",
+   "SAARA",
+   "ACONCÁGUA",
+   "KILIMANJARO"
+  ],
+  "emojis": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "certo": 1,
+  "regra": "OS OUTROS SÃO MONTANHAS; O SAARA É DESERTO",
+  "fala_q": "Qual é o intruso? everest, saara, aconcágua ou kilimanjaro?",
+  "fala_r": "O Saara! É deserto. Os outros são montanhas.",
+  "count": 7.0
+ },
+ {
+  "n": 29,
+  "parte": 3,
+  "parte_nome": "DIFÍCIL",
+  "pergunta": "QUAL É O INTRUSO?",
+  "cartas": [
+   "3",
+   "5",
+   "7",
+   "9"
+  ],
+  "emojis": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "certo": 3,
+  "regra": "OS OUTROS SÃO NÚMEROS PRIMOS",
+  "fala_q": "Matemática: qual número é o intruso? 3, 5, 7 ou 9?",
+  "fala_r": "O nove! Os outros são números primos; o nove dá pra dividir por três.",
+  "count": 7.0,
+  "suspense": true
+ },
+ {
+  "n": 30,
+  "parte": 3,
+  "parte_nome": "DIFÍCIL",
+  "pergunta": "QUAL É O INTRUSO?",
+  "cartas": [
+   "SALVADOR",
+   "BRASÍLIA",
+   "GOIÂNIA",
+   "CUIABÁ"
+  ],
+  "emojis": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "certo": 0,
+  "regra": "AS OUTRAS FICAM NO CENTRO-OESTE",
+  "fala_q": "Última do difícil: qual cidade é a intrusa? salvador, brasília, goiânia ou cuiabá?",
+  "fala_r": "Salvador! As outras ficam no Centro-Oeste. Fechou o difícil!",
+  "count": 7.0
+ },
+ {
+  "n": 31,
+  "parte": 4,
+  "parte_nome": "IMPOSSÍVEL",
+  "pergunta": "QUAL É O INTRUSO?",
+  "cartas": [
+   "JAPÃO",
+   "ALEMANHA",
+   "ISLÂNDIA",
+   "NOVA ZELÂNDIA"
+  ],
+  "emojis": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "certo": 1,
+  "regra": "OS OUTROS SÃO PAÍSES-ILHA",
+  "fala_q": "Nível impossível! Qual é o intruso? japão, alemanha, islândia ou nova zelândia?",
+  "fala_r": "A Alemanha! Os outros são países feitos de ilhas.",
+  "count": 7.0
+ },
+ {
+  "n": 32,
+  "parte": 4,
+  "parte_nome": "IMPOSSÍVEL",
+  "pergunta": "QUAL É O INTRUSO?",
+  "cartas": [
+   "GOLFINHO",
+   "BALEIA",
+   "PINGUIM",
+   "FOCA"
+  ],
+  "emojis": [
+   "1f42c",
+   "1f40b",
+   "1f427",
+   "1f9ad"
+  ],
+  "certo": 2,
+  "regra": "OS OUTROS SÃO MAMÍFEROS",
+  "fala_q": "Todos nadam. Qual é o intruso? golfinho, baleia, pinguim ou foca?",
+  "fala_r": "O pinguim! Ele é ave. Os outros são mamíferos.",
+  "count": 7.0
+ },
+ {
+  "n": 33,
+  "parte": 4,
+  "parte_nome": "IMPOSSÍVEL",
+  "pergunta": "QUAL É O INTRUSO?",
+  "cartas": [
+   "AMAZONAS",
+   "PARÁ",
+   "ACRE",
+   "MATO GROSSO"
+  ],
+  "emojis": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "certo": 3,
+  "regra": "OS OUTROS SÃO DA REGIÃO NORTE",
+  "fala_q": "Qual estado é o intruso? amazonas, pará, acre ou mato grosso?",
+  "fala_r": "Mato Grosso! Ele é do Centro-Oeste. Os outros são do Norte.",
+  "count": 7.0
+ },
+ {
+  "n": 34,
+  "parte": 4,
+  "parte_nome": "IMPOSSÍVEL",
+  "pergunta": "QUAL É O INTRUSO?",
+  "cartas": [
+   "FRANÇA",
+   "ITÁLIA",
+   "MÉXICO",
+   "IRLANDA"
+  ],
+  "emojis": [
+   "1f1eb-1f1f7",
+   "1f1ee-1f1f9",
+   "1f1f2-1f1fd",
+   "1f1ee-1f1ea"
+  ],
+  "certo": 0,
+  "regra": "AS OUTRAS BANDEIRAS TÊM VERDE",
+  "fala_q": "Olha as bandeiras: qual é a intrusa? frança, itália, méxico ou irlanda?",
+  "fala_r": "A França! As outras bandeiras têm verde.",
+  "count": 7.0
+ },
+ {
+  "n": 35,
+  "parte": 4,
+  "parte_nome": "IMPOSSÍVEL",
+  "pergunta": "QUAL É O INTRUSO?",
+  "cartas": [
+   "OURO",
+   "PRATA",
+   "BRONZE",
+   "COBRE"
+  ],
+  "emojis": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "certo": 2,
+  "regra": "BRONZE É UMA MISTURA DE METAIS",
+  "fala_q": "Qual é o intruso? ouro, prata, bronze ou cobre?",
+  "fala_r": "O bronze! Ele é uma mistura de cobre e estanho. Os outros são elementos químicos.",
+  "count": 7.0,
+  "dica": "UM DELES É MISTURA"
+ },
+ {
+  "n": 36,
+  "parte": 4,
+  "parte_nome": "IMPOSSÍVEL",
+  "pergunta": "QUAL É O INTRUSO?",
+  "cartas": [
+   "NILO",
+   "TITICACA",
+   "AMAZONAS",
+   "MISSISSIPPI"
+  ],
+  "emojis": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "certo": 1,
+  "regra": "TITICACA É LAGO; OS OUTROS SÃO RIOS",
+  "fala_q": "Qual é o intruso? nilo, titicaca, amazonas ou mississippi?",
+  "fala_r": "O Titicaca! É um lago. Os outros são rios.",
+  "count": 7.0
+ },
+ {
+  "n": 37,
+  "parte": 4,
+  "parte_nome": "IMPOSSÍVEL",
+  "pergunta": "QUAL É O INTRUSO?",
+  "cartas": [
+   "XANGAI",
+   "TÓQUIO",
+   "PEQUIM",
+   "SEUL"
+  ],
+  "emojis": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "certo": 0,
+  "regra": "AS OUTRAS SÃO CAPITAIS",
+  "fala_q": "Qual cidade é a intrusa? xangai, tóquio, pequim ou seul?",
+  "fala_r": "Xangai! É enorme, mas não é capital. As outras são.",
+  "count": 7.0
+ },
+ {
+  "n": 38,
+  "parte": 4,
+  "parte_nome": "IMPOSSÍVEL",
+  "pergunta": "QUAL É O INTRUSO?",
+  "cartas": [
+   "PIRANHA",
+   "PIRARUCU",
+   "TAMBAQUI",
+   "BOTO"
+  ],
+  "emojis": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "certo": 3,
+  "regra": "O BOTO É MAMÍFERO; OS OUTROS SÃO PEIXES",
+  "fala_q": "Bichos da Amazônia: qual é o intruso? piranha, pirarucu, tambaqui ou boto?",
+  "fala_r": "O boto! Ele é mamífero. Os outros são peixes.",
+  "count": 7.0
+ },
+ {
+  "n": 39,
+  "parte": 4,
+  "parte_nome": "IMPOSSÍVEL",
+  "pergunta": "QUAL É O INTRUSO?",
+  "cartas": [
+   "SATURNO",
+   "MARTE",
+   "URANO",
+   "NETUNO"
+  ],
+  "emojis": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "certo": 1,
+  "regra": "OS OUTROS TÊM ANÉIS",
+  "fala_q": "Penúltima: qual planeta é o intruso? saturno, marte, urano ou netuno?",
+  "fala_r": "Marte! Os outros são gigantes e têm anéis. Se acertou, é fera!",
+  "count": 7.0
+ },
+ {
+  "n": 40,
+  "parte": 4,
+  "parte_nome": "IMPOSSÍVEL",
+  "pergunta": "QUAL É O INTRUSO?",
+  "cartas": [
+   "CRISTO REDENTOR",
+   "MACHU PICCHU",
+   "TORRE EIFFEL",
+   "COLISEU"
+  ],
+  "emojis": [
+   null,
+   null,
+   null,
+   null
+  ],
+  "certo": 2,
+  "regra": "OS OUTROS SÃO AS 7 MARAVILHAS DO MUNDO MODERNO",
+  "fala_q": "Última rodada: qual é o intruso? cristo redentor, machu picchu, torre eiffel ou coliseu?",
+  "fala_r": "A Torre Eiffel! Os outros estão entre as sete maravilhas do mundo moderno.",
+  "count": 8.0,
+  "suspense": true,
+  "final": true
+ }
+]
